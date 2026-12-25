@@ -132,7 +132,28 @@ li:target .name {
   min-width: 0;
   overflow-x: auto;
   scroll-snap-type: x proximity;
-  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .posts {
+    scroll-behavior: smooth;
+  }
+}
+.browse {
+  display: flex;
+  margin: 4px 0 0 -7px;
+  color: #525962;
+}
+.browse button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+}
+.browse button:disabled {
+  color: #c6c9cd;
+  cursor: default;
 }
 .demo {
   width: calc((100% - 24px) / 4);
@@ -315,8 +336,21 @@ footer {
     margin-right: -14px;
     padding-right: 14px;
   }
+  .browse {
+    margin: 0 0 0 auto;
+  }
+  @media (pointer: coarse) {
+    .browse {
+      display: none;
+    }
+  }
   .demo {
-    width: clamp(128px, 42vw, 180px);
+    width: calc((100% - 16px) / 2.18);
+  }
+  @media (min-width: 540px) {
+    .demo {
+      width: calc((100% - 24px) / 3.18);
+    }
   }
   .demo:only-child {
     width: min(57vw, 240px);

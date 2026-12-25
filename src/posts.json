@@ -1,15 +1,4 @@
 {
-  "2136395195029622824": {
-    "text": "Testing Building Destruction in My Pixel Art Game#07 | Devlog\n\nI've been working on how buildings break apart in my game. I brought back the fire system and the wooden dummies I made earlier. Performance is holding up pretty well so far.\n\n#gamedev #pixelart #indiegame #Simulation",
-    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
-    "items": [
-      {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136395101341708288/img/tHsQ88NhsT0TS_79.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2136395101341708288/vid/avc1/1920x1080/SHLydRH6PPjlIyKs.mp4?tag=29",
-        "fallback": "https://video.twimg.com/amplify_video/2136395101341708288/vid/avc1/1280x720/XomqkVZxwnAea_Sv.mp4?tag=29"
-      }
-    ]
-  },
   "2136190184182120478": {
     "text": "I got bored of waiting for Teardown 2, so I used Opus 5.6 make my own in a few hours.\n\nAnd… it’s actually fun?\n\nYou can chip away at a wall with a sledgehammer, take down a skyscraper with an airstrike, open a black hole in somebody's office, etc.\n\nThe buildings have insides. Break a wall and there are wires and pipes in it. Dig up the road and you can hit a water main, which bursts.\n\nThese models are getting too good man. What should I add to it next?",
     "avatar": "https://pbs.twimg.com/profile_images/2071840800799891456/3Foq2P5X_200x200.jpg",
@@ -18,17 +7,6 @@
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2136054601954799616/img/JfET5KKqfcJ8P2Y_.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2136054601954799616/vid/avc1/1920x1080/Fxp8TkNQ9cKCViv1.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2136054601954799616/vid/avc1/1280x720/U-Z7ga-uZYqzaFBl.mp4?tag=29"
-      }
-    ]
-  },
-  "2134124554389987412": {
-    "text": "I asked Astra to make a game engine a couple hours and several prompts ago.\n\nThis is 2.45 million voxels blasted out of the ground by a single explosion, colliding with each other and piling up.\n\nIf you don't know what that means: it's completely and utterly fucking insane.",
-    "avatar": "https://pbs.twimg.com/profile_images/2123050381089419264/-2S8Ecs8_200x200.jpg",
-    "items": [
-      {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134124143310180352/img/wGy7aPiki96hqkSl.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2134124143310180352/vid/avc1/1920x1080/uPINDlIgUxahWLI1.mp4?tag=29",
-        "fallback": "https://video.twimg.com/amplify_video/2134124143310180352/vid/avc1/1280x720/sKvkuM67mQgDukN1.mp4?tag=29"
       }
     ]
   },
@@ -43,6 +21,28 @@
       }
     ]
   },
+  "2134124554389987412": {
+    "text": "I asked Astra to make a game engine a couple hours and several prompts ago.\n\nThis is 2.45 million voxels blasted out of the ground by a single explosion, colliding with each other and piling up.\n\nIf you don't know what that means: it's completely and utterly fucking insane.",
+    "avatar": "https://pbs.twimg.com/profile_images/2123050381089419264/-2S8Ecs8_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134124143310180352/img/wGy7aPiki96hqkSl.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134124143310180352/vid/avc1/1920x1080/uPINDlIgUxahWLI1.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2134124143310180352/vid/avc1/1280x720/sKvkuM67mQgDukN1.mp4?tag=29"
+      }
+    ]
+  },
+  "2134591024555294861": {
+    "text": "Any lag drops dramatically if you make the voxels bigger.\n\nHere are 50M 4mm voxels all flying in the air bouncing off each other.\n\nI'm sticking a pin in this because I want to wrap up some other projects, but I'll definitely be bespoking game engines from now on.",
+    "avatar": "https://pbs.twimg.com/profile_images/2123050381089419264/-2S8Ecs8_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134590139972108288/img/BKcz_Dn3CHxMsrXA.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134590139972108288/vid/avc1/1920x1080/CRmA8Aetlhd1HHpu.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2134590139972108288/vid/avc1/1280x720/lMnMzeI849WXfPJQ.mp4?tag=29"
+      }
+    ]
+  },
   "2136098572911472649": {
     "text": "Great things are happening in the world of tiny voxels...\n\nMerry Christmas!!! 🎄",
     "avatar": "https://pbs.twimg.com/profile_images/2123050381089419264/-2S8Ecs8_200x200.jpg",
@@ -52,15 +52,48 @@
       }
     ]
   },
-  "2133967169671082412": {
-    "text": "Glass and colored light",
+  "2136112840759251110": {
+    "text": "Give me a voxel small enough and a GPU on which to run it and I shall simulate the world.",
+    "avatar": "https://pbs.twimg.com/profile_images/2123050381089419264/-2S8Ecs8_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HaT-60WX0AAcSNC.jpg?name=large"
+      }
+    ]
+  },
+  "2125724334899736634": {
+    "text": "New forest generator and sky",
     "avatar": "https://pbs.twimg.com/profile_images/2110384019493748736/JGQ-a0gF_200x200.jpg",
     "items": [
       {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133967007003357184/img/PbJG0-OzAmPVhUNl.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2133967007003357184/vid/avc1/1920x1080/Zs5qk8kwFutSGSHc.mp4?tag=29",
-        "ultraHD": "https://video.twimg.com/amplify_video/2133967007003357184/vid/avc1/3840x2160/wx_t_3oJwiKBPbnH.mp4?tag=29",
-        "fallback": "https://video.twimg.com/amplify_video/2133967007003357184/vid/avc1/1280x720/tA07BhMFElSjDnAF.mp4?tag=29"
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2125723006655688704/img/-hXUjvnJWucZ3mld.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2125723006655688704/vid/avc1/1920x1080/_ZTj-Ka9WMEI6NB6.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2125723006655688704/vid/avc1/3840x2160/qLVt1LRJmDwGRE3C.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2125723006655688704/vid/avc1/1280x720/B9V_ifms91Hi6MuN.mp4?tag=29"
+      }
+    ]
+  },
+  "2132757954021761144": {
+    "text": "Worldgen overhaul and new lighting system",
+    "avatar": "https://pbs.twimg.com/profile_images/2110384019493748736/JGQ-a0gF_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132757221041655808/img/rbsW_7H731BtxOyG.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132757221041655808/vid/avc1/1920x1080/bIZbhtbmtCLQqV_y.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2132757221041655808/vid/avc1/3840x2160/KZGdOAda4kWi6T_C.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132757221041655808/vid/avc1/1280x720/HAQNOBcPj-cA8FwT.mp4?tag=29"
+      }
+    ]
+  },
+  "2128844900708077847": {
+    "text": "Added overdone shaders for fun",
+    "avatar": "https://pbs.twimg.com/profile_images/2110384019493748736/JGQ-a0gF_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2128841981660950528/img/jkzlUYsw6uKyKQ0K.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2128841981660950528/vid/avc1/1920x1080/zy3u0j_9ACIfkr36.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2128841981660950528/vid/avc1/3840x2160/Mq-s-Lr5maEoE3Nl.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2128841981660950528/vid/avc1/1280x720/oVl6dqbDdsNq8W6G.mp4?tag=29"
       }
     ]
   },
@@ -130,15 +163,27 @@
       }
     ]
   },
-  "2132757954021761144": {
-    "text": "Worldgen overhaul and new lighting system",
+  "2133967169671082412": {
+    "text": "Glass and colored light",
     "avatar": "https://pbs.twimg.com/profile_images/2110384019493748736/JGQ-a0gF_200x200.jpg",
     "items": [
       {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132757221041655808/img/rbsW_7H731BtxOyG.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2132757221041655808/vid/avc1/1920x1080/bIZbhtbmtCLQqV_y.mp4?tag=29",
-        "ultraHD": "https://video.twimg.com/amplify_video/2132757221041655808/vid/avc1/3840x2160/KZGdOAda4kWi6T_C.mp4?tag=29",
-        "fallback": "https://video.twimg.com/amplify_video/2132757221041655808/vid/avc1/1280x720/HAQNOBcPj-cA8FwT.mp4?tag=29"
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133967007003357184/img/PbJG0-OzAmPVhUNl.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2133967007003357184/vid/avc1/1920x1080/Zs5qk8kwFutSGSHc.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2133967007003357184/vid/avc1/3840x2160/wx_t_3oJwiKBPbnH.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2133967007003357184/vid/avc1/1280x720/tA07BhMFElSjDnAF.mp4?tag=29"
+      }
+    ]
+  },
+  "2114072818447216762": {
+    "text": "Ruins\n\n#gamedev #sandbox",
+    "avatar": "https://pbs.twimg.com/profile_images/2110384019493748736/JGQ-a0gF_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2114071549686743041/img/DS81y-T2MFklLJJI.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2114071549686743041/vid/avc1/1920x1080/bXbGawhYtHU8vACw.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2114071549686743041/vid/avc1/3840x2160/4zZZCvkhhuiEqpPc.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2114071549686743041/vid/avc1/1280x720/RGwTFgu57sPagh1w.mp4?tag=29"
       }
     ]
   },
@@ -151,6 +196,17 @@
         "video": "https://video.twimg.com/amplify_video/2133659431309119488/vid/avc1/1920x1080/oje_DsHdD5XRyFsZ.mp4?tag=29",
         "ultraHD": "https://video.twimg.com/amplify_video/2133659431309119488/vid/avc1/3840x2160/cQbTiEU9tSthBdE0.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2133659431309119488/vid/avc1/1280x720/o7D3UtFuNx_PsdoN.mp4?tag=29"
+      }
+    ]
+  },
+  "2132743711016808507": {
+    "text": "I have no idea what GPT-6.3 Astra is doing anymore.\n\nI just took a peek mid-run and found this.\n\nShe's still going.",
+    "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132743029987676160/img/tCLYz5hkIX4EtyTH.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132743029987676160/vid/avc1/1920x1080/srKjn_KGfbGeK72C.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132743029987676160/vid/avc1/1280x720/pnF5xEWrNpOMeim9.mp4?tag=29"
       }
     ]
   },
@@ -176,14 +232,13 @@
       }
     ]
   },
-  "2132743711016808507": {
-    "text": "I have no idea what GPT-6.3 Astra is doing anymore.\n\nI just took a peek mid-run and found this.\n\nShe's still going.",
-    "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_200x200.png",
+  "2130381345151197209": {
+    "text": "continue blowing things up with @threejs",
+    "avatar": "https://pbs.twimg.com/profile_images/2032867193269186560/v8EHbpwO_200x200.jpg",
     "items": [
       {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132743029987676160/img/tCLYz5hkIX4EtyTH.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2132743029987676160/vid/avc1/1920x1080/srKjn_KGfbGeK72C.mp4?tag=29",
-        "fallback": "https://video.twimg.com/amplify_video/2132743029987676160/vid/avc1/1280x720/pnF5xEWrNpOMeim9.mp4?tag=29"
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130381186803367936/img/ffNV__USU3QLrLlV.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130381186803367936/vid/avc1/1136x720/54uJ7QJRGdm0nUFJ.mp4?tag=29"
       }
     ]
   },
@@ -198,6 +253,36 @@
       }
     ]
   },
+  "2129969307522113751": {
+    "text": "Big fan of @voxagonlabs 's teardown, so I tried building something similar. Can't believe how many hours I've sunk into this.\n\nBuilt with @threejs , @erin_catto box3d, and @Google gemini neon",
+    "avatar": "https://pbs.twimg.com/profile_images/2032867193269186560/v8EHbpwO_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129967854413873152/img/OQAJXiS1Cs7QYAZp.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2129967854413873152/vid/avc1/1202x720/II5om7GrdoxVTXRO.mp4?tag=29"
+      }
+    ]
+  },
+  "2135124854861131891": {
+    "text": "everyone’s building  3d scenes with astra and opus, here's mine.  good for anxiety too.",
+    "avatar": "https://pbs.twimg.com/profile_images/2032867193269186560/v8EHbpwO_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135123064341897216/img/NJHeMJj2yJnWyTVp.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135123064341897216/vid/avc1/1028x720/VlpXNoQ8XoN2wiIQ.mp4?tag=29"
+      }
+    ]
+  },
+  "2131425618998776319": {
+    "text": "some material testings",
+    "avatar": "https://pbs.twimg.com/profile_images/2032867193269186560/v8EHbpwO_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131425104928120832/img/loppQTc2Va4_TRkA.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131425104928120832/vid/avc1/1418x720/oVlAwgcFA3ykQ21U.mp4?tag=29"
+      }
+    ]
+  },
   "2133222167529635971": {
     "text": "@mattshumer_  aftershock is blowing up, but imho the destruction feels quite bland. \n\nI've been building a physics sim that slowly turned into a   destruction sim lol, running on @threejs and @erin_catto box3d.  Learned a ton from reading @voxagonlabs blogposts. \n\nruns in a browser tab: https://solstice-metropolis.pages.dev/\n\nwhat's next ?",
     "avatar": "https://pbs.twimg.com/profile_images/2032867193269186560/v8EHbpwO_200x200.jpg",
@@ -206,16 +291,6 @@
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2133220767596785664/img/VFYuCDhIKN5GG4d7.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2133220767596785664/vid/avc1/1920x1022/eGkfKp-E5CDj_Sc7.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2133220767596785664/vid/avc1/1352x720/yDN0X3W6Buy1i9ri.mp4?tag=29"
-      }
-    ]
-  },
-  "2129969307522113751": {
-    "text": "Big fan of @voxagonlabs 's teardown, so I tried building something similar. Can't believe how many hours I've sunk into this.\n\nBuilt with @threejs , @erin_catto box3d, and @Google gemini neon",
-    "avatar": "https://pbs.twimg.com/profile_images/2032867193269186560/v8EHbpwO_200x200.jpg",
-    "items": [
-      {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129967854413873152/img/OQAJXiS1Cs7QYAZp.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2129967854413873152/vid/avc1/1202x720/II5om7GrdoxVTXRO.mp4?tag=29"
       }
     ]
   },
@@ -230,6 +305,17 @@
       }
     ]
   },
+  "2130349780438266364": {
+    "text": "Is there a ‘Tres Comas Club’ of voxel engines? This is a 1 billion voxel, 4km scene (voxels are 10cm per voxel) that renders in at 4.8ms/frame (~200fps, p100 - worst case) fully ray-traced in real time on my 4060Ti.",
+    "avatar": "https://pbs.twimg.com/profile_images/1905107232687370240/UFCUTe39_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130349208821702657/img/l768ra026KtrxFaL.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130349208821702657/vid/avc1/1920x1080/l94xkEtFKRW5o9zH.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2130349208821702657/vid/avc1/1280x720/hbvamWim9ir5LRL5.mp4?tag=29"
+      }
+    ]
+  },
   "2135881804590825716": {
     "text": "42-ton demolition truck vs. 10 furnished townhouses.\n\np100 5.29 ms (1080p, RTX 4060 Ti) for material-aware fracture, load simulation, and real time raytracing.",
     "avatar": "https://pbs.twimg.com/profile_images/1905107232687370240/UFCUTe39_200x200.jpg",
@@ -241,14 +327,14 @@
       }
     ]
   },
-  "2130349780438266364": {
-    "text": "Is there a ‘Tres Comas Club’ of voxel engines? This is a 1 billion voxel, 4km scene (voxels are 10cm per voxel) that renders in at 4.8ms/frame (~200fps, p100 - worst case) fully ray-traced in real time on my 4060Ti.",
+  "2131305451820392933": {
+    "text": "1 keep vs 1000 trebuchets at ~70 fps on my 4060Ti. There is one hitch that brings it to 50ms for one frame but limit testing like this is fun and helps me find where I’m being an idiot.",
     "avatar": "https://pbs.twimg.com/profile_images/1905107232687370240/UFCUTe39_200x200.jpg",
     "items": [
       {
-        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130349208821702657/img/l768ra026KtrxFaL.jpg?name=medium",
-        "video": "https://video.twimg.com/amplify_video/2130349208821702657/vid/avc1/1920x1080/l94xkEtFKRW5o9zH.mp4?tag=29",
-        "fallback": "https://video.twimg.com/amplify_video/2130349208821702657/vid/avc1/1280x720/hbvamWim9ir5LRL5.mp4?tag=29"
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131305321666871296/img/cxWYuxG7CA39qlcZ.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131305321666871296/vid/avc1/1920x1080/IHaTndOIDVvWaZlb.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131305321666871296/vid/avc1/1280x720/vYLxQL-zOpLqNnBH.mp4?tag=29"
       }
     ]
   },
@@ -263,6 +349,105 @@
       }
     ]
   },
+  "2130934797463961759": {
+    "text": "There are so, so many bugs with my physics still but this is progress. If you look closely many voxel chunks disappear like magic!",
+    "avatar": "https://pbs.twimg.com/profile_images/1905107232687370240/UFCUTe39_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130934737401417728/img/UlyyeDoIWcKY3ewt.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130934737401417728/vid/avc1/1270x720/AnX6VrkwwCd0sjYq.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2130934737401417728/vid/avc1/1920x1088/Ib5sZKlHMtrGNIun.mp4?tag=29"
+      }
+    ]
+  },
+  "2129792569660064029": {
+    "text": "This is how my fully dynamic destruction system works. Or at least this is part of it. Let me know what you think!",
+    "avatar": "https://pbs.twimg.com/profile_images/1905107232687370240/UFCUTe39_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129792516044312576/img/Ce8goQBtHsvNZhDc.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2129792516044312576/vid/avc1/1920x1080/XmCTfdFMwY_yEP7F.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2129792516044312576/vid/avc1/1280x720/yKzCEgiTMZmDqqX3.mp4?tag=29"
+      }
+    ]
+  },
+  "2131661963142840520": {
+    "text": "Broadphase + solver together take 1.6ms and see ~20k rigidbodies in this scene. Narrowphase does 2 substeps, 8ms each of 300k+ (peak awake) irregular voxel chunks per frame. This is tanking my fps beyond what I would call acceptable.\n\nOne NUCLEAR COW makes up for it though.\n\nOddly enough, my real time raytracing against over 1 billion voxels takes only 3ms with some dips down to 9ms mostly because I have thrown caution to the wind and want to explore a bunch of ideas. I will need to re-implement a ton of stuff over the weekend. \n\nOn the other side of implementing both physics and ray-tracing many, many times now this makes sense. When I implemented my very first physics engine a long time ago I did not expect it to be the thing that took much more deep thought. Ray-tracing doesn't really have that much to it. Yes, ray coherency will kill you in the end and it is in many ways futile but I like it. Physics, at least in the way I want to do it, has many more parts and systems to think about. \n\nMy current physics and fracture code is only about 4k lines of code. Again, not a great measure of quality but I find the entropy  of my codebase to be very manageable. its only 3995 lines of C for the core, and including the physics code I mentioned it is a total of 23k lines of C + glsl. \n\nThis was more of a ramble than I planned but I feel... ruminative about my codebase at the moment.",
+    "avatar": "https://pbs.twimg.com/profile_images/1905107232687370240/UFCUTe39_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131659940750299136/img/SAl8Mlu66L8-HX7M.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131659940750299136/vid/avc1/1920x1080/zzqzEkmWvGmvgLHx.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131659940750299136/vid/avc1/1280x720/0o6BIL65MyBr06pV.mp4?tag=29"
+      }
+    ]
+  },
+  "2136395195029622824": {
+    "text": "Testing Building Destruction in My Pixel Art Game#07 | Devlog\n\nI've been working on how buildings break apart in my game. I brought back the fire system and the wooden dummies I made earlier. Performance is holding up pretty well so far.\n\n#gamedev #pixelart #indiegame #Simulation",
+    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136395101341708288/img/tHsQ88NhsT0TS_79.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136395101341708288/vid/avc1/1920x1080/SHLydRH6PPjlIyKs.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2136395101341708288/vid/avc1/1280x720/XomqkVZxwnAea_Sv.mp4?tag=29"
+      }
+    ]
+  },
+  "2132485339361296419": {
+    "text": "How Do My Pixel Art Characters Move?#03 | Devlog\n#indiegame #pixelgame #pixelart #actiongame #gamedev #3Danimation",
+    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132485194401931264/img/bWnsN9JPnxxviKBS.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132485194401931264/vid/avc1/1920x1080/MXE0-CZoSKAfBvkh.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132485194401931264/vid/avc1/1280x720/42iSrAD4NbdrvNiQ.mp4?tag=29"
+      }
+    ]
+  },
+  "2133487894082060661": {
+    "text": "How Does Fire Spread in My Pixel Art Game?#04 | Devlog\n#indiegame #gamedev #devlog #pixel3d #simulation",
+    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133487421367230464/img/4-XKGG6eeEsun6Ub.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2133487421367230464/vid/avc1/1920x1080/xFGe8J9drbeUd9q8.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2133487421367230464/vid/avc1/1280x720/v731zjXgMz1q7aFC.mp4?tag=29"
+      }
+    ]
+  },
+  "2131411340162154945": {
+    "text": "Improved Animations in Action#02 | Devlog\n#indiegame #pixelart #gamedev #actiongame #3Danimation",
+    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131411199296446464/img/Ygz-pH6iDkPNaMP8.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131411199296446464/vid/avc1/1920x1080/dobJ6yvaNRxt1c-f.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131411199296446464/vid/avc1/1280x720/igWzTKP3oqmk6870.mp4?tag=29"
+      }
+    ]
+  },
+  "2135353166535524693": {
+    "text": "Hunter vs. Defect#05 | Devlog\n\nIf you have more ideas for character or skill design, feel free to share them in the comments!\n\n#gamedev #pixelart #indiegame #slaythespire #actiongame",
+    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135353041520078848/img/SuUUKTB8uR5S7NTL.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135353041520078848/vid/avc1/1920x1080/T6n-r2JMIYrN4sIJ.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135353041520078848/vid/avc1/1280x720/xvBG0lkCpD6ICv8T.mp4?tag=29"
+      }
+    ]
+  },
+  "2136121730674643377": {
+    "text": "Necrobinder vs. Regent#06 | Devlog\n\nTwo Slay the Spire fan videos to test my framework.\nHunter / smoke, liquids, throws\nDefect / guns, lasers\nNecrobinder / summons, devour FX\nRegent / floating weapons, projectile paths\n\nBack to the main game!\n\n#gamedev #pixelart #indiegame #slaythespire2",
+    "avatar": "https://pbs.twimg.com/profile_images/1090997621274009601/RyCbe4k1_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136121380269953026/img/9zmywh2IUbmyArPS.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136121380269953026/vid/avc1/1920x1080/sKHENmgfoaZJwFUn.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2136121380269953026/vid/avc1/1280x720/RPrYWSf-uVHVLOZE.mp4?tag=29"
+      }
+    ]
+  },
   "2135762258781221191": {
     "text": "Built a 5-minute showcase for Svet v0.100.0, my 10 cm ray-marched voxel engine in Rust + WGSL compute shaders. No triangle meshes — optical water, chromatic stained glass, 9,096 real J2000 stars, fixed-point rigid-body fractures, and 1 km worlds streamed live. #rustlang #voxel",
     "avatar": "https://pbs.twimg.com/profile_images/2134983082314715136/TiHe03MJ_200x200.jpg",
@@ -270,6 +455,63 @@
       {
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2135762168486207488/img/IGHbfM6yN02zbyR6.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2135762168486207488/vid/avc1/1280x720/C4bbsJFQc58LRAOb.mp4?tag=14"
+      }
+    ]
+  },
+  "2136235811452404145": {
+    "text": "Sheared a 5.5 m Gothic pinnacle off Svet's castle in golden-hour sun — then replayed it in 0.25x slow-mo: native Rust on the left, WebAssembly (wasmtime) on the right.\n\nFixed-point SAT rigid bodies (Fixed3 + Q30): identical world hash 0x25bc881112e2b97b. #rustlang #voxel",
+    "avatar": "https://pbs.twimg.com/profile_images/2134983082314715136/TiHe03MJ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136235739117400064/img/KDywQ26dxLbEWqtm.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136235739117400064/vid/avc1/1280x720/jJehG22ebpX3ESOs.mp4?tag=14"
+      }
+    ]
+  },
+  "2134991299371569267": {
+    "text": "Flying through a 2 km erosion-carved voxel canyon in Svet (Rust + wgpu).\n\n10 cm voxels, zero meshes—ray-marched in WGSL compute with a unified 3D sun walk and 1 km far field.\n\n9.8 ms GPU at 1080p (RTX 3080 Laptop); 27 ms at 720p (Vega iGPU). #rustlang #voxel",
+    "avatar": "https://pbs.twimg.com/profile_images/2134983082314715136/TiHe03MJ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134991242261856256/img/jI2ziTbu_u-GoboZ.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134991242261856256/vid/avc1/1280x720/53uaf5T58U9oHrz4.mp4?tag=14"
+      }
+    ]
+  },
+  "2135122822955417921": {
+    "text": "How a frame of Svet comes together in Rust + WGSL compute (10 cm voxels to 1 km):\n\n1. Ray-march step heatmap (far raster bounds the march)\n2. Near + prefiltered far normals\n3. Unlit albedo\n4. Near 3D sun + baked GI\n5. + 1 km porous clipmap\n6. Valley mist, FSR 2 & bloom",
+    "avatar": "https://pbs.twimg.com/profile_images/2134983082314715136/TiHe03MJ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135122680340692992/img/j-2oMWR_XlXPLVJG.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135122680340692992/vid/avc1/1280x720/0gNub1vFi3fsruM5.mp4?tag=14"
+      }
+    ]
+  },
+  "2135037303626039690": {
+    "text": "Svet v0.99.0 (Rust + wgpu 10 cm voxel engine): stained-glass light shafts & chromatic sky bleed, unified 3D sun shadows (-97.8 MiB VRAM), multi-species grown forests, live .vox import + in-editor Profiler, 30 m/s hole-free streaming, and macOS Metal builds. #rustlang #voxel",
+    "avatar": "https://pbs.twimg.com/profile_images/2134983082314715136/TiHe03MJ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HaEtGl5WAAAf6-O.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HaEtGlwXEAA9ua1.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HaEtGluW4AAg23w.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HaEtGnJWIAArkEB.jpg?name=large"
+      }
+    ]
+  },
+  "2135460883400720767": {
+    "text": "Svet v0.100.0 is out:\n\n- Optical water (Gerstner waves, Snell refraction, Beer-Lambert tint) & dig-flooding\n- Deterministic fixed-point rigid-body physics (svet-physics)\n- 9,096-star J2000 sky, Milky Way & phased moon\n- 1 km stamped castle far field & canyon greenery",
+    "avatar": "https://pbs.twimg.com/profile_images/2134983082314715136/TiHe03MJ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HaKuT58XAAA0o1w.jpg?name=large"
       }
     ]
   },
@@ -284,6 +526,28 @@
       }
     ]
   },
+  "2134604631573504382": {
+    "text": "@cory_wasnt_here Wow holy hell thats crazy, in terms of wood cutting looks very close to what i build now\n\nThere is basically mesh level cuts on everything, even enemies, and its fully procedural with accurate colliders",
+    "avatar": "https://pbs.twimg.com/profile_images/2084666624422952962/WcsexfO5_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134604429219303424/img/uPhYWaJfuMDUhkwp.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134604429219303424/vid/avc1/1920x1080/XqoJL6Ca7Ipj9tA6.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2134604429219303424/vid/avc1/1280x720/wdUx9rh6zVu8rgO_.mp4?tag=29"
+      }
+    ]
+  },
+  "2132111287316291911": {
+    "text": "@thsottiaux Procedural real time mesh destruction (volumetric, you can cut ANYTHING),\n\nAnd this scrorpion is fully physics based ML model\n\nAnd also IK solver and procedural hands control for combat\n\nyes its visual.. but pretty hardcore algorithms 😅",
+    "avatar": "https://pbs.twimg.com/profile_images/2084666624422952962/WcsexfO5_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132110349549686784/img/Z3xBNn3ywci8Ngsj.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132110349549686784/vid/avc1/1920x1080/nCW-4qsodGHd40ZA.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132110349549686784/vid/avc1/1280x720/6w3ZVK5FsK7SBGrl.mp4?tag=29"
+      }
+    ]
+  },
   "2134390648879120602": {
     "text": "feels good to play around with The World's Fastest Voxel Engine again\n\nbtw none of the voxel work is done on GPU, generates fast enough to fly 500m/s without dips",
     "avatar": "https://pbs.twimg.com/profile_images/1929189938354180096/hENPqiK1_200x200.png",
@@ -292,6 +556,70 @@
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2134390497238306816/img/L1D21aRlqoY0UcvR.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2134390497238306816/vid/avc1/1600x900/b9rn9ArBX-tgBfQj.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2134390497238306816/vid/avc1/1280x720/P6Pz3gn-7r1hHW0g.mp4?tag=29"
+      }
+    ]
+  },
+  "2079603148612948452": {
+    "text": "infinite sized worlds, endless adventures\nwhen worldgen is so fast its almost free, you can do interesting things\ngoing back to plain old C code is very freeing",
+    "avatar": "https://pbs.twimg.com/profile_images/1929189938354180096/hENPqiK1_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2079602534952706048/img/Bb4GspcwKzd3zRJq.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2079602534952706048/vid/avc1/1600x900/xkzuOJYzcLNK2Buh.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2079602534952706048/vid/avc1/1280x720/q_kCsrHHocJ8eR8p.mp4?tag=29"
+      }
+    ]
+  },
+  "2077239499416064158": {
+    "text": "some more terrain variety\nthanks gpt-5.6-sol xhigh\npure C code, all CPU side generation, barely any CPU load here",
+    "avatar": "https://pbs.twimg.com/profile_images/1929189938354180096/hENPqiK1_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2077239199078752256/img/6mGxsVq9VQH2U8nr.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2077239199078752256/vid/avc1/1600x900/moiKyGRB7C2BF824.mp4?tag=28",
+        "fallback": "https://video.twimg.com/amplify_video/2077239199078752256/vid/avc1/1280x720/z3T3LOKOkK1Js_Ow.mp4?tag=28"
+      }
+    ]
+  },
+  "2082856012051316823": {
+    "text": "some more quick terrain flythroughs\nrainy day, coastal forest, and an arena",
+    "avatar": "https://pbs.twimg.com/profile_images/1929189938354180096/hENPqiK1_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2082854872324726784/img/ZdNmx297oMGbyaQX.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2082854872324726784/vid/avc1/1920x1080/UezZwEf5CyjwHnW1.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2082854872324726784/vid/avc1/1280x720/q7T3RWFhCydmPxNh.mp4?tag=29"
+      }
+    ]
+  },
+  "2084023049968648202": {
+    "text": "infinite worlds, towns, quests, monsters dragons and treasure, dungeons, towers, trading and fighting\n\nand all in just a single 7mb exe file\n\nmodern game engines could never",
+    "avatar": "https://pbs.twimg.com/profile_images/1929189938354180096/hENPqiK1_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2084022757646639104/img/DSNnrTcVNg6mZXLe.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2084022757646639104/vid/avc1/1600x900/1v0FDQbdPY8P_VSc.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2084022757646639104/vid/avc1/1280x720/3KFUtzaOnEFb6not.mp4?tag=29"
+      }
+    ]
+  },
+  "2130321108121383273": {
+    "text": "I made the mining game I wanted to play: you click the ore, the crew figures out the rest. No micromanagement, just watch them dig.\n\nFree demo in your browser 👇\n#indiegames #pixelart #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/HZBrpa_XEAAZtnW.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/HZBrpa_XEAAZtnW.mp4"
+      }
+    ]
+  },
+  "2135324426690277562": {
+    "text": "Cave-ins in my mining game used to come down as one flat line.\n\nNow the roof cracks into blocks that tumble, bounce and snap timber. Then the crew digs it all out.\n\nIn the closed beta of SANDSHAFT now, next in the free demo: https://bastyardin.itch.io/sandshaft\n\n#indiedev #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135324314694029312/img/K0zXIokjCHP3zjvc.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135324314694029312/vid/avc1/1280x720/uCMQz2TKu-JQ5tCI.mp4?tag=14"
       }
     ]
   },
@@ -306,6 +634,275 @@
       }
     ]
   },
+  "2135450419228762138": {
+    "text": "Blasting in my mining game used to be a cloud of smoke inside solid rock.\n\nNow the rock really flies: blocks burst out, bounce down the tunnel and roll past the miner. He's not impressed.\n\nComing to the beta soon. Free demo: https://bastyardin.itch.io/sandshaft\n\n#indiedev #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135450331261620224/img/x6tR0x-DCob6byNK.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135450331261620224/vid/avc1/1920x1080/Q4bOdzZRhIh0NWHA.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135450331261620224/vid/avc1/1280x720/udtnzRY4oIfElSa8.mp4?tag=29"
+      }
+    ]
+  },
+  "2135809022800367690": {
+    "text": "A broken post in my mining game used to turn into a heap of sand.\n\nNow it snaps, topples and hits the miner next to it. And with the post gone, the roof is next.\n\nIn SANDSHAFT's closed beta now, next in the free demo: https://bastyardin.itch.io/sandshaft\n\n#indiedev #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135808936175390720/img/gwSQufZP2-jeKUCk.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135808936175390720/vid/avc1/1080x1080/BwbCLA4NHpr9UN8Y.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135808936175390720/vid/avc1/720x720/ywdi8WS4c-6AZWhg.mp4?tag=29"
+      }
+    ]
+  },
+  "2135821895240958190": {
+    "text": "A storm in my mining game used to be a few grey bars on a blue sky.\n\nNow dark clouds roll in, lightning can hit the headframe and the wind carries off the smoke. Snow piles up on the roofs.\n\nComing to SANDSHAFT. Free demo: https://bastyardin.itch.io/sandshaft\n\n#indiedev #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135821817902231552/img/WH8s7ocU7WHhzzKw.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135821817902231552/vid/avc1/1080x1080/X-mK79KmXTZTQHtK.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135821817902231552/vid/avc1/720x720/6LG1c61Haz8jb-KH.mp4?tag=29"
+      }
+    ]
+  },
+  "2135368910681653669": {
+    "text": "You point. They dig.\n\nSANDSHAFT is the mining game I'm making. Your crew nails every ladder, props up the roof and bails the water. When the rock lets go, everybody runs.\n\nFree demo, right in your browser:\nhttps://bastyardin.itch.io/sandshaft\n\n#indiegame #pixelart #TrailerTuesday",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135368803559088128/img/pxsE6HxV5AJDN7Jp.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135368803559088128/vid/avc1/1920x1080/BlfJZBRwmxUzC9W6.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135368803559088128/vid/avc1/1280x720/2rD5Aab5MpbFDCM7.mp4?tag=29"
+      }
+    ]
+  },
+  "2134238645565436066": {
+    "text": "SANDSHAFT closed beta is looking for testers ⛏️\n\nA small mining sim: you point at the ore, your crew digs the shaft, builds ladders and hauls it up.\n\nDemo: https://bastyardin.itch.io/sandshaft\nBeta: https://discord.gg/RrjkbfsS3k\n\n#ScreenshotSaturday #incremental #pixelart #indiegame",
+    "avatar": "https://pbs.twimg.com/profile_images/2135394652006051840/UFE8j6mF_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134238498773168128/img/k1oly3Jvp8cTHf55.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134238498773168128/vid/avc1/1280x720/imAw7tLEsDsLonqQ.mp4?tag=14"
+      }
+    ]
+  },
+  "2098922266243285244": {
+    "text": "Glowing Voxels Galore in Grimorium!\n\nExcerpt from my Graphics video, check out my page for the full thing!\n\nThanks to Luke Colombero for the music!\n\nJoin the Discord Community and Wishlist on Steam, links in Bio!\n\n#Grimorium #Noita-like #roguelike #IndieGames #Gamedev",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2098922140225392640/pu/img/9r1p_8ftKLmj6wf7.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2098922140225392640/pu/vid/avc1/480x852/sy9V5nyIWntiLjvT.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2098922140225392640/pu/vid/avc1/720x1280/UpB3JO4c6Lx18YEq.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2098922140225392640/pu/vid/avc1/320x568/7YvcB5tNAz1gTSNf.mp4?tag=12"
+      }
+    ]
+  },
+  "2099509115290533984": {
+    "text": "Who says voxels all have to be cubes?\n\nExcerpt from my Graphics video, check out my page for the full thing!\n\nThanks to Luke Colombero for the music!\n\nJoin the Discord Community and Wishlist on Steam, links in Bio!\n\n#Grimorium #Noita-like #voxels #IndieGames #Minecraft",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2099509011301191681/pu/img/mwn2NsG1Uc1TxIeC.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2099509011301191681/pu/vid/avc1/480x852/cjYWysXsIn32iff0.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2099509011301191681/pu/vid/avc1/720x1280/a1ZxxpW4HQAr9cOh.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2099509011301191681/pu/vid/avc1/320x568/6eNtqpozPWlnhZbk.mp4?tag=12"
+      }
+    ]
+  },
+  "2099888068727574916": {
+    "text": "Check out my new graphics video! Full video on my page!\n\nThanks to Luke Colombero for the music!\n\nJoin the Discord Community and Wishlist on Steam, links in Bio!\n\n#Grimorium #Noita-like #roguelike #IndieGames #Gamedev",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2099887986875809792/pu/img/GyBLxgeKXd_8RaLM.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2099887986875809792/pu/vid/avc1/480x852/q5c4CLfF7cCzPN6C.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2099887986875809792/pu/vid/avc1/720x1280/HgXwBlRuRS8voFxy.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2099887986875809792/pu/vid/avc1/320x568/8YzwuuqFRQyPDgVq.mp4?tag=12"
+      }
+    ]
+  },
+  "2093005708937560551": {
+    "text": "Wishlist Grimorium on Steam! Join the Patreon to play a sandbox build! Join the Discord community! Links in Bio!\nI'm posting a backlog of daily videos from other socials until I catch up, this was originally from 07-11-26\n\nMusic by Luke Colombero https://LukeColombero.com!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2093005673688690688/pu/img/Q80L9FCztZ2DMuiY.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2093005673688690688/pu/vid/avc1/480x852/NLnWt_EOTvjCzNH9.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2093005673688690688/pu/vid/avc1/720x1280/A8bsBYoQQENZibbi.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2093005673688690688/pu/vid/avc1/320x568/nLwIvsoirlbI6bfU.mp4?tag=12"
+      }
+    ]
+  },
+  "2089864996666687929": {
+    "text": "Wishlist Grimorium on Steam! Join the Patreon to play a sandbox build! Join the Discord community! Links in Bio!\nI'm posting a backlog of daily videos from other socials until I catch up, this was originally from 06-13-26\n\nMusic by Luke Colombero https://LukeColombero.com!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2089864972431978496/pu/img/qhVZ9R4FtsFkt4M9.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2089864972431978496/pu/vid/avc1/480x852/sU2xWa5RhQiyNNkV.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2089864972431978496/pu/vid/avc1/720x1280/LXSdHkvZrIQix6nN.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2089864972431978496/pu/vid/avc1/320x568/fYczxiAYvTlSgMBw.mp4?tag=12"
+      }
+    ]
+  },
+  "2106746386158858482": {
+    "text": "This is part 1 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2106746349970477056/pu/img/9c4Arf-0SJbfiMgv.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2106746349970477056/pu/vid/avc1/480x852/9J6h-c-eRcnqAm64.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2106746349970477056/pu/vid/avc1/720x1280/djhqh8tLXcnP30Op.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2106746349970477056/pu/vid/avc1/320x568/5Kis6GwtLx59FeK5.mp4?tag=12"
+      }
+    ]
+  },
+  "2107190162681733148": {
+    "text": "This is part 2 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2107190119165730816/pu/img/v1HBqNa_R7v3LHDQ.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2107190119165730816/pu/vid/avc1/480x852/pNu5EtL2bXSey17z.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2107190119165730816/pu/vid/avc1/720x1280/1Ou-OXNaT8KzWpRS.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2107190119165730816/pu/vid/avc1/320x568/vP6MOW73Mpi6gODb.mp4?tag=12"
+      }
+    ]
+  },
+  "2107459947877278148": {
+    "text": "This is part 3 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2107459887202443265/pu/img/aqUGB956fzvclOty.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2107459887202443265/pu/vid/avc1/480x852/rLxzEiiyHndLp2l7.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2107459887202443265/pu/vid/avc1/720x1280/QT_nBy1eJWLxnHNU.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2107459887202443265/pu/vid/avc1/320x568/PyO_EDbz1bKx5sfO.mp4?tag=12"
+      }
+    ]
+  },
+  "2107833424929026455": {
+    "text": "This is part 4 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2107833383745159169/pu/img/BbCWFVEqAq6eOuMt.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2107833383745159169/pu/vid/avc1/480x852/dQEuMAm8MGxz5rPv.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2107833383745159169/pu/vid/avc1/720x1280/g9R96zLH6_PvhU22.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2107833383745159169/pu/vid/avc1/320x568/K_lC6IASPa0YHWi7.mp4?tag=12"
+      }
+    ]
+  },
+  "2108271761779212745": {
+    "text": "This is part 5 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2108271732825980928/pu/img/YC_HVvt2Q3-DBsES.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2108271732825980928/pu/vid/avc1/480x852/JY8pD_q-Zrho7QBX.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2108271732825980928/pu/vid/avc1/720x1280/S1dFZyY4oUhpzdI7.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2108271732825980928/pu/vid/avc1/320x568/ZxFWIMPSspYL4tT_.mp4?tag=12"
+      }
+    ]
+  },
+  "2108558201394188403": {
+    "text": "This is part 6 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2108558175918014465/pu/img/crmDYF9hexJqmKgv.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2108558175918014465/pu/vid/avc1/480x852/CNpYTh5ro3NVv7Ya.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2108558175918014465/pu/vid/avc1/720x1280/Lw1p43gwjpNbL_EL.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2108558175918014465/pu/vid/avc1/320x568/_jrrZSWYaWofGXV1.mp4?tag=12"
+      }
+    ]
+  },
+  "2109285439358066951": {
+    "text": "This is part 7 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2109285412078264320/pu/img/N2b9jesse-Tuhkbh.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2109285412078264320/pu/vid/avc1/480x852/MDT8IHxol8hc9XXd.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2109285412078264320/pu/vid/avc1/720x1280/1suVhRQIonWetD6c.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2109285412078264320/pu/vid/avc1/320x568/dtIsnXAo_g7LJGd7.mp4?tag=12"
+      }
+    ]
+  },
+  "2109682083987636545": {
+    "text": "This is part 8 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2109682043890098176/pu/img/gNoeIBPCB-DZlOKO.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2109682043890098176/pu/vid/avc1/480x852/nU4fIR6LD4nYJmle.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2109682043890098176/pu/vid/avc1/720x1280/LiDLrOdByfx8s29X.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2109682043890098176/pu/vid/avc1/320x568/X3N9uYMIG9XYbEwk.mp4?tag=12"
+      }
+    ]
+  },
+  "2110023025479291240": {
+    "text": "This is part 9 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2110022971288944640/pu/img/XFUvo3OTri0_TXtX.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2110022971288944640/pu/vid/avc1/480x852/ECfUcz0bQXOIhmZh.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2110022971288944640/pu/vid/avc1/720x1280/7oR6xUB0AbAp0DSz.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2110022971288944640/pu/vid/avc1/320x568/wKotP-Kwt-8vAVOS.mp4?tag=12"
+      }
+    ]
+  },
+  "2110355142788686335": {
+    "text": "This is part 10 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2110355102280155136/pu/img/npa1cp_iZQ472pAj.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2110355102280155136/pu/vid/avc1/480x852/uxhk5JESqciTWX1H.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2110355102280155136/pu/vid/avc1/720x1280/l8LYL6z2068aoNhX.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2110355102280155136/pu/vid/avc1/320x568/adWXTAxAJbckogIL.mp4?tag=12"
+      }
+    ]
+  },
+  "2110762848183890372": {
+    "text": "This is part 11 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2110762824267878400/pu/img/ffsV-fKx2_Crafbt.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2110762824267878400/pu/vid/avc1/480x852/gF0Clm83q28rB-s8.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2110762824267878400/pu/vid/avc1/720x1280/vZp38U4vaO6gT6mG.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2110762824267878400/pu/vid/avc1/320x568/UCWELX8uUSMsKYi_.mp4?tag=12"
+      }
+    ]
+  },
+  "2111095154215919815": {
+    "text": "This is part 12 of 12 of the Grimorium creature system video! \nFull vid is posted on the platforms that encourage that!\nWishlist Grimorium on Steam!\nThanks to Luke Colombero for the killer music for this video!\nSubscribe to the Patreon to play the sandbox build!\nJoin our Discord!",
+    "avatar": "https://pbs.twimg.com/profile_images/2017280636780744704/n-JIpW7A_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2111095042248982528/pu/img/nQSeF4ufPDUt1nLn.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/2111095042248982528/pu/vid/avc1/480x852/eU0Z77hUEQ7Ex12u.mp4?tag=12",
+        "ultraHD": "https://video.twimg.com/ext_tw_video/2111095042248982528/pu/vid/avc1/720x1280/gX9f5EKCKEKXPL68.mp4?tag=12",
+        "fallback": "https://video.twimg.com/ext_tw_video/2111095042248982528/pu/vid/avc1/320x568/aJQC8X2D-iXyO2pk.mp4?tag=12"
+      }
+    ]
+  },
+  "2126402176813826355": {
+    "text": "🔥 What if real-time destruction had virtually no limits?\n\nThousands of concrete fragments. Multiple walls exploding simultaneously. Massive amounts of debris simulated in real time.\n\nI've completely rewritten the Geometry Collection system and built a custom GPU compute shader simulation from the ground up.\n\nMeet MDTools: my own next-gen, modular, cross-platform, engine-agnostic and deterministic destruction technology.\n\nGPU compute, Box3D, Chaos or hybrid CPU/GPU simulation. Multiple backends, working independently or together.\n\nNo single physics engine. No one-size-fits-all solution. Just the freedom to push destruction further.\n\nAnd this is only the beginning. More coming soon! 🚀\n\n💥 What would YOU build with this? Fully destructible multiplayer worlds? Entire cities collapsing? Something even crazier?\n\n#GameDev #UnrealEngine #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/1468404291505246208/d4xRKO9x_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2126311412758888448/img/9-ltr_eZLnvk-2tb.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2126311412758888448/vid/avc1/1920x1080/nRKYZybpBG0b6Mcq.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2126311412758888448/vid/avc1/1280x720/T83In7H1CqRaa4vr.mp4?tag=29"
+      }
+    ]
+  },
   "2135452310704713982": {
     "text": "723 buildings. 81 meteors. 258 explosions. Nearly 670,000 pieces of debris, with up to 88,000 airborne simultaneously.\n\nAn entire coastal city pushed to its breaking point.\n\nThis is MDTools, the real-time procedural destruction toolkit I've been developing at Mental Drink for Unreal Engine 5.\n\nNo scripted collapses. No hand-authored animations. Everything happens dynamically at runtime. Buildings lose structural integrity, collapse under their own weight, break apart on impact and damage surrounding structures, triggering further destruction.\n\nThe biggest challenge? Making all of this run at a playable frame rate.\n\nAfter extensive multithreading, GPU-driven debris processing and physics workload optimisation, I managed to push this sequence from 20 FPS to 96 FPS on average, with a median game thread time of just 3.4 ms and not a single frame exceeding 50 ms.\n\nBut this isn't just a tech demo.\n\nMDTools is built with multiplayer and level streaming in mind and is the foundation of our upcoming game, where destruction isn't just a visual effect. It's the core of the gameplay.\n\nWe've been working on something pretty ambitious, and I can't wait to reveal more.\n\nAnnouncement coming soon.\n\nSound on. This one gets loud.\n\n#UnrealEngine #gamedev #indiedev",
     "avatar": "https://pbs.twimg.com/profile_images/1468404291505246208/d4xRKO9x_200x200.jpg",
@@ -314,6 +911,28 @@
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2135389463190913024/img/8_zjHIpJD9NGNWNx.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2135389463190913024/vid/avc1/1920x1080/HbpH3hsuhI8Wockv.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2135389463190913024/vid/avc1/1280x720/qntPhYrpNPrmVSju.mp4?tag=29"
+      }
+    ]
+  },
+  "2127107574793228651": {
+    "text": "🔥 Continuing to push MDTools further!\n\nIn my previous post, I introduced the GPU destruction pipeline and the idea behind MDTools: combining different simulation technologies to push real-time destruction beyond traditional limitations.\n\nNow I'm taking another step forward:\n\nI've been rewriting the glass destruction system to move more of the expensive processing from the CPU to the GPU.\n\nSome numbers from the destruction stress test:\n• 3,000 glass panes cracked and broken\n• 1,744 completely shattered\n• ~330,000 glass shards generated\n• 850,000+ debris pieces simulated on the GPU\n• ~33,000 destruction hits\n• Under 1 ms game-thread cost on most frames\n\nThe idea behind MDTools remains the same: no single backend, no one-size-fits-all solution. Just the freedom to choose the best approach for each problem! \n\nAnd there's still a lot more I want to do with this. More coming soon! 🚀💥\n#GameDev #UnrealEngine #UE5 #MDTools",
+    "avatar": "https://pbs.twimg.com/profile_images/1468404291505246208/d4xRKO9x_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2127074344690208770/img/jcf7ouVxt6ktjO2O.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2127074344690208770/vid/avc1/1920x1080/61QC9pw57FzCGFV7.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2127074344690208770/vid/avc1/1280x720/rtgHdqQlz9iSB74r.mp4?tag=29"
+      }
+    ]
+  },
+  "2128890825694449882": {
+    "text": "200 buildings. 4 tornadoes. 2.8 million debris pieces. All simulated on the GPU\n\nA little apocalypse scenario I put together for fun, and to stress-test MDTools in Unreal Engine 5.9 Preview.\n\nFour tornadoes tear through a city before a nuclear blast finishes the job. Every building chunk, wall fragment and piece of rubble remains part of the live simulation.\n\nA few details:\n\n• 201 destructible buildings, plus thousands of breakable walls and glass panes.\n\n• Up to 2.8 million live debris pieces at peak, with around 1.9 million generated entirely on the GPU through secondary and tertiary breakage.\n\n• Tornadoes implemented as force fields directly in the simulation shader, pulling debris into the vortex, lifting it and throwing it back out.\n\nThe CPU only decides what breaks. The GPU handles everything afterwards, including fragmentation, secondary breakage and debris simulation.\n\nMDTools is now built entirely in pure C++, with a modular architecture that opens up the possibility of supporting other game engines and platforms beyond Unreal Engine.\n\nA little overkill for a stress test? Probably.🔥🔥🔥😅\n\nWhat would you like to see pushed through this system next?\n\n#MDTools #UnrealEngine #GameDev",
+    "avatar": "https://pbs.twimg.com/profile_images/1468404291505246208/d4xRKO9x_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2128867062080770048/img/hFsDDy4FNG2xa8yy.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2128867062080770048/vid/avc1/1920x1080/8jr31Hxh6wpDcRO9.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2128867062080770048/vid/avc1/1280x720/TC-wCLUA8rxHS2nB.mp4?tag=29"
       }
     ]
   },
@@ -361,6 +980,51 @@
       }
     ]
   },
+  "2134029486584901721": {
+    "text": "I've explored a ton of density field rendering techniques, and this new approach to SDFs feels like alien technology.\nSharp mountains at any distance, overhangs, millions of rocks, planetary shadows, atmosphere, high-speed flight. All at 100+ FPS at 1080p on my 3080.\n\nCurrently adding the remaining features so mote can fully replace the Pinionfall renderer.",
+    "avatar": "https://pbs.twimg.com/profile_images/2118429984377196544/sG7WigP8_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134029238332272640/img/cqH73ruWKrQ77s3t.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134029238332272640/vid/avc1/1920x1080/2-zq7Z1ZLwV5FsX5.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2134029238332272640/vid/avc1/1280x720/dw8aXntoMH3MYsBu.mp4?tag=29"
+      }
+    ]
+  },
+  "2135482039373611033": {
+    "text": "mote's performance pass is live: 4K now runs faster than 1080p did in the previous version.\n\nFrame times on my RTX 3080 are cut in half across the board, while still generating 3,072 bricks of new terrain every single frame:\n- 1440p standing: 9.4 → 4.6 ms\n- 1440p low flight (600 m/s): 15.9 → 7.5 ms\n- 4K low flight: 24.0 → 11.5 ms\n- VRAM: 5.1 → 4.3 GB\n\nRan the pass with Opus 5.6 and the shader register-pressure wins were wild. Full numbers, links, and what actually moved the needle below 👇\n\nWhat frame times are you getting on your GPU?",
+    "avatar": "https://pbs.twimg.com/profile_images/2118429984377196544/sG7WigP8_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135481637945090048/img/AFF6BBrFwxE3SyAR.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135481637945090048/vid/avc1/1920x1080/ptkw-EBrAaMhntqU.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135481637945090048/vid/avc1/1280x720/0cxL-Xl36M801W1k.mp4?tag=29"
+      }
+    ]
+  },
+  "2108497535417635096": {
+    "text": "Water vibe💧",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2108497375589281792/img/gizTexNx9crf97KG.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2108497375589281792/vid/avc1/758x720/TsprtIQoqyQPbgAp.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2108497375589281792/vid/avc1/1538x1458/TEUXCw-roXruEHJn.mp4?tag=29"
+      }
+    ]
+  },
+  "2105966008720900321": {
+    "text": "I bet you'd love to build your own cozy waterfalls 🌊\nComing very soon!\n\n#water #waterfalls #cozy",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2105965542632738816/img/xVaqcaLDS2ZAGMjJ.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2105965542632738816/vid/avc1/1402x1080/bAPCmGDeqChXxG61.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2105965542632738816/vid/avc1/2278x1754/dOWjmbBXwviDwPBS.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2105965542632738816/vid/avc1/934x720/JtizXkQaWXQOuO6E.mp4?tag=29"
+      }
+    ]
+  },
   "2130974479564022059": {
     "text": "It's actually UNREAL - p50 14.8ms / p99 16.4ms / max 16.5ms\nThe setup\n- 8M particles, 2.6M solver cells (200×82×160)\n- 1M filled at the start, 8 particles per cell\n- 0.2m solver cell, 0.1m meshing cell\n- all in Vulkan compute\n- rtx3070, i7-10700K\n- 1080p, 60hz sim\n\nAnd I'm making a game with this XD",
     "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
@@ -369,6 +1033,87 @@
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2130970692401135617/img/0Z9lx9jAWSL9bI3Q.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2130970692401135617/vid/avc1/1920x1080/QL3zA90gKQ4szRyD.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2130970692401135617/vid/avc1/1280x720/jVyOCw2vpgOsWRpB.mp4?tag=29"
+      }
+    ]
+  },
+  "2123082055009624453": {
+    "text": "Waterfall Dreams, steam page live now!\n\nMy cozy diorama builder allows you to sculpt any waterfalls you imagine! It simules realistic 3D water at 60 fps. Sculpt the land and decorate it with nature - and water will find its path\n\nWishlist now on Steam! \nPlaytest live on itch :)",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2123067444273004544/img/Qct6h5726NoEH0Z_.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2123067444273004544/vid/avc1/1280x720/iQfv_GksZXG9sS-O.mp4?tag=29"
+      }
+    ]
+  },
+  "2114807274913063277": {
+    "text": "Terrain brush in action\n👇",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2114798740812730368/img/FouSq5Yf9q2vZg7I.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2114798740812730368/vid/avc1/1356x1080/xlFYUvgxLDhHiKgG.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2114798740812730368/vid/avc1/1908x1518/R4HV-A4TmE_CdBj9.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2114798740812730368/vid/avc1/904x720/ArCsLyibn9Hsgzlx.mp4?tag=29"
+      }
+    ]
+  },
+  "2119736300358021449": {
+    "text": "Updated water rendering a bit, look at this bubbled beauty",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2119735121288785920/img/4Dh68zx2mhXmWhgs.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2119735121288785920/vid/avc1/1582x1080/2KiS9C1sYg9vuFss.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2119735121288785920/vid/avc1/2392x1632/x1QPpfy0CxLDFTpA.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2119735121288785920/vid/avc1/1054x720/6f_T222sz1OHXxJO.mp4?tag=29"
+      }
+    ]
+  },
+  "2112177402386485393": {
+    "text": "Technological achievement here: 500k particles + instant reaction for whole-world terrain modification, at stable 60fps. Water reads collision field literally from the same texture used for meshing, so it reacts on edit in the same frame they happen\nAll in compute shaders :D\n🔽",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2112176290073579520/img/kb8vf57GRO6L4ZNA.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2112176290073579520/vid/avc1/2050x1080/0zrUcW3dIKFG989m.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2112176290073579520/vid/avc1/3792x1996/XFpaMrneCNApZvKf.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2112176290073579520/vid/avc1/1366x720/cda0ZO-bkb1G20Jl.mp4?tag=29"
+      }
+    ]
+  },
+  "2131695879144747277": {
+    "text": "Such a scene is a breze, not even close to fps problems. Playtest really has some wild level of optimisations. Also, look at these small houses preview!",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131695606695424001/img/coJFICbZ6IPMIrOv.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131695606695424001/vid/avc1/1746x1080/krU-nKT_lp5Ftf-I.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2131695606695424001/vid/avc1/2750x1700/lTInfHZAU2QKAQqZ.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131695606695424001/vid/avc1/1164x720/Q9wYmMssddvIjx3R.mp4?tag=29"
+      }
+    ]
+  },
+  "2135421943834956231": {
+    "text": "How much water can my game sustain?\nYes.",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135411906210934785/img/wvbXmpX7GP-r7PGR.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135411906210934785/vid/avc1/1924x1080/zoqAuOSygaKgYzcz.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2135411906210934785/vid/avc1/3800x2132/tsCDG2CmagY0vd7y.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135411906210934785/vid/avc1/1282x720/sa8f9FoLgqShIAjp.mp4?tag=29"
+      }
+    ]
+  },
+  "2130753417005994323": {
+    "text": "Here's high graphics preset! Same 1M particles, but on rtx3060, giving this video 5.5ms p99 frame time. Current record for this scene is 3M particles - 13.5ms p99 :)))",
+    "avatar": "https://pbs.twimg.com/profile_images/2074772093720264704/bd6f0CMi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130751966556860416/img/zlY1AP50tNFbTmdf.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130751966556860416/vid/avc1/1920x1080/K3kVlJNXB45qHR4H.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2130751966556860416/vid/avc1/1280x720/dMCVk05QIudHdsdd.mp4?tag=29"
       }
     ]
   },
@@ -383,6 +1128,61 @@
       }
     ]
   },
+  "2126736242255540726": {
+    "text": "Showcasing ViteX Physics SDK Destruction debris #GPU acceleration capabilities!\n\nOver 100 000 debris pieces at 600 FPS at 1440p native res \n\nAble to run on any #AMD #NVIDIA #INTEL GPUs\n\nThis is not running #physx #jolt #box3d or other thirdParty SDKs, but it's my own custom full Physics SDK \n\nJoin Vite's Community!\n\nhttps://discord.gg/n9zQrYFhMb\n\n#ScreenshotSaturday #gamedev #Rendering",
+    "avatar": "https://pbs.twimg.com/profile_images/1685865199742472193/LZQGyLHH_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2126731723719254016/img/QdBSO1K7m0_fmEvX.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2126731723719254016/vid/avc1/1920x1080/t_23F5GYhImw800i.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2126731723719254016/vid/avc1/1280x720/0ygwRtT24pfXCWqy.mp4?tag=29"
+      }
+    ]
+  },
+  "2129336677542088816": {
+    "text": "ViteX is the fastest #Physics SDK ever made! \n\nCapable of moving 2 million pieces of #GPU debris over 360 fps at native 1440p\n\nCheck my following post for detailed benchmark results\n\nIf you're interested in ViteX, feel free to reach out via DM\n\nJoin Vite's Community! \n\nhttp://discord.gg/n9zQrYFhMb\n\n#gamedev #rendering #programming #ScreenshotSaturday #cpp #UnrealEngine #UE5",
+    "avatar": "https://pbs.twimg.com/profile_images/1685865199742472193/LZQGyLHH_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129333207619223552/img/8Im9V4PAGpWS5ky7.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2129333207619223552/vid/avc1/1280x720/8qVPaIXnGBuCA6tc.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2129333207619223552/vid/avc1/2560x1440/ODnDOwgTpCK4LOGI.mp4?tag=29"
+      }
+    ]
+  },
+  "2124311213483917687": {
+    "text": "#UnrealEngine Vite\n\nViteX #Physics SDK is able to outperform #UE5 #Chaos latest by over 4x times the application FPS on the Cube Bunch Test scene. \n\nViteX also supports #GPU agnostic acceleration, destructible terrain, and destruction over the network, delivering high-performance, with reliable multiplayer destruction.\n\n#ScreenshotSaturday #GameDev",
+    "avatar": "https://pbs.twimg.com/profile_images/1685865199742472193/LZQGyLHH_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HXsOMwVXIAARAmG.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HXsOOPuXIAA_Tt6.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HXsOPG8WwAAgx3h.jpg?name=large"
+      }
+    ]
+  },
+  "2129338549912916343": {
+    "text": "ViteX is the  fastest fully featured physics SDK!\n\nAcross various benchmarks, it achieved:\n\n1.9× the speed of #Box3D  \n1.7× the speed of #PhysX 5  \n2.1× the speed of #Jolt\n\n*On average across the test scenarios\n\n#Gamedev #screenshotSaturday #Physics  #cpp \n#UnrealEngine #UE5",
+    "avatar": "https://pbs.twimg.com/profile_images/1685865199742472193/LZQGyLHH_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HYzts0bXAAARDm4.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HYztuf6XAAAax9D.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HYztv_SWYAEm2c8.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HYztxabXQAEVBJ4.jpg?name=large"
+      }
+    ]
+  },
   "2127408525051654559": {
     "text": "We made this SDF engine a while back, now I wonder if there'll still be space for such a thing going forward. What would it need? Browser based, AI and multiplayer native? \n\nShould it be a low-level library instead? What about Threejs or Unreal Engine compatibility? Mobile??",
     "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
@@ -390,6 +1190,144 @@
       {
         "poster": "https://pbs.twimg.com/amplify_video_thumb/2127406037242089473/img/mIUISPQhLzimMn2q.jpg?name=medium",
         "video": "https://video.twimg.com/amplify_video/2127406037242089473/vid/avc1/1268x720/qpCyiONjZjDS91ov.mp4?tag=14"
+      }
+    ]
+  },
+  "2054564384412725600": {
+    "text": "I was a bit hesitant about showing stuff like this just a month ago 😅\n\nWhen we started showcasing real-time AI + SDF sculpting, I was afraid professionals would laugh if I showed no effort on the input models. The shape strength slider was also hidden in our first iteration, so I had no choice but to at least try and knock some more interesting shapes together.\n\nNow that we're starting to focus on more powerful features and shape strength is finally unlocked, I'm starting to appreciate just playing with simple shapes.\n\nDifferent stages of production have different needs. Sometimes you want full authoring over your creations, while other times you just want to quickly explore new ideas.",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2054553813692903424/img/N-VRkD3Cd9jBdZDU.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2054553813692903424/vid/avc1/1280x720/tA7V4y4meRcyxYak.mp4?tag=27"
+      }
+    ]
+  },
+  "2134669368835596361": {
+    "text": "A study on texturing without textures, just SDF + splats in Unbound.",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2134669061044776960/img/wZzoN8_DWElK7axQ.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2134669061044776960/vid/avc1/800x480/d_f665e3bHZU35Lt.mp4?tag=14"
+      }
+    ]
+  },
+  "2133179152211865871": {
+    "text": "Realtime SDF rendering + splats + IK + auto-walk, all made with Unbound's volumetric engine.",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133178612215840768/img/Vgrt-PUXj97x7EUr.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2133178612215840768/vid/avc1/1202x720/fL0LQn5olgnmsnsI.mp4?tag=14"
+      }
+    ]
+  },
+  "2076899265180287323": {
+    "text": "I can finally talk to my followers again?!\n\nHi! we just shipped SDF + real-time AI to your browser👇\nloop . unbound . io",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2076898779739967488/img/CZi117pgIavOYkdB.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2076898779739967488/vid/avc1/1280x720/FveA0K5ouydh89QJ.mp4?tag=28"
+      }
+    ]
+  },
+  "2136392713818026016": {
+    "text": "To test some new SDF sculpting tools in Unbound I chose the one thing that I knew that has the most compound curves I could think of 🤪\nWill post a video later, time to 🎁 with kids!",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HaX9TUYWIAA7VAx.jpg?name=large"
+      }
+    ]
+  },
+  "2136373844655153395": {
+    "text": "House still quiet and I get to test new SDF tools in Unbound 🙂 🎁",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136373337085427712/img/7C8EQo2hwwJ2x5Qe.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136373337085427712/vid/avc1/1280x720/BrJ0n3c9HE7zTznh.mp4?tag=14"
+      }
+    ]
+  },
+  "2135779945884332488": {
+    "text": "Can opus 5.6 SDF?\nWe've been reworking the sculpting tools in Unbound's SDF engine to add more expressive primitives, control points, complex splines, things that make your GPU go 🪦 because of registers horrors. Anyway! It's getting places, + points because it's all editable.",
+    "avatar": "https://pbs.twimg.com/profile_images/1456609902030434307/1mcHtCXR_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HaPPk_8XQAAVOV3.jpg?name=large"
+      }
+    ]
+  },
+  "1342786223811698688": {
+    "text": "The year started with an eye-candy update, and now it ends with one: butterflies, new flowers, new scene composition, and the return of falling leaves. #voxels #gamedev #ScreenshotSaturday #ProceduralArt",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1342785353380335616/pu/img/S7DexP4uEdnn30s1.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1342785353380335616/pu/vid/1280x720/uXQUJbgOUS0LM7em.mp4?tag=10"
+      }
+    ]
+  },
+  "1296646481286324224": {
+    "text": "This real-time CPU fluid sim runs on one CPU core (with GPU rendering of course). It was a research project to find an efficient method to handle realistic water, without taxing the entire system. I think you guys know what's coming next in our voxel game. #gamedev #voxels",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1296645338585915392/pu/img/diLA11BlcYGKHIaR.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1296645338585915392/pu/vid/1280x720/Ja2IGVLRQPrqvQee.mp4?tag=10"
+      }
+    ]
+  },
+  "1209000354676760576": {
+    "text": "5 Million blades of grass, thousands of flowers and hundreds of trees coming together to make one #voxel scene that's starting to come to life. 100% #rtx using the @NVIDIAGameDev @VulkanAPI ray tracing extension. #gamedev #ProceduralArt",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1208998780164460544/pu/img/eGXwYbGqaQxwQ194.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1208998780164460544/pu/vid/1280x720/R9pbcknmlo1j5DLN.mp4?tag=10"
+      }
+    ]
+  },
+  "1235967097739423745": {
+    "text": "After adding glass, making path tracing noiseless and run 20x faster (60fps HD!), and adding experimental building tools, I created a single arch and couldn't pull myself away for the next 3 weeks. I can't wait to see what real artists can do. #voxels #sandbox #gamedev #rtx",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1235959736681414662/pu/img/hgNEgDMRMRDshlfS.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1235959736681414662/pu/vid/1280x720/4NX-6IJF7Wx1p5Sf.mp4?tag=10"
+      }
+    ]
+  },
+  "1206842454613168129": {
+    "text": "Leaves move in the wind, AO rays, collisions/walking and sculpting! Lost a bit of hair with getting all the @VulkanAPI stuff right but super happy with how everything turned out. The 27 spp AO is a bit expensive though. #rtx #gamedev #ProceduralArt",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1206841254337581056/pu/img/P0JbFSpjAHKxPLz9.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1206841254337581056/pu/vid/1280x720/XdTlkreR79k7uOKa.mp4?tag=10"
+      }
+    ]
+  },
+  "1272882766640627712": {
+    "text": "The last few months of #gamedev have been about taking our small, fixed #voxel scene and laying the foundation for a #procedural world to expand infinitely. This simple forest walk is the last one we'll take, friends, for next up is going to be some long-awaited gameplay.",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1272874129847275522/pu/img/bRQqIomuoI1eFRs6.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1272874129847275522/pu/vid/1280x720/tsleVErB3FFJJlLt.mp4?tag=10"
+      }
+    ]
+  },
+  "1282314314188075017": {
+    "text": "Voxels + Physics = A fun way to dig!\n(Don't worry: we don't rotate our voxels here, because we know better.)\n#voxels #gamedev #physics #ProceduralArt",
+    "avatar": "https://pbs.twimg.com/profile_images/1212591300232376321/iFLZfn9w_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1282307673308839937/pu/img/E0RksF-rgzotLAxB.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1282307673308839937/pu/vid/1280x720/aNr-pdugpZDqtOJ4.mp4?tag=10"
       }
     ]
   },
@@ -403,6 +1341,119 @@
       }
     ]
   },
+  "2136439690790109504": {
+    "text": "Breaking into a bunker with a saw in Cortex Command 3D. It got through the door, it got to the guy, and then the server choked.\n\n📝 Join the Cortex Command 3D waitlist: https://cortexcommand.com\n\nMake your own: https://virtualmatter.ai",
+    "avatar": "https://pbs.twimg.com/profile_images/517599993247444992/zVLSlsNa_200x200.jpeg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136439655822241792/img/CNqGgJ4lMWix9fxF.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136439655822241792/vid/avc1/480x852/8sstpCqIuvjydeAz.mp4?tag=14",
+        "ultraHD": "https://video.twimg.com/amplify_video/2136439655822241792/vid/avc1/720x1280/ZSxrQVJ5fD25lZsA.mp4?tag=14",
+        "fallback": "https://video.twimg.com/amplify_video/2136439655822241792/vid/avc1/320x568/u67qeyivDTXyreKy.mp4?tag=14"
+      }
+    ]
+  },
+  "2135331420990066708": {
+    "text": "Everything breaks in Cortex Command 3D 💥 Crates, pots and vases fracture into true micro-voxels, now in full 3D. Built with Virtual Matter, first playable very soon.\n\n📝 Join the waitlist: https://cortexcommand.com\n\n#CortexCommand #VirtualMatter #gamedev #voxels",
+    "avatar": "https://pbs.twimg.com/profile_images/517599993247444992/zVLSlsNa_200x200.jpeg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135331381471264768/img/Pyq0uJxiJrLTSCtT.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135331381471264768/vid/avc1/1280x720/Ffu0ZuRL7uYiOObD.mp4?tag=14"
+      }
+    ]
+  },
+  "2135089748486078881": {
+    "text": "More fracture testing in Cortex Command 3D 💥 Crates splinter into true micro-voxels, now in full 3D. Built with Virtual Matter, first playable coming very soon.\n\n📝 Join the waitlist: https://cortexcommand.com\n\n#CortexCommand #VirtualMatter #gamedev #voxels",
+    "avatar": "https://pbs.twimg.com/profile_images/517599993247444992/zVLSlsNa_200x200.jpeg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135089722791763969/img/ckmIA3ZlW8uNwEnZ.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135089722791763969/vid/avc1/1280x720/GY_z-c8N5salUz-6.mp4?tag=14"
+      }
+    ]
+  },
+  "2001851029034557502": {
+    "text": "One of the coolest happy accidents I've seen Lay of the Land's procedural generation make has to be this river perfectly snaking its way under this structure. #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2001848175121031168/img/fdxGy7LMxBYyhSyo.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2001848175121031168/vid/avc1/1280x720/iotCYnPK3aOrPQgZ.mp4?tag=14"
+      }
+    ]
+  },
+  "1942794755425087500": {
+    "text": "I've made a bunch of optimizations to the voxel simulations in Lay of the Land. Thousands of moving voxels can now be simulated with little performance loss. Also you can now become buried in sand. #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/1942786315726061568/img/V2AmLFOruSQhQhXw.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/1942786315726061568/vid/avc1/1280x720/YaiyQI5p5ChDvgY2.mp4?tag=14"
+      }
+    ]
+  },
+  "2009480042594881681": {
+    "text": "Sometimes in Lay of the Land you just can't shake the feeling you're being watched... #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2009473960015245312/img/Z2ZGOyK3Eql-sEvL.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2009473960015245312/vid/avc1/1280x720/cd8DOTztvsNFBBrN.mp4?tag=14"
+      }
+    ]
+  },
+  "2083083879242772690": {
+    "text": "Here's a sneak peak at the new cooking system coming to Lay of the Land. #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2083083220573437952/img/EQhT6rmS7Q0c_Ly8.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2083083220573437952/vid/avc1/1280x720/aC8IX6Mmcyb1BCOg.mp4?tag=14"
+      }
+    ]
+  },
+  "2061314913247826028": {
+    "text": "Portals are coming to Lay of the Land. Soon you'll be able to easily connect different parts of your world together! #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2061311929994633216/img/e4AVmAG9eGAQGFag.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2061311929994633216/vid/avc1/1280x720/0x3Xe6ygqkY1XNTX.mp4?tag=14"
+      }
+    ]
+  },
+  "2012041513581363229": {
+    "text": "Nothing ominous about this at all. #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2012040479484047360/img/62hxOuchdI-Iji7r.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2012040479484047360/vid/avc1/1280x720/5-LwdI379M66wbyS.mp4?tag=14"
+      }
+    ]
+  },
+  "2110212673069793631": {
+    "text": "The Multiplayer Update for Lay of the Land is out now on Steam! You can now play in split screen co-op with up to 4 of your friends. You can play online using Steam Remote Play Together. #gamedev #indiedev #voxelgame #voxelart #voxel #procedural #UnrealEngine",
+    "avatar": "https://pbs.twimg.com/profile_images/1284743062451703809/wqrI6kMd_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2110204040726646785/img/M9SZIk06zAClTJ69.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2110204040726646785/vid/avc1/1280x720/uIhAhmrke9X4anpw.mp4?tag=14"
+      }
+    ]
+  },
+  "2075679514819276801": {
+    "text": "The BEST way to demonstrate our upcoming physics destruction feature in Brickadia:",
+    "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2075677911777177600/img/9gdOA84weATy9V8K.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2075677911777177600/vid/avc1/1920x1080/MImr65qKP7FPotBs.mp4?tag=28",
+        "fallback": "https://video.twimg.com/amplify_video/2075677911777177600/vid/avc1/1280x720/gpZ4fgnSBwEwG1cn.mp4?tag=28"
+      }
+    ]
+  },
   "2135105115258540119": {
     "text": "Here's another look at terrain destruction, which is currently available in our recently released Destruction Update for our game! 🌳💥",
     "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
@@ -412,6 +1463,27 @@
         "video": "https://video.twimg.com/amplify_video/2135101983895994368/vid/avc1/1920x1080/y0lBEryEUP6xISxP.mp4?tag=29",
         "ultraHD": "https://video.twimg.com/amplify_video/2135101983895994368/vid/avc1/3840x2160/oOnK01Mm2cft7BHR.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2135101983895994368/vid/avc1/1280x720/bTHZWE6z0h9MjlhL.mp4?tag=29"
+      }
+    ]
+  },
+  "1656348135189250085": {
+    "text": "We've been hard at work developing advanced collision detection to let you build and edit movable physics contraptions of epic scale. Watch our first insane physics trailer!\n\nRead our new *very* technical blogpost here: https://brickadia.com/blog/devlog-4/\n\n#UnrealEngine #UE5 #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1656333329086464000/pu/img/cQ3FRKCTibihUr6w.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1656333329086464000/pu/vid/1280x720/kjRvQj-TicQh-N5y.mp4?tag=12"
+      }
+    ]
+  },
+  "2129343147939668013": {
+    "text": "To showcase the major work we've been doing recently with our game's Destruction system, we converted Epic Games' city sample into a testing ground!",
+    "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129341868106448896/img/7xtCyG-UXSbiIixc.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2129341868106448896/vid/avc1/1920x1080/P7RgLZzjyuB6ILiT.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2129341868106448896/vid/avc1/1280x720/4GkBKkdTXuQ3XL2f.mp4?tag=29"
       }
     ]
   },
@@ -447,6 +1519,342 @@
         "video": "https://video.twimg.com/amplify_video/2134322238166048768/vid/avc1/1920x1080/6KXApTge6825Xd7P.mp4?tag=29",
         "ultraHD": "https://video.twimg.com/amplify_video/2134322238166048768/vid/avc1/3840x2160/GCtIPHgLLyBgCIUb.mp4?tag=29",
         "fallback": "https://video.twimg.com/amplify_video/2134322238166048768/vid/avc1/1280x720/DgLUAbZjgGGkLuLa.mp4?tag=29"
+      }
+    ]
+  },
+  "2130397692677505165": {
+    "text": "Destroy everything with your own hands with this upcoming feature in our game! Go big and wreak havoc!",
+    "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130396484873170944/img/ewAf-smXrDOWL2Wj.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130396484873170944/vid/avc1/1920x1080/E15oT69MqxGsVyA7.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2130396484873170944/vid/avc1/1280x720/LkTiAl3a0H01ymuA.mp4?tag=29"
+      }
+    ]
+  },
+  "2135475576152666264": {
+    "text": "1x speed timelapse of our game's physics destruction.",
+    "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135475110983401472/img/NLDwQQLttmS3lGDu.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135475110983401472/vid/avc1/1920x1080/cjHNlXfc924GyG4V.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2135475110983401472/vid/avc1/3840x2160/o117c9iVTAc4o42F.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2135475110983401472/vid/avc1/1280x720/qn6wsmILO8OHrl57.mp4?tag=29"
+      }
+    ]
+  },
+  "2131500324485820742": {
+    "text": "Here's some extra footage of our in-game multiplayer physics destruction in action!",
+    "avatar": "https://pbs.twimg.com/profile_images/1920732167988006912/9_M2vI05_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131497451165196289/img/bT7pv9asoa9E9fen.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131497451165196289/vid/avc1/1920x1080/1OGRwgHGer16bAtj.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2131497451165196289/vid/avc1/3840x2160/3gXnDagpUc1dUWN_.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131497451165196289/vid/avc1/1280x720/OIweOCH_WPQuqMWb.mp4?tag=29"
+      }
+    ]
+  },
+  "1846465831384793270": {
+    "text": "Voxel Plugin 2 will support runtime nanite & nanite tessellation\n\nYou'll be able to paint any material, anywhere\n\nComing early next year",
+    "avatar": "https://pbs.twimg.com/profile_images/1702656018130321408/_dmzZ4DG_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1846465702837747712/pu/img/6Q-JOuDZk3IAnseh.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1846465702837747712/pu/vid/avc1/1000x720/ed9KhvAFVCk0m30U.mp4?tag=12"
+      }
+    ]
+  },
+  "1654309035825324032": {
+    "text": "Life-sized Mars in Unreal Engine 5 using Voxel Plugin 2.0\n\nThat planet actually has a radius of 3,389.5 km\n\n1/3\n\n#UE5 #voxel #gamedev #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/1702656018130321408/_dmzZ4DG_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1654307109939314688/pu/img/XNvgVy1kX6a9Md3G.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1654307109939314688/pu/vid/1066x720/vyZAAWwqVXxlRgwb.mp4?tag=12"
+      }
+    ]
+  },
+  "1928842722548326587": {
+    "text": "How to make a cave in Voxel Plugin under 2 min\n\nIf you are in Orlando I can do live demos!",
+    "avatar": "https://pbs.twimg.com/profile_images/1702656018130321408/_dmzZ4DG_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/1928841394568724480/img/XrcMlQKoA7o55-6N.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/1928841394568724480/vid/avc1/1280x720/lvjL-LQD2ppIGz95.mp4?tag=14"
+      }
+    ]
+  },
+  "1672420093672792065": {
+    "text": "Lumen support in Voxel Plugin 2\n\n1/3\n\n#UE5 #voxel #gamedev #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/1702656018130321408/_dmzZ4DG_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1672418578224611329/pu/img/VAy6YrDiqazXzwM-.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1672418578224611329/pu/vid/1174x720/h768NIWGkFbRa7-n.mp4?tag=12"
+      }
+    ]
+  },
+  "1840470720347787531": {
+    "text": "Announcing Voxel Plugin 2 \n\nRuntime Nanite\nNanite Tessellation\nRuntime Lumen\nUnlimited Materials\n\nRelease early 2025\n\n#ue5 #gamedev #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/1702656018130321408/_dmzZ4DG_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1840464474366472192/pu/img/ox6XP3A9lEIbfafl.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1840464474366472192/pu/vid/avc1/1280x720/DTzNMgkYX2ERzmsY.mp4?tag=12"
+      }
+    ]
+  },
+  "1501169787363282947": {
+    "text": "Here's a fun idea: adding a physics-simulated mesh to voxel landmass actors, and snapping them to it\n\n#ue4 #ue5 #voxel #gamedev #indiedev",
+    "avatar": "https://pbs.twimg.com/profile_images/1702656018130321408/_dmzZ4DG_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1501169066098270213/pu/img/-jTIr1zwbDza0Eiu.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1501169066098270213/pu/vid/1254x720/qoquoBL6pohUBcrC.mp4?tag=12"
+      }
+    ]
+  },
+  "950056997847814145": {
+    "text": "Create breathtaking worlds that can be destroyed, harvested and built-upon by their players. Available now for #unity3d and #UE4 http://www.voxelfarm.com/getvoxelfarm.html",
+    "avatar": "https://pbs.twimg.com/profile_images/893532722727075840/GnQLvBcv_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/950055522018955264/pu/img/woPQ98raWzRnX4g5.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/950055522018955264/pu/vid/1280x720/mScIqRSgtjtB65zG.mp4"
+      }
+    ]
+  },
+  "1148610773503135744": {
+    "text": "World edition tools work faster in the 3.0.1.7 release; players and users can see the results of their actions in a much quicker way.",
+    "avatar": "https://pbs.twimg.com/profile_images/893532722727075840/GnQLvBcv_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1148606251909169152/pu/img/ftU8lFb611NaHcl0.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1148606251909169152/pu/vid/1280x720/ocxiKlMkM8pWxFug.mp4?tag=10"
+      }
+    ]
+  },
+  "1148602346336849920": {
+    "text": "The 3.0.1.7 release brings a much more optimized engine core. The improvements in scene management and streaming enable to deliver more content on the screen, at faster speeds, and where it visually matters.",
+    "avatar": "https://pbs.twimg.com/profile_images/893532722727075840/GnQLvBcv_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1148600888585588737/pu/img/6NrVb1xUws5YF1Dw.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1148600888585588737/pu/vid/1280x720/f39xgS7218eM4HJo.mp4?tag=10"
+      }
+    ]
+  },
+  "936975862397915136": {
+    "text": "Also in the next Voxel Farm 3.0.1.4 release, you can use any FBX model as a reference for voxel edition in Voxel Studio. This helps creating complex scenes and it is quite useful if you need to match voxel content with level geometry from #unity3d and #UE4",
+    "avatar": "https://pbs.twimg.com/profile_images/893532722727075840/GnQLvBcv_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/936975379553837056/pu/img/eHnNdm9ulUW6i7xP.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/936975379553837056/pu/vid/1280x720/EM9q0qTVxDJDCrNv.mp4"
+      }
+    ]
+  },
+  "1148598475640250368": {
+    "text": "The 3.0.1.7 release is all about optimization. The plugin for #unity3d was almost entirely rewritten to maximize performance and maintain smooth framerates.",
+    "avatar": "https://pbs.twimg.com/profile_images/893532722727075840/GnQLvBcv_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1148597495838195712/pu/img/Bp-4FH9mHT0wUuwo.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1148597495838195712/pu/vid/1280x720/rXNterj0qQ4QoAxb.mp4?tag=10"
+      }
+    ]
+  },
+  "2046638365156495369": {
+    "text": "Version 1.22.0 stable, the \"Fishing, Mechanisms, Metalworking and More\" update is now available for everyone! \nhttps://www.vintagestory.at/blog.html/news/1220-fishing-mechanisms-metalworking-and-more-r441/\n\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/HGceLNlX0AAAULy.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/HGceLNlX0AAAULy.mp4"
+      }
+    ]
+  },
+  "2090033928425840929": {
+    "text": "Fancy mechanical power stuff...\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2090027951572004864/img/Q-qS61GKLBn6A6Ps.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2090027951572004864/vid/avc1/1314x720/uWlTvX8PWKtONRKR.mp4?tag=14"
+      }
+    ]
+  },
+  "2094750831555854552": {
+    "text": "Who doesn't fancy some heavy metal 🤘\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2094750129244762112/img/Q3AqS1ty6_74GZTH.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2094750129244762112/vid/avc1/1088x720/3JGTVt8RIHgePtth.mp4?tag=14"
+      }
+    ]
+  },
+  "2016878413991010417": {
+    "text": "Once again X deleted the post x.x\nHere's a repost:\nWrote a smol rivulet riverbed carving algorithm so they don't look unnaturally placed during world generation.\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/G_1kKKdbYAAAbgw.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/G_1kKKdbYAAAbgw.mp4"
+      }
+    ]
+  },
+  "2043646328727609432": {
+    "text": "Progress!\n\nv1.22.0-rc.8 Special release!\nhttps://www.vintagestory.at/blog.html/news/1220-rc8-fishing-mechanisms-metalworking-and-more-r440/\n\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/HFx8ucQXcAAHsiH.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/HFx8ucQXcAAHsiH.mp4"
+      }
+    ]
+  },
+  "1995856474179076141": {
+    "text": "Fun stuff\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/G7KxLQJXcAAdskD.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/G7KxLQJXcAAdskD.mp4"
+      }
+    ]
+  },
+  "2115422229605536212": {
+    "text": "WIP Weapon swings\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2115421076792508417/img/XKx6A5Wi_2r8I2Oy.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2115421076792508417/vid/avc1/1316x710/whcviadIZ0W71Fik.mp4?tag=14"
+      }
+    ]
+  },
+  "1990859871747555431": {
+    "text": "Everything has its limits 😈\n#vintagestory #voxelart #voxel #sandbox #survivalgames #pixelart",
+    "avatar": "https://pbs.twimg.com/profile_images/793528772289060864/Bq149UAz_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/G6D0ZN-XoAAlFzr.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/G6D0ZN-XoAAlFzr.mp4"
+      }
+    ]
+  },
+  "1934944123921863166": {
+    "text": "In development: Teardown Multiplayer\n\nWe're hard at work making Teardown even more chaotic, because why destroy alone when you can destroy together? Team Deathmatch 8-Players. Yes, it’s as glorious and messy as it sounds. 💥🔨🧨\n\n#TeardownGame #Multiplayer #TeardownMultiplayer",
+    "avatar": "https://pbs.twimg.com/profile_images/1986356337463144448/z4yK-g7u_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/1934933046979121157/img/hFhHqIzLT8rvg9kV.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/1934933046979121157/vid/avc1/1280x720/MIFtuNoLZX6qjYjV.mp4?tag=14"
+      }
+    ]
+  },
+  "1510972538310074373": {
+    "text": "Version 1.0 will be spiced up with new particle effects!",
+    "avatar": "https://pbs.twimg.com/profile_images/1986356337463144448/z4yK-g7u_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1510972138530000914/pu/img/yooTVJq1WqGc2oI6.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1510972138530000914/pu/vid/1280x720/q2uLEAjclDlFd_hu.mp4?tag=12"
+      }
+    ]
+  },
+  "1940743090631070157": {
+    "text": "In Development: Teardown Multiplayer\n\n👥 We had a blast testing Deathmatch and Sandbox on a modded map today. Huge thanks to Ozjackaroo for letting us wreck “French Town” in Multiplayer! 🧨💣💥",
+    "avatar": "https://pbs.twimg.com/profile_images/1986356337463144448/z4yK-g7u_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/1940741654509465600/img/GBDzb-EMcCTwl2nR.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/1940741654509465600/vid/avc1/1280x720/lU6nbJ7NAWHDoXTR.mp4?tag=14"
+      }
+    ]
+  },
+  "2130291737046229496": {
+    "text": "🏁 TEARDOWN RALLY IS OUT NOW! 💥\n\n8 tracks. 4 racing modes. Up to 12 players!\n\nRace, wreck, sabotage and jump back into the action! 🏎️💨\n\nThe new Rally game mode is FREE for all Teardown players on PC, PS5 and Xbox Series X|S!\n\nLet's race! 🔥",
+    "avatar": "https://pbs.twimg.com/profile_images/1986356337463144448/z4yK-g7u_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130276557121875968/img/N9CtzykSg3W33BpK.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130276557121875968/vid/avc1/1280x720/NYa7Zv9ve0awcc2y.mp4?tag=14"
+      }
+    ]
+  },
+  "1089146582241603585": {
+    "text": "Chemistry lessons in #Noita: Water is more dense than oil, hence oil floats on top of water. Oil is also flammable and while it burns the water evaporates to steam, which then condenses in the ceiling and rains down again. #screenshotsaturday",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1089143698447843330/pu/img/4YFkvuVEd0NEHRGm.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1089143698447843330/pu/vid/518x1040/6usSPJw3dWpRlJ1t.mp4?tag=6",
+        "fallback": "https://video.twimg.com/ext_tw_video/1089143698447843330/pu/vid/320x642/EzXeBOJQJv9Kvj6l.mp4?tag=6"
+      }
+    ]
+  },
+  "990255331329626113": {
+    "text": "Killing the enemy by exploding the barrels. The problem was that the leg was set on fire and the explosion catapulted it into the vat of oil. #noita #screenshotsaturday",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/990250683877249025/pu/img/hsFRWjH6fB44FpJy.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/990250683877249025/pu/vid/446x360/Mzan6dq-59XxDxat.mp4?tag=3"
+      }
+    ]
+  },
+  "1246089041960939520": {
+    "text": "Some work in progress procedural plants.\n\n(The player character's lively colours are just a compression artifact!)",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/EUr-RMZWoAAx77M.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/EUr-RMZWoAAx77M.mp4"
+      }
+    ]
+  },
+  "1073942750712786945": {
+    "text": "Our advanced AI found the optimal tactical position under a burning bridge, on the top of a pile of dry gunpowder. #noita #pixelphysics #gamedev #screenshotsaturday #madewithfallingeverything",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/Dudm-suXgAETVLG.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/Dudm-suXgAETVLG.mp4"
+      }
+    ]
+  },
+  "926459964046172160": {
+    "text": "Cover shooter #Noita",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/tweet_video_thumb/DNtyQriW0AAzQ65.jpg?name=medium",
+        "video": "https://video.twimg.com/tweet_video/DNtyQriW0AAzQ65.mp4"
+      }
+    ]
+  },
+  "1051151831559299073": {
+    "text": "𝕿𝖍𝖊𝖗𝖊 𝖜𝖎𝖑𝖑 𝖇𝖊 𝖇𝖑𝖔𝖔𝖉 #noita #screenshotsaturday",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1051150818286690304/pu/img/QSBB4NxX40CDdkjS.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1051150818286690304/pu/vid/600x600/kGQPbZ7beOY4P-li.mp4?tag=5"
+      }
+    ]
+  },
+  "1167089022029709313": {
+    "text": "Noita - the roguelite where every pixel is simulated - \nis coming to early access September 24th!\n\nThe game will be available on Steam, Humble Store and \nhttp://itch.io.\n\nWishlist Noita here:\nhttps://store.steampowered.com/app/881100/Noita/\n\nHere's our early access launch date trailer:",
+    "avatar": "https://pbs.twimg.com/profile_images/885490319818674176/Xqfzb_pn_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1167088095063420929/pu/img/n3-AOdef8HEuvzec.jpg?name=medium",
+        "video": "https://video.twimg.com/ext_tw_video/1167088095063420929/pu/vid/1280x720/g__7fjiCzK6IigqB.mp4?tag=10"
       }
     ]
   }

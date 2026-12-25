@@ -14,6 +14,7 @@ const requested = list
   .find((row) => row.project === linked)
   ?.items.find((d) => d.items.length && demoId(d) === params.get("demo"));
 const [opened, setOpened] = createSignal<Demo | undefined>(requested);
+const year = new Date().getFullYear();
 
 function Media(props: { clip: Clip; demo: Demo }) {
   const clip = props.clip;
@@ -172,7 +173,7 @@ function Thumbnail(props: { demo: Demo; name: string }) {
     ? "Original post by " + props.name + " " + demo.label
     : demo.label;
   const [poster, setPoster] = createSignal(clip?.poster);
-  const caption = demo.date?.split(",")[0] ?? demo.label;
+  const caption = demo.date?.replace(", " + year, "") ?? demo.label;
   return (
     <div class="demo" classList={{ "link-only": !clip }}>
       <Show when={clip}>
@@ -218,6 +219,26 @@ function Entry(props: { project: Project; items: Demo[] }) {
   const { project: p, items } = props;
   const by = p.handle?.label ?? p.name;
   const current = () => items.find((item) => item === opened());
+  let strip!: HTMLDivElement;
+  const [previous, setPrevious] = createSignal(false);
+  const [next, setNext] = createSignal(false);
+  function measure() {
+    setPrevious(strip.scrollLeft > 1);
+    setNext(strip.scrollWidth - strip.clientWidth - strip.scrollLeft > 1);
+  }
+  onMount(() => {
+    if (items.length < 3) return;
+    const resize = new ResizeObserver(measure);
+    resize.observe(strip);
+    onCleanup(() => resize.disconnect());
+  });
+  function move(direction: number) {
+    const step =
+      strip.children[1].getBoundingClientRect().left -
+      strip.children[0].getBoundingClientRect().left;
+    const visible = Math.max(1, Math.round(strip.clientWidth / step));
+    strip.scrollBy({ left: direction * visible * step });
+  }
   return (
     <li id={p.id}>
       <div class="row">
@@ -266,8 +287,26 @@ function Entry(props: { project: Project; items: Demo[] }) {
               </Show>
             )}
           </Show>
+          <Show when={previous() || next()}>
+            <div class="browse">
+              <button
+                aria-label={"Previous posts by " + by}
+                disabled={!previous()}
+                onClick={() => move(-1)}
+              >
+                <ChevronLeft size={17} />
+              </button>
+              <button
+                aria-label={"Next posts by " + by}
+                disabled={!next()}
+                onClick={() => move(1)}
+              >
+                <ChevronRight size={17} />
+              </button>
+            </div>
+          </Show>
         </div>
-        <div class="posts">
+        <div class="posts" ref={strip} onScroll={measure}>
           <For each={items}>
             {(demo) => <Thumbnail demo={demo} name={by} />}
           </For>

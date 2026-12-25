@@ -75,30 +75,38 @@ async function lookup(url: URL): Promise<Post> {
     media: tweet.media?.all ?? [],
   };
 }
-const data: Record<string, { text: string; avatar: string; items: Clip[] }> =
-  {};
-for (const project of projects) {
-  for (const { url } of project.links) {
-    const id = postId(url);
-    if (!id || !url.startsWith(profile(project) + "/status/")) continue;
-    const link = new URL(url);
-    const post = await lookup(link);
-    if (post.handle.toLowerCase() !== link.pathname.split("/")[1].toLowerCase())
-      throw new Error("Check credit for " + url);
-    if (post.media.length)
-      data[id] = {
-        text: post.text,
-        avatar: cdn(
-          post.profile,
-          post.profile.startsWith(
-            "https://abs.twimg.com/sticky/default_profile_images/",
-          )
-            ? "abs.twimg.com"
-            : "pbs.twimg.com",
-        ).href,
-        items: post.media.map(resolve),
-      };
-  }
+async function resolvePost(url: string) {
+  const link = new URL(url);
+  const post = await lookup(link);
+  if (post.handle.toLowerCase() !== link.pathname.split("/")[1].toLowerCase())
+    throw new Error("Check credit for " + url);
+  if (!post.media.length) return;
+  const host = post.profile.startsWith(
+    "https://abs.twimg.com/sticky/default_profile_images/",
+  )
+    ? "abs.twimg.com"
+    : "pbs.twimg.com";
+  return {
+    text: post.text,
+    avatar: cdn(post.profile, host).href,
+    items: post.media.map(resolve),
+  };
+}
+
+const sources = projects.flatMap((project) =>
+  project.links.filter(
+    ({ url }) => postId(url) && url.startsWith(profile(project) + "/status/"),
+  ),
+);
+// Limit concurrent lookups and keep the cache in README order.
+const data: Record<string, Awaited<ReturnType<typeof resolvePost>>> = {};
+const batchSize = 3;
+for (let i = 0; i < sources.length; i += batchSize) {
+  const batch = sources.slice(i, i + batchSize);
+  const posts = await Promise.all(batch.map(({ url }) => resolvePost(url)));
+  batch.forEach(({ url }, j) => {
+    data[postId(url)!] = posts[j];
+  });
 }
 await writeFile(
   new URL("../src/posts.json", import.meta.url),

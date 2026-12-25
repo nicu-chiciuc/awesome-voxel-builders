@@ -106,6 +106,12 @@ test("each cached post belongs to one creator and media stays on the original ho
     const entries = demos(p);
     assert(entries.length);
     assert.equal(new Set(entries.map((d) => d.url)).size, entries.length);
+    const videos = entries.map((d) => d.items[0]?.video).filter(Boolean);
+    assert.equal(
+      new Set(videos).size,
+      videos.length,
+      p.name + " repeats a video",
+    );
     for (const demo of entries) {
       assert(p.links.some((l) => l.url === demo.url));
       if (!demo.avatar) continue;
@@ -126,16 +132,23 @@ test("each cached post belongs to one creator and media stays on the original ho
 
 test("each post has one preview even when it contains a gallery", () => {
   const byId = (id: string) => demos(projects.find((p) => p.id === id)!);
-  assert.deepEqual(
-    byId("jovan").map((d) => d.items.length),
-    [1, 20, 1, 1],
+  const jovan = byId("jovan");
+  assert.equal(
+    jovan.find((d) => demoId(d) === "2135507582018003154")?.items.length,
+    20,
   );
+  assert.equal(new Set(jovan.map(demoId)).size, jovan.length);
   assert(!byId("cory").some((d) => d.url.includes("/Data01/")));
   assert.match(byId("vrchat")[0].items[0].video!, /x1080\//);
-  assert.match(byId("jovan")[0].items[0].ultraHD!, /x2160\//);
+  assert.match(
+    jovan.find((d) => d.label === "Colored light")!.items[0].ultraHD!,
+    /x2160\//,
+  );
+  assert(byId("lay-of-the-land").some((d) => demoId(d) === "image"));
+  assert.deepEqual(byId("veloren").map(demoId), ["video"]);
 });
 
-test("refresh generates one stable preview per illustrated source without changing the catalog", () => {
+test("refresh previews the first four illustrated demos without dropping later sources", () => {
   const withoutImages = markdown.replace(/^\[<img .+\r?\n\r?\n/gm, "");
   assert.deepEqual(parseCatalog(withoutImages), projects);
   assert.equal(
@@ -156,6 +169,7 @@ test("refresh generates one stable preview per illustrated source without changi
     projects.flatMap((p) =>
       demos(p)
         .filter((d) => d.items[0]?.poster)
+        .slice(0, 4)
         .map((d) => [p.id, demoId(d)]),
     ),
   );

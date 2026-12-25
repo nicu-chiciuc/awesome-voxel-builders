@@ -43,13 +43,13 @@ test("one row per creator with direct source links and playback only on request"
   );
   const sources = row.getByRole("link", { name: /Original post by @idobbins/ });
   await expect(sources.nth(0)).toHaveAttribute("href", /2131884555707863115$/);
-  await expect(sources.nth(1)).toHaveAttribute("href", /2135881804590825716$/);
-  await row.locator(".poster").nth(1).click();
+  await expect(sources.nth(2)).toHaveAttribute("href", /2135881804590825716$/);
+  await row.getByRole("button", { name: /Truck impact/ }).click();
   await expect(row.getByText("Open original")).toHaveAttribute(
     "href",
     /2135881804590825716$/,
   );
-  await page.locator("#jovan .poster").first().click();
+  await page.getByRole("button", { name: /Colored light/ }).click();
   await expect(page.locator("#jovan .screen a")).toBeVisible();
   expect(requests.slice(-3).map((url) => url.match(/x(\d+)\//)?.[1])).toEqual([
     "2160",
@@ -71,10 +71,29 @@ test("game links land on the right entry in the same list", async ({
     "src",
     /youtube-nocookie.com\/embed\/RsKU42ic850/,
   );
-  await page.getByRole("button", { name: "Close" }).click();
+  await page.getByRole("button", { name: "Close", exact: true }).click();
   await expect(page.locator("iframe")).toHaveCount(0);
   await expect(page.locator("#cory")).toBeAttached();
   await expect(page.locator("blockquote")).toHaveCount(0);
+});
+
+test("desktop readers can page through a long row with a mouse or keyboard", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const row = page.locator("#jovan");
+  const next = row.getByRole("button", { name: /Next posts/ });
+  const previous = row.getByRole("button", { name: /Previous posts/ });
+  await expect(page.locator("#bennett .browse")).toHaveCount(0);
+  await expect(previous).toBeDisabled();
+  await expect(row.locator(".poster").last()).not.toBeInViewport();
+  await next.click();
+  await expect(row.locator(".poster").last()).toBeInViewport({ ratio: 0.99 });
+  await expect(next).toBeDisabled();
+  await previous.press("Enter");
+  await expect(previous).toBeDisabled();
+  await expect(row.locator(".poster").first()).toBeInViewport({ ratio: 0.99 });
+  await expect(page.locator(".player")).toHaveCount(0);
 });
 
 test("small touch screens scroll through posts without widening the page", async ({
@@ -98,7 +117,31 @@ test("small touch screens scroll through posts without widening the page", async
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
-  await expect(row.locator(".poster")).toHaveCount(4);
+  const strip = row.locator(".posts");
+  await expect(row.locator(".browse")).toBeHidden();
+  await expect(row.locator(".poster").nth(2)).toBeInViewport();
+  await expect(row.locator(".poster").nth(2)).not.toBeInViewport({
+    ratio: 0.5,
+  });
+  const box = (await strip.boundingBox())!;
+  const session = await page.context().newCDPSession(page);
+  for (let step = 0; step <= 10; step++) {
+    await session.send("Input.dispatchTouchEvent", {
+      type: step ? "touchMove" : "touchStart",
+      touchPoints: [{ x: box.x + 275 - step * 24, y: box.y + 35 }],
+    });
+  }
+  await session.send("Input.dispatchTouchEvent", {
+    type: "touchEnd",
+    touchPoints: [],
+  });
+  await expect
+    .poll(() => strip.evaluate((el) => el.scrollLeft))
+    .toBeGreaterThan(120);
+  await expect(page.locator(".player")).toHaveCount(0);
+  expect(
+    await page.locator("#cory .posts").evaluate((el) => el.scrollLeft),
+  ).toBe(0);
   await row.getByText("20 photos").tap();
   await row.getByRole("button", { name: "Next image" }).tap();
   await expect(row.locator(".toolbar")).toContainText("2 / 20");
@@ -148,13 +191,13 @@ test("a single list preserves the projects and doesn't repeat creator demos", as
     "href",
     "https://brickadia.com/",
   );
-  await expect(row.locator(".poster")).toHaveCount(4);
-  await expect(page.locator("#water .handle")).toHaveText("@johnlin9665");
+  expect(await row.locator(".poster").count()).toBeGreaterThan(4);
+  await expect(page.locator("#water .handle")).toHaveText("@ProgrammerLin");
   await expect(page.locator("#ue5 .handle")).toHaveText("@bw2012");
   await expect(page.locator("#cortex .project")).toHaveText(
     "Cortex Command 3D",
   );
-  await expect(page.locator("#noita .name")).toHaveText("Nolla Games");
+  await expect(page.locator("#noita .name")).toContainText("Nolla Games");
   await expect(page.locator("#noita .project")).toHaveText("Noita");
   expect(
     await page.evaluate(
@@ -177,12 +220,12 @@ test("opening a clip shows only that author's original post and expands long tex
   );
   await page.locator("#vrchat .poster").first().click();
   await expect(quote).toHaveText(posts["2136286306468548871"].text);
-  await page.locator("#mdtools .poster").click();
+  await page.getByRole("button", { name: /Meteor barrage/ }).click();
   await page.getByRole("button", { name: "Show more" }).click();
   expect(await quote.textContent()).toEqual(posts["2135452310704713982"].text);
   expect(await quote.evaluate((q) => q.scrollHeight === q.clientHeight)).toBe(
     true,
   );
-  await page.getByRole("button", { name: "Close" }).click();
+  await page.getByRole("button", { name: "Close", exact: true }).click();
   await expect(quote).toHaveCount(0);
 });

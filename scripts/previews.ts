@@ -10,7 +10,9 @@ function escapeAttribute(value: string) {
 }
 
 function thumbnails(p: Project) {
-  const items = demos(p).filter((d) => d.items[0]?.poster);
+  const items = demos(p)
+    .filter((d) => d.items[0]?.poster)
+    .slice(0, 4);
   const width =
     items.length === 1
       ? 288

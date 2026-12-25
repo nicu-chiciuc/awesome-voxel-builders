@@ -6,6 +6,8 @@
 
 Give each person, team or studio one heading under **Creators**. Keep small experiments near the top and established games further down. List each demo once, regardless of where the creator shared it.
 
+Check the creator’s recent posts and search their older posts for the same project. Lead with a few distinct demos that show what it does. A popular clip is a useful lead if it belongs to this project. Keep the rest in the same entry, with up to four links per bullet. The README previews the first four illustrated demos. The site shows the full row in that order.
+
 ```md
 ### <a id="sam"></a>Sam · [@sam](https://x.com/sam) · [Sand](https://example.org/)
 

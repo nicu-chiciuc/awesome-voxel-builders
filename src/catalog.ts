@@ -40,11 +40,17 @@ export function demos(p: Project): Demo[] {
       result.push({ ...link, items: [{ video: link.url, poster: p.image }] });
     }
   }
-  if (result.length) return result;
-  const source = p.work?.url
-    ? { label: p.work.label, url: p.work.url }
-    : p.links[0];
-  return [{ ...source, items: p.image ? [{ poster: p.image }] : [] }];
+  // Preserve shared image previews when the project gains its first posts.
+  if (
+    !result.length ||
+    (p.image && !result.some((d) => d.items[0]?.poster === p.image))
+  ) {
+    const source = p.work?.url
+      ? { label: p.work.label, url: p.work.url }
+      : p.links[0];
+    result.push({ ...source, items: p.image ? [{ poster: p.image }] : [] });
+  }
+  return result;
 }
 
 // A shared preview keeps pointing to the same post when earlier demos move.
