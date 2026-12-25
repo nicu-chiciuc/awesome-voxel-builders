@@ -8,14 +8,15 @@ export type Clip = {
   fallback?: string;
   youtube?: string;
 };
-export type Demo = Link & { avatar?: string; items: Clip[] };
-const posts: Record<string, { avatar: string; items: Clip[] } | undefined> =
-  metadata;
+export type Demo = Link & { text?: string; avatar?: string; items: Clip[] };
+const posts: Record<
+  string,
+  { text: string; avatar: string; items: Clip[] } | undefined
+> = metadata;
 
 export function demos(p: Project): Demo[] {
   const result: Demo[] = [];
   for (const link of p.links) {
-    if (link.url.startsWith("#")) continue;
     const url = new URL(link.url);
     const id = postId(link.url);
     if (id) {
@@ -40,12 +41,9 @@ export function demos(p: Project): Demo[] {
     }
   }
   if (result.length) return result;
-  if (p.links.some((l) => l.url.startsWith("#")))
-    return p.links.slice(1).map((link) => ({ ...link, items: [] }));
-  const source =
-    p.section === "creators" && p.image
-      ? (p.links.find((l, i) => i > 0 && !postId(l.url)) ?? p.links[0])
-      : p.links[0];
+  const source = p.work?.url
+    ? { label: p.work.label, url: p.work.url }
+    : p.links[0];
   return [{ ...source, items: p.image ? [{ poster: p.image }] : [] }];
 }
 

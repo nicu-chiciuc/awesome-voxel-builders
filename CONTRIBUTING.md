@@ -4,20 +4,20 @@
 
 ## Editing the list
 
-Group people, teams and studios under **Creators** regardless of which platform they use. Use their public display name and link their handle to their profile. Put games and tools under **Games and tools**. If both belong here, list the clips once under the creator and link to that heading from the game with `[Demos by @sam](#sam)`.
-
-Each creator or game has one heading. Put the original links in bullets below it. For example, a creator with two posts and a playable demo looks like this.
+Give each person, team or studio one heading under **Creators**. Keep small experiments near the top and established games further down. List each demo once, regardless of where the creator shared it.
 
 ```md
-### <a id="sam"></a>Sam · [@sam](https://x.com/sam)
+### <a id="sam"></a>Sam · [@sam](https://x.com/sam) · [Sand](https://example.org/)
 
 - [Bridge collapse](https://x.com/sam/status/123 "Dec 19, 2026") · [Water flow](https://x.com/sam/status/456 "Dec 20, 2026")
-- [Play in browser](https://example.org/)
+- [Play in browser](https://example.org/play)
 ```
 
-Keep the anchor ID stable so shared previews keep working. For a game, link the studio name to the game’s homepage. Use short topic labels and canonical X links without tracking parameters. An optional date in quotes supplies the site caption. Label replies from someone else “Reply by @handle”. For a standalone image, use the label “Preview image”.
+Keep the anchor ID stable so shared previews keep working. Use the creator’s public display name. Link their handle to their profile and the project name to its homepage. You can omit the project for an unnamed experiment, leave its name unlinked, or use just the project link if there’s no public handle.
 
-Run `pnpm refresh` after changing links. It checks X credits with FxTwitter, updates the media cache and fills in the preview images. Only link media that creators make available to share. Review the changes and run `pnpm build` before committing.
+Use short topic labels and canonical X links without tracking parameters. An optional date in quotes supplies the site caption. Label replies from someone else “Reply by @handle”. For a standalone image, use the label “Preview image”.
+
+Run `pnpm refresh` after changing links. It checks X credits with FxTwitter, caches the original post text and media URLs, and fills in preview images. The site displays the author’s words only when someone opens the media. Only link media that creators make available to share. Review the changes and run `pnpm build` before committing.
 
 ## Develop
 

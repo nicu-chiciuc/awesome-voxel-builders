@@ -13,7 +13,7 @@ type Item = {
   thumbnail_url?: string;
   formats?: { url: string; codec: string; bitrate: number }[];
 };
-type Post = { handle: string; profile: string; media: Item[] };
+type Post = { text: string; handle: string; profile: string; media: Item[] };
 type Clip = {
   poster: string;
   video?: string;
@@ -69,12 +69,14 @@ async function lookup(url: URL): Promise<Post> {
   if (tweet?.id !== url.pathname.split("/").pop())
     throw new Error("Unexpected post for " + url);
   return {
+    text: tweet.text ?? "",
     handle: tweet.author.screen_name,
     profile: tweet.author.avatar_url,
     media: tweet.media?.all ?? [],
   };
 }
-const data: Record<string, { avatar: string; items: Clip[] }> = {};
+const data: Record<string, { text: string; avatar: string; items: Clip[] }> =
+  {};
 for (const project of projects) {
   for (const { url } of project.links) {
     const id = postId(url);
@@ -85,6 +87,7 @@ for (const project of projects) {
       throw new Error("Check credit for " + url);
     if (post.media.length)
       data[id] = {
+        text: post.text,
         avatar: cdn(
           post.profile,
           post.profile.startsWith(

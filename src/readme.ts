@@ -2,7 +2,8 @@ export type Link = { label: string; url: string; date?: string };
 export type Project = {
   id: string;
   name: string;
-  section: "creators" | "library";
+  handle?: Link;
+  work?: { label: string; url?: string };
   links: Link[];
   image?: string;
 };
@@ -12,7 +13,7 @@ export function postId(url: string) {
 }
 
 export function profile(p: Project) {
-  return p.links.find((l) => /^https:\/\/x\.com\/\w+$/.test(l.url))?.url;
+  return p.handle?.url.startsWith("https://x.com/") ? p.handle.url : undefined;
 }
 
 function invalid(line: number, problem: string): never {
@@ -50,105 +51,86 @@ export function parseCatalog(markdown: string): Project[] {
   const ids = new Set<string>();
   const creators = new Set<string>();
   const posts = new Set<string>();
-  for (const [heading, section] of [
-    ["## Creators", "creators"],
-    ["## Games and tools", "library"],
-  ] as const) {
-    const start = lines.indexOf(heading);
-    if (start < 0) invalid(1, `Missing ${heading}`);
-    if (start !== lines.lastIndexOf(heading))
-      invalid(lines.lastIndexOf(heading) + 1, `Repeated ${heading}`);
-    for (let i = start + 1; i < lines.length; i++) {
-      const line = lines[i];
-      if (/^##? /.test(line)) break;
-      if (!line.trim()) continue;
-      const fail = (message: string) => invalid(i + 1, message);
-      const heading =
-        /^### <a id="([a-z0-9]+(?:-[a-z0-9]+)*)"><\/a>(.+?) · (\[.+)$/.exec(
-          line,
-        ) ?? fail("Expected a stable anchor, name and linked credit");
-      const [, id, name, creditLink] = heading;
-      const credit = parseLink(creditLink, i + 1);
-      if (ids.has(id)) fail(`Duplicate project ID ${id}`);
-      ids.add(id);
-      if (postId(credit.url) || credit.label === "Preview image")
-        fail("Link the heading to the creator or project");
-      if (section === "creators") {
-        if (!credit.label.startsWith("@"))
-          fail("Include the creator’s @handle in the heading");
-        const key = credit.url.toLowerCase();
-        if (creators.has(key))
-          fail("Group this creator’s posts under one heading");
-        creators.add(key);
-        if (
-          key.startsWith("https://x.com/") &&
-          credit.label !== "@" + credit.url.split("/")[3]
-        )
-          fail("Handle must match the X profile");
-      }
-      const project: Project = {
-        id,
-        name,
-        section,
-        links: [credit],
-      };
-      const seen = new Set([credit.url]);
-      const statuses: { link: Link; line: number }[] = [];
-      while (i + 1 < lines.length && !lines[i + 1].startsWith("#")) {
-        const row = lines[++i];
-        if (!row.trim() || row.startsWith("[<img ")) continue;
-        if (!row.startsWith("- ")) fail("Expected a bullet with source links");
-        for (const value of row.slice(2).split(" · ")) {
-          const reference = /^\[([^\[\]]+)\]\(#([a-z0-9-]+)\)$/.exec(value);
-          if (reference) {
-            const [, label, target] = reference;
-            if (
-              section !== "library" ||
-              !projects.some((p) => p.section === "creators" && p.id === target)
-            )
-              fail("Link to an existing creator anchor from Games and tools");
-            if (seen.has("#" + target)) fail("Duplicate link");
-            seen.add("#" + target);
-            project.links.push({ label, url: "#" + target });
-            continue;
-          }
-          const link = parseLink(value, i + 1);
-          if (seen.has(link.url)) fail("Duplicate link");
-          seen.add(link.url);
-          if (link.label === "Preview image") {
-            if (project.image) fail("Use one preview image");
-            project.image = link.url;
-            continue;
-          }
-          const status = postId(link.url);
-          if (status) {
-            if (posts.has(status)) fail("Duplicate post " + status);
-            posts.add(status);
-            statuses.push({ link, line: i + 1 });
-          }
-          if (
-            section === "creators" &&
-            /^https:\/\/x\.com\/\w+$/.test(link.url)
-          )
-            fail("Use the creator’s X profile in the heading");
-          project.links.push(link);
+  const start = lines.indexOf("## Creators");
+  if (start < 0) invalid(1, "Missing ## Creators");
+  if (start !== lines.lastIndexOf("## Creators"))
+    invalid(lines.lastIndexOf("## Creators") + 1, "Repeated ## Creators");
+
+  for (let i = start + 1; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^##? /.test(line)) break;
+    if (!line.trim()) continue;
+    const fail = (message: string) => invalid(i + 1, message);
+    const heading =
+      /^### <a id="([a-z0-9]+(?:-[a-z0-9]+)*)"><\/a>(.+?) · (\[.+)$/.exec(
+        line,
+      ) ??
+      fail(
+        "Expected a stable anchor, creator name and profile or project link",
+      );
+    const [, id, name, credits] = heading;
+    if (ids.has(id)) fail("Duplicate project ID " + id);
+    ids.add(id);
+    const fields = credits.split(" · ");
+    const first = parseLink(fields[0], i + 1);
+    const handle = first.label.startsWith("@") ? first : undefined;
+    const title = fields[1];
+    if (fields.length > 2 || (title && !handle) || title === "")
+      fail("Use one linked handle and an optional project, or just a project");
+    let work: Project["work"] = handle ? undefined : first;
+    if (title)
+      work = title.startsWith("[") ? parseLink(title, i + 1) : { label: title };
+    const links = [first];
+    if (handle && work?.url) links.push({ label: work.label, url: work.url });
+    if (
+      work?.label.startsWith("@") ||
+      links.some((l) => postId(l.url) || l.label === "Preview image")
+    )
+      fail("Link the heading to the creator or project");
+    if (
+      first.url.startsWith("https://x.com/") &&
+      handle?.label !== "@" + first.url.split("/")[3]
+    )
+      fail("Handle must match the X profile");
+    const key = links[0].url.toLowerCase();
+    if (creators.has(key)) fail("Group this creator’s posts under one heading");
+    creators.add(key);
+    const project: Project = { id, name, handle, work, links };
+    const seen = new Set(links.map((l) => l.url));
+    if (seen.size !== links.length) fail("Duplicate link");
+    const author = profile(project);
+    while (i + 1 < lines.length && !lines[i + 1].startsWith("#")) {
+      const row = lines[++i];
+      if (!row.trim() || row.startsWith("[<img ")) continue;
+      if (!row.startsWith("- ")) fail("Expected a bullet with source links");
+      for (const value of row.slice(2).split(" · ")) {
+        const link = parseLink(value, i + 1);
+        if (seen.has(link.url)) fail("Duplicate link");
+        seen.add(link.url);
+        if (link.label === "Preview image") {
+          if (project.image) fail("Use one preview image");
+          project.image = link.url;
+          continue;
         }
+        const status = postId(link.url);
+        if (status) {
+          if (posts.has(status)) fail("Duplicate post " + status);
+          posts.add(status);
+          if (
+            !link.url.startsWith(author + "/status/") &&
+            link.label !== "Reply by @" + link.url.split("/")[3]
+          )
+            fail(
+              "Post author must match the profile, or label the link ‘Reply by @handle’",
+            );
+        } else if (link.url.startsWith("https://x.com/")) {
+          fail("Use the creator’s X profile in the heading");
+        }
+        project.links.push(link);
       }
-      const author = profile(project);
-      for (const { link, line } of statuses) {
-        if (
-          !link.url.startsWith(author + "/status/") &&
-          link.label !== "Reply by @" + link.url.split("/")[3]
-        )
-          invalid(
-            line,
-            "Post author must match the profile, or label the link ‘Reply by @handle’",
-          );
-      }
-      projects.push(project);
     }
-    if (!projects.some((p) => p.section === section))
-      invalid(start + 1, `Empty ${heading}`);
+    projects.push(project);
   }
+  if (!projects.length) invalid(start + 1, "Empty ## Creators");
   return projects;
 }

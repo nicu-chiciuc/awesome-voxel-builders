@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import posts from "../src/posts.json" with { type: "json" };
 import { parseCatalog } from "../src/readme.ts";
 
 const projects = parseCatalog(
@@ -19,7 +20,7 @@ test("one row per creator with direct source links and playback only on request"
   await page.goto("/");
   const rows = page.locator("main li");
   expect(await rows.evaluateAll((items) => items.map((el) => el.id))).toEqual(
-    projects.filter((p) => p.section === "creators").map((p) => p.id),
+    projects.map((p) => p.id),
   );
   const tops = await rows.evaluateAll((items) =>
     items.map((el) => el.getBoundingClientRect().top),
@@ -27,7 +28,7 @@ test("one row per creator with direct source links and playback only on request"
   expect(tops.every((top, i) => i === 0 || top > tops[i - 1])).toBe(true);
   await expect(
     page.locator(
-      'iframe,script[src*="twitter"],video,aside,dialog,main p,.tags,#noita',
+      'iframe,script[src*="twitter"],video,aside,dialog,main p,.tags,nav,blockquote',
     ),
   ).toHaveCount(0);
   expect(requests).toEqual([]);
@@ -58,14 +59,12 @@ test("one row per creator with direct source links and playback only on request"
   await expect(page.locator(".screen")).toHaveCount(1);
 });
 
-test("games stay separate and legacy links land on the right entry", async ({
+test("game links land on the right entry in the same list", async ({
   page,
 }) => {
   await page.goto("/?project=grimorium");
   await expect(page.locator("#grimorium")).toBeInViewport();
-  await expect(page.locator("main li")).toHaveCount(
-    projects.filter((p) => p.section === "library").length,
-  );
+  await expect(page.locator("main li")).toHaveCount(projects.length);
   await expect(page.locator("#noita")).toBeAttached();
   await page.locator("#grimorium .poster").first().click();
   await expect(page.locator("iframe")).toHaveAttribute(
@@ -74,8 +73,8 @@ test("games stay separate and legacy links land on the right entry", async ({
   );
   await page.getByRole("button", { name: "Close" }).click();
   await expect(page.locator("iframe")).toHaveCount(0);
-  await page.getByRole("link", { name: "Creators", exact: true }).click();
-  await expect(page.locator("#noita")).toHaveCount(0);
+  await expect(page.locator("#cory")).toBeAttached();
+  await expect(page.locator("blockquote")).toHaveCount(0);
 });
 
 test("small touch screens scroll through posts without widening the page", async ({
@@ -135,25 +134,55 @@ test("a README preview selects the requested clip or gallery and ignores unknown
   await expect(page.locator(".player")).toHaveCount(0);
 });
 
-test("the game index links to the creator’s demos without repeating them", async ({
+test("a single list preserves the projects and doesn't repeat creator demos", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 320, height: 740 });
   await page.goto("/?view=library");
-  const game = page.locator("#brickadia-game");
-  await expect(game.locator(".poster")).toHaveCount(0);
-  await game.getByRole("link", { name: "Demos by @brickadiagame" }).click();
+  await expect(
+    page.locator("nav,#brickadia-game,#cortex-command-3d"),
+  ).toHaveCount(0);
   const row = page.locator("#brickadia");
-  await expect(row).toBeInViewport();
-  await expect(row.locator(".name")).toContainText("Brickadia");
   await expect(row.locator(".handle")).toHaveText("@brickadiagame");
+  await expect(row.locator(".project")).toHaveAttribute(
+    "href",
+    "https://brickadia.com/",
+  );
   await expect(row.locator(".poster")).toHaveCount(4);
   await expect(page.locator("#water .handle")).toHaveText("@johnlin9665");
   await expect(page.locator("#ue5 .handle")).toHaveText("@bw2012");
-  await expect(page.locator("#cortex .handle")).toHaveText("@Data01");
+  await expect(page.locator("#cortex .project")).toHaveText(
+    "Cortex Command 3D",
+  );
+  await expect(page.locator("#noita .name")).toHaveText("Nolla Games");
+  await expect(page.locator("#noita .project")).toHaveText("Noita");
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
+});
+
+test("opening a clip shows only that author's original post and expands long text", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto("/?project=vrchat&demo=2136286308914061594");
+  const quote = page.locator("blockquote");
+  await expect(quote).toHaveText(posts["2136286308914061594"].text);
+  await expect(page.locator(".attribution")).toContainText("@Michael_Moroz_");
+  await expect(page.locator(".attribution")).toHaveAttribute(
+    "href",
+    /2136286308914061594$/,
+  );
+  await page.locator("#vrchat .poster").first().click();
+  await expect(quote).toHaveText(posts["2136286306468548871"].text);
+  await page.locator("#mdtools .poster").click();
+  await page.getByRole("button", { name: "Show more" }).click();
+  expect(await quote.textContent()).toEqual(posts["2135452310704713982"].text);
+  expect(await quote.evaluate((q) => q.scrollHeight === q.clientHeight)).toBe(
+    true,
+  );
+  await page.getByRole("button", { name: "Close" }).click();
+  await expect(quote).toHaveCount(0);
 });

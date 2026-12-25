@@ -39,7 +39,7 @@ button:hover {
   outline-offset: 2px;
 }
 header,
-nav,
+.github,
 h1 a,
 .row,
 .name,
@@ -60,20 +60,15 @@ h1 {
 h1 a {
   gap: 7px;
 }
-nav,
+.github,
 footer {
   color: #686d75;
   font-weight: 500;
   gap: 20px;
 }
-nav a {
-  padding: 5px 0;
-  border-bottom: 2px solid transparent;
-}
-nav a[aria-current] {
-  color: #17181a;
-  border-color: #ef6727;
-  font-weight: 700;
+.github {
+  gap: 3px;
+  min-height: 40px;
 }
 ul {
   list-style: none;
@@ -92,10 +87,22 @@ li:target .name {
   align-items: flex-start;
   gap: 10px;
 }
-.name {
-  gap: 8px;
+.credit {
   width: 198px;
   flex: none;
+}
+.project {
+  font-size: 13px;
+  color: #525962;
+  display: inline-block;
+  margin-top: 4px;
+}
+.project svg,
+.attribution svg {
+  vertical-align: -2px;
+}
+.name {
+  gap: 8px;
   min-height: 36px;
   font-weight: 700;
   font-size: 15px;
@@ -212,6 +219,36 @@ iframe,
 .source svg {
   flex: none;
 }
+.attribution {
+  margin-right: auto;
+  color: #555e65;
+}
+.attribution strong {
+  color: #1a1d21;
+}
+.post-text {
+  margin-bottom: 12px;
+  border-left: 2px solid #d7dbe0;
+  padding-left: 12px;
+}
+blockquote {
+  max-width: 74ch;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  margin: 0;
+}
+blockquote.short {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+.post-text button {
+  color: #994019;
+  font-weight: 600;
+  padding: 5px 0;
+}
 .player {
   margin-bottom: 8px;
   scroll-margin: 10px;
@@ -222,10 +259,12 @@ iframe,
   max-height: 78svh;
 }
 .toolbar {
+  flex-wrap: wrap;
   justify-content: end;
   font-size: 13px;
 }
 .toolbar button {
+  flex: none;
   display: grid;
   place-items: center;
   width: 40px;
@@ -243,9 +282,25 @@ footer {
   .row {
     display: block;
   }
-  .name {
-    width: fit-content;
+  .credit {
+    width: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 10px;
+    align-items: center;
     margin-bottom: 6px;
+  }
+  .project {
+    margin-top: 0;
+  }
+  .name {
+    min-height: 34px;
+  }
+  .toolbar {
+    min-height: 40px;
+  }
+  .attribution {
+    font-size: 12px;
   }
   li {
     padding: 5px 0 3px;
@@ -286,10 +341,6 @@ footer {
     width: 22px;
     height: 22px;
   }
-  nav {
-    gap: 12px;
-    font-size: 13px;
-  }
 }
 @media (max-width: 360px) {
   #root {
@@ -305,9 +356,5 @@ footer {
   h1 img {
     width: 18px;
     height: 18px;
-  }
-  nav {
-    gap: 9px;
-    font-size: 12px;
   }
 }

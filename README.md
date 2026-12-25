@@ -1,16 +1,10 @@
 # Awesome Voxel Builders
 
-[Watch the demos](https://voxel.tsx.md) · [Creators](#creators) · [Games and tools](#games-and-tools) · [Suggest a project](https://github.com/nicu-chiciuc/voxel-builders/issues/new?template=project.yml)
+[Watch the demos](https://voxel.tsx.md) · [Suggest a project](https://github.com/nicu-chiciuc/voxel-builders/issues/new?template=project.yml)
 
 From first voxel experiments to released games. Select a preview to watch the demo or a link below it to open the original source.
 
 ## Creators
-
-### <a id="fiofio"></a>fiofio · [@fiofiogame](https://x.com/fiofiogame)
-
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2136395101341708288/img/tHsQ88NhsT0TS_79.jpg?name=small" width="288" alt="Watch fiofio · Building destruction">](https://voxel.tsx.md/?project=fiofio&demo=2136395195029622824)
-
-- [Building destruction](https://x.com/fiofiogame/status/2136395195029622824 "Dec 25, 2026")
 
 ### <a id="bennett"></a>Bennett Waisbren · [@BennettWaisbren](https://x.com/BennettWaisbren)
 
@@ -50,12 +44,17 @@ From first voxel experiments to released games. Select a preview to watch the de
 
 - [Bridge collapse](https://x.com/idobbins/status/2131884555707863115 "Dec 12, 2026") · [Truck impact](https://x.com/idobbins/status/2135881804590825716 "Dec 23, 2026") · [Large scene](https://x.com/idobbins/status/2130349780438266364 "Dec 8, 2026") · [Structural supports](https://x.com/idobbins/status/2134041894451900683 "Dec 18, 2026")
 
-### <a id="svet"></a>Svet — Voxel Engine · [@svet_voxel](https://x.com/svet_voxel)
+### <a id="fiofio"></a>fiofio · [@fiofiogame](https://x.com/fiofiogame)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2136395101341708288/img/tHsQ88NhsT0TS_79.jpg?name=small" width="288" alt="Watch fiofio · Building destruction">](https://voxel.tsx.md/?project=fiofio&demo=2136395195029622824)
+
+- [Building destruction](https://x.com/fiofiogame/status/2136395195029622824 "Dec 25, 2026")
+
+### <a id="svet"></a>Svet — Voxel Engine · [@svet_voxel](https://x.com/svet_voxel) · [Svet](https://github.com/IgorKonovalov/Svet)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2135762168486207488/img/IGHbfM6yN02zbyR6.jpg?name=small" width="288" alt="Watch Svet — Voxel Engine · Svet walkthrough">](https://voxel.tsx.md/?project=svet&demo=2135762258781221191)
 
 - [Svet walkthrough](https://x.com/svet_voxel/status/2135762258781221191 "Dec 23, 2026")
-- [Svet](https://github.com/IgorKonovalov/Svet)
 
 ### <a id="mike"></a>Mike · [@the_mike_dev](https://x.com/the_mike_dev)
 
@@ -69,14 +68,19 @@ From first voxel experiments to released games. Select a preview to watch the de
 
 - [Terrain flyover](https://x.com/kalin_t/status/2134390648879120602 "Dec 19, 2026") · [Water and sand](https://x.com/kalin_t/status/2134477684503916836 "Dec 20, 2026")
 
-### <a id="sandshaft"></a>Basty · [@Bastyardin](https://x.com/Bastyardin)
+### <a id="sandshaft"></a>Basty · [@Bastyardin](https://x.com/Bastyardin) · [SANDSHAFT](https://bastyardin.itch.io/sandshaft)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2136073016018694144/img/U7MuhoPMtDoQfyQG.jpg?name=small" width="288" alt="Watch Basty · Mining simulation">](https://voxel.tsx.md/?project=sandshaft&demo=2136073197858549990)
 
 - [Mining simulation](https://x.com/Bastyardin/status/2136073197858549990 "Dec 24, 2026")
-- [SANDSHAFT](https://bastyardin.itch.io/sandshaft)
 
-### <a id="mdtools"></a>Antonio Lattanzio · [@alattanzio](https://x.com/alattanzio)
+### <a id="grimorium"></a>Burkelbear Games · [Grimorium](https://store.steampowered.com/app/4415850/Grimorium/)
+
+[<img src="https://i.ytimg.com/vi/RsKU42ic850/mqdefault.jpg" width="32%" alt="Watch Burkelbear Games · Build a spell in two dimensions (1)">](https://voxel.tsx.md/?project=grimorium&demo=RsKU42ic850) [<img src="https://i.ytimg.com/vi/0jq9tyD3_-k/mqdefault.jpg" width="32%" alt="Watch Burkelbear Games · Creature damage demo (2)">](https://voxel.tsx.md/?project=grimorium&demo=0jq9tyD3_-k) [<img src="https://i.ytimg.com/vi/Y8HRCXxI0BY/mqdefault.jpg" width="32%" alt="Watch Burkelbear Games · How the game renders voxels (3)">](https://voxel.tsx.md/?project=grimorium&demo=Y8HRCXxI0BY)
+
+- [Build a spell in two dimensions](https://www.youtube.com/watch?v=RsKU42ic850) · [Creature damage demo](https://www.youtube.com/shorts/0jq9tyD3_-k) · [How the game renders voxels](https://www.youtube.com/watch?v=Y8HRCXxI0BY)
+
+### <a id="mdtools"></a>Antonio Lattanzio · [@alattanzio](https://x.com/alattanzio) · MDTools
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2135389463190913024/img/8_zjHIpJD9NGNWNx.jpg?name=small" width="288" alt="Watch Antonio Lattanzio · Meteor barrage">](https://voxel.tsx.md/?project=mdtools&demo=2135452310704713982)
 
@@ -88,7 +92,7 @@ From first voxel experiments to released games. Select a preview to watch the de
 
 - [Multiplayer barrel test](https://x.com/Michael_Moroz_/status/2136286306468548871 "Dec 25, 2026") · [Aftermath](https://x.com/Michael_Moroz_/status/2136286308914061594 "Dec 25, 2026") · [Vehicle physics](https://x.com/Michael_Moroz_/status/2135939594076172289 "Dec 24, 2026")
 
-### <a id="mote"></a>3merillon · [@3merillon](https://x.com/3merillon)
+### <a id="mote"></a>3merillon · [@3merillon](https://x.com/3merillon) · mote
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2134348768501706752/img/q0i0P8gnUXeF_dgx.jpg?name=small" width="288" alt="Watch 3merillon · Planet rendering">](https://voxel.tsx.md/?project=mote&demo=2134350463088853272)
 
@@ -100,7 +104,7 @@ From first voxel experiments to released games. Select a preview to watch the de
 
 - [Particle simulation](https://x.com/mogmek/status/2130974479564022059 "Dec 10, 2026")
 
-### <a id="vitex"></a>TheRedPixel · [@theredpix](https://x.com/theredpix)
+### <a id="vitex"></a>TheRedPixel · [@theredpix](https://x.com/theredpix) · ViteX Physics SDK
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2133872929809006592/img/Pd9Dg-5Cl43pm0uY.jpg?name=small" width="288" alt="Watch TheRedPixel · Networked destruction">](https://voxel.tsx.md/?project=vitex&demo=2134061579016503504)
 
@@ -118,87 +122,73 @@ From first voxel experiments to released games. Select a preview to watch the de
 
 - [Waterfalls, rivers and tunnels](https://www.youtube.com/watch?v=1R5WFZk86kE) · [A boat you can break](https://www.youtube.com/watch?v=BoPZIojpbmw) · [Water wheels](https://www.youtube.com/watch?v=8O1bsNaFZLE)
 
-### <a id="ue5"></a>Konstantin · [@bw2012](https://github.com/bw2012)
+### <a id="ue5"></a>Konstantin · [@bw2012](https://github.com/bw2012) · [UE5 Voxel Terrain Demo](https://github.com/bw2012/UE5VoxelTerrainDemo)
 
 [<img src="https://raw.githubusercontent.com/bw2012/UE5VoxelTerrainDemo/master/cave_demo.gif" width="288" alt="View Konstantin · UE5 Voxel Terrain Demo">](https://voxel.tsx.md/?project=ue5&demo=image)
 
-- [UE5 Voxel Terrain Demo](https://github.com/bw2012/UE5VoxelTerrainDemo) · [Terrain plugin](https://github.com/bw2012/UnrealSandboxTerrain) · [Terrain template](https://github.com/bw2012/UE5VoxelTerrainTemplate) · [Preview image](https://raw.githubusercontent.com/bw2012/UE5VoxelTerrainDemo/master/cave_demo.gif)
+- [Terrain plugin](https://github.com/bw2012/UnrealSandboxTerrain) · [Terrain template](https://github.com/bw2012/UE5VoxelTerrainTemplate) · [Preview image](https://raw.githubusercontent.com/bw2012/UE5VoxelTerrainDemo/master/cave_demo.gif)
 
-### <a id="cortex"></a>Daniel Tabár · [@Data01](https://x.com/Data01)
+### <a id="voxelis"></a>Wild Pixel Games · [Voxelis](https://github.com/WildPixelGames/voxelis)
+
+[<img src="https://raw.githubusercontent.com/WildPixelGames/voxelis/master/docs/voxelis_logo.png" width="288" alt="View Wild Pixel Games · Voxelis">](https://voxel.tsx.md/?project=voxelis&demo=image)
+
+- [Preview image](https://raw.githubusercontent.com/WildPixelGames/voxelis/master/docs/voxelis_logo.png)
+
+### <a id="cortex"></a>Daniel Tabár · [@Data01](https://x.com/Data01) · [Cortex Command 3D](https://cortexcommand.com/)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2134976934303961088/img/Uvv1DJdTmlYzH207.jpg?name=small" width="288" alt="Watch Daniel Tabár · Fracture test">](https://voxel.tsx.md/?project=cortex&demo=2134976988842483812)
 
 - [Fracture test](https://x.com/Data01/status/2134976988842483812 "Dec 21, 2026")
 
-### <a id="brickadia"></a>Brickadia 🧱 | Early Access Out Now! 🌟 · [@brickadiagame](https://x.com/brickadiagame)
+### <a id="lay-of-the-land"></a>Southern Cross Interactive · [Lay of the Land](https://store.steampowered.com/app/2776090/Lay_of_the_Land/)
+
+[<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg" width="288" alt="View Southern Cross Interactive · Lay of the Land">](https://voxel.tsx.md/?project=lay-of-the-land&demo=image)
+
+- [Preview image](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg)
+
+### <a id="brickadia"></a>Brickadia 🧱 | Early Access Out Now! 🌟 · [@brickadiagame](https://x.com/brickadiagame) · [Brickadia](https://brickadia.com/)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2135101983895994368/img/s3dJG-3Ye-ENkErz.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Terrain (1)">](https://voxel.tsx.md/?project=brickadia&demo=2135105115258540119) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134042854486142976/img/t6F8N5srnJj1EFRd.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Structures (2)">](https://voxel.tsx.md/?project=brickadia&demo=2134046181886218440) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132202413121765376/img/WLuL2mWYpWkdPar9.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Game mode (3)">](https://voxel.tsx.md/?project=brickadia&demo=2132204463423422931) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134322238166048768/img/PRNzh-wIW0OsEuZJ.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Update (4)">](https://voxel.tsx.md/?project=brickadia&demo=2134323619253870916)
 
 - [Terrain](https://x.com/brickadiagame/status/2135105115258540119 "Dec 21, 2026") · [Structures](https://x.com/brickadiagame/status/2134046181886218440 "Dec 18, 2026") · [Game mode](https://x.com/brickadiagame/status/2132204463423422931 "Dec 13, 2026") · [Update](https://x.com/brickadiagame/status/2134323619253870916 "Dec 19, 2026")
+- [Terrain devlog](https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/)
 
-## Games and tools
+### <a id="voxel-plugin"></a>Victor Careil and team · [@Phyronnaz](https://github.com/Phyronnaz) · [Voxel Plugin](https://voxelplugin.com/)
 
-### <a id="grimorium"></a>Grimorium · [Burkelbear Games](https://store.steampowered.com/app/4415850/Grimorium/)
+[<img src="https://voxelplugin.com/preview.jpg" width="288" alt="View Victor Careil and team · Voxel Plugin">](https://voxel.tsx.md/?project=voxel-plugin&demo=image)
 
-[<img src="https://i.ytimg.com/vi/RsKU42ic850/mqdefault.jpg" width="32%" alt="Watch Grimorium · Build a spell in two dimensions (1)">](https://voxel.tsx.md/?project=grimorium&demo=RsKU42ic850) [<img src="https://i.ytimg.com/vi/0jq9tyD3_-k/mqdefault.jpg" width="32%" alt="Watch Grimorium · Creature damage demo (2)">](https://voxel.tsx.md/?project=grimorium&demo=0jq9tyD3_-k) [<img src="https://i.ytimg.com/vi/Y8HRCXxI0BY/mqdefault.jpg" width="32%" alt="Watch Grimorium · How the game renders voxels (3)">](https://voxel.tsx.md/?project=grimorium&demo=Y8HRCXxI0BY)
+- [Sculpting tools](https://docs.voxelplugin.com/2.0p8%20-%20v2/usage-docs/sculpting-tools) · [YouTube](https://www.youtube.com/channel/UCcnxveFDCVqGTjKcurHISEA) · [Preview image](https://voxelplugin.com/preview.jpg)
 
-- [Build a spell in two dimensions](https://www.youtube.com/watch?v=RsKU42ic850) · [Creature damage demo](https://www.youtube.com/shorts/0jq9tyD3_-k) · [How the game renders voxels](https://www.youtube.com/watch?v=Y8HRCXxI0BY)
+### <a id="voxel-farm"></a>Miguel Cepero and team · [Voxel Farm](https://www.voxelfarm.com/)
 
-### <a id="cortex-command-3d"></a>Cortex Command 3D · [Daniel Tabár and Data Realms](https://cortexcommand.com/)
+[<img src="https://i.ytimg.com/vi/qNT-jKm2hOg/mqdefault.jpg" width="158" alt="Watch Miguel Cepero and team · Turtle Mountain (1)">](https://voxel.tsx.md/?project=voxel-farm&demo=qNT-jKm2hOg) [<img src="https://i.ytimg.com/vi/JizE0fZ08lI/mqdefault.jpg" width="158" alt="Watch Miguel Cepero and team · Procedural terrain (2)">](https://voxel.tsx.md/?project=voxel-farm&demo=JizE0fZ08lI) [<img src="https://i.ytimg.com/vi/Z0upnXTM_kk/mqdefault.jpg" width="158" alt="Watch Miguel Cepero and team · Destroy the block (3)">](https://voxel.tsx.md/?project=voxel-farm&demo=Z0upnXTM_kk) [<img src="https://i.ytimg.com/vi/ornB_TgKbmo/mqdefault.jpg" width="158" alt="Watch Miguel Cepero and team · Asteroid field (4)">](https://voxel.tsx.md/?project=voxel-farm&demo=ornB_TgKbmo)
 
-- [Demos by @Data01](#cortex)
+- [Turtle Mountain](https://www.youtube.com/watch?v=qNT-jKm2hOg) · [Procedural terrain](https://www.youtube.com/watch?v=JizE0fZ08lI) · [Destroy the block](https://www.youtube.com/watch?v=Z0upnXTM_kk) · [Asteroid field](https://www.youtube.com/watch?v=ornB_TgKbmo)
+- [Unreal Engine demos](https://www.voxelfarm.com/demos.html)
 
-### <a id="brickadia-game"></a>Brickadia · [Official site](https://brickadia.com/)
+### <a id="vintage-story"></a>Anego Studios · [Vintage Story](https://www.vintagestory.at/)
 
-- [Demos by @brickadiagame](#brickadia) · [Terrain devlog](https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/)
-
-### <a id="lay-of-the-land"></a>Lay of the Land · [Southern Cross Interactive](https://store.steampowered.com/app/2776090/Lay_of_the_Land/)
-
-[<img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg" width="288" alt="View Lay of the Land · Southern Cross Interactive">](https://voxel.tsx.md/?project=lay-of-the-land&demo=image)
-
-- [Preview image](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg)
-
-### <a id="teardown"></a>Teardown · [Dennis Gustafsson and Tuxedo Labs](https://teardowngame.com/)
-
-[<img src="https://i.ytimg.com/vi/4AfSSvmWkxY/mqdefault.jpg" width="47%" alt="Watch Teardown · Official trailer (1)">](https://voxel.tsx.md/?project=teardown&demo=4AfSSvmWkxY) [<img src="https://i.ytimg.com/vi/XfcCyMQ13XM/mqdefault.jpg" width="47%" alt="Watch Teardown · Multiplayer (2)">](https://voxel.tsx.md/?project=teardown&demo=XfcCyMQ13XM)
-
-- [Official trailer](https://www.youtube.com/watch?v=4AfSSvmWkxY) · [Multiplayer](https://www.youtube.com/watch?v=XfcCyMQ13XM)
-- [Multiplayer write-up](https://blog.voxagon.se/2026/03/13/teardown-multiplayer.html)
-
-### <a id="vintage-story"></a>Vintage Story · [Anego Studios](https://www.vintagestory.at/)
-
-[<img src="https://i.ytimg.com/vi/NJjifFq1NGY/mqdefault.jpg" width="288" alt="Watch Vintage Story · Feature trailer">](https://voxel.tsx.md/?project=vintage-story&demo=NJjifFq1NGY)
+[<img src="https://i.ytimg.com/vi/NJjifFq1NGY/mqdefault.jpg" width="288" alt="Watch Anego Studios · Feature trailer">](https://voxel.tsx.md/?project=vintage-story&demo=NJjifFq1NGY)
 
 - [Feature trailer](https://www.youtube.com/watch?v=NJjifFq1NGY)
 - [Chiseling](https://wiki.vintagestory.at/Special:MyLanguage/Chisel)
 
-### <a id="veloren"></a>Veloren · [Veloren contributors](https://veloren.net/)
+### <a id="veloren"></a>Veloren contributors · [Veloren](https://veloren.net/)
 
-[<img src="https://veloren.net/images/backgrounds/bg_main.jpg" width="288" alt="Watch Veloren · Trailer">](https://voxel.tsx.md/?project=veloren&demo=video)
+[<img src="https://veloren.net/images/backgrounds/bg_main.jpg" width="288" alt="Watch Veloren contributors · Trailer">](https://voxel.tsx.md/?project=veloren&demo=video)
 
 - [Trailer](https://s3.eu-central-2.wasabisys.com/veloren-blog/cdn/common/velorentrailer_small2.mp4)
 - [Source code](https://gitlab.com/veloren/veloren) · [Preview image](https://veloren.net/images/backgrounds/bg_main.jpg)
 
-### <a id="noita"></a>Noita · [Nolla Games](https://www.noitagame.com/)
+### <a id="teardown"></a>Dennis Gustafsson and Tuxedo Labs · [Teardown](https://teardowngame.com/)
 
-[<img src="https://i.ytimg.com/vi/0cDkmQ0F0Jw/mqdefault.jpg" width="47%" alt="Watch Noita · Launch trailer (1)">](https://voxel.tsx.md/?project=noita&demo=0cDkmQ0F0Jw) [<img src="https://i.ytimg.com/vi/ZBLoffoZLH8/mqdefault.jpg" width="47%" alt="Watch Noita · Reveal trailer (2)">](https://voxel.tsx.md/?project=noita&demo=ZBLoffoZLH8)
+[<img src="https://i.ytimg.com/vi/4AfSSvmWkxY/mqdefault.jpg" width="47%" alt="Watch Dennis Gustafsson and Tuxedo Labs · Official trailer (1)">](https://voxel.tsx.md/?project=teardown&demo=4AfSSvmWkxY) [<img src="https://i.ytimg.com/vi/XfcCyMQ13XM/mqdefault.jpg" width="47%" alt="Watch Dennis Gustafsson and Tuxedo Labs · Multiplayer (2)">](https://voxel.tsx.md/?project=teardown&demo=XfcCyMQ13XM)
+
+- [Official trailer](https://www.youtube.com/watch?v=4AfSSvmWkxY) · [Multiplayer](https://www.youtube.com/watch?v=XfcCyMQ13XM)
+- [Multiplayer write-up](https://blog.voxagon.se/2026/03/13/teardown-multiplayer.html)
+
+### <a id="noita"></a>Nolla Games · [Noita](https://www.noitagame.com/)
+
+[<img src="https://i.ytimg.com/vi/0cDkmQ0F0Jw/mqdefault.jpg" width="47%" alt="Watch Nolla Games · Launch trailer (1)">](https://voxel.tsx.md/?project=noita&demo=0cDkmQ0F0Jw) [<img src="https://i.ytimg.com/vi/ZBLoffoZLH8/mqdefault.jpg" width="47%" alt="Watch Nolla Games · Reveal trailer (2)">](https://voxel.tsx.md/?project=noita&demo=ZBLoffoZLH8)
 
 - [Launch trailer](https://www.youtube.com/watch?v=0cDkmQ0F0Jw) · [Reveal trailer](https://www.youtube.com/watch?v=ZBLoffoZLH8)
-
-### <a id="voxel-farm"></a>Voxel Farm · [Unreal Engine demos](https://www.voxelfarm.com/demos.html)
-
-[<img src="https://i.ytimg.com/vi/qNT-jKm2hOg/mqdefault.jpg" width="158" alt="Watch Voxel Farm · Turtle Mountain (1)">](https://voxel.tsx.md/?project=voxel-farm&demo=qNT-jKm2hOg) [<img src="https://i.ytimg.com/vi/JizE0fZ08lI/mqdefault.jpg" width="158" alt="Watch Voxel Farm · Procedural terrain (2)">](https://voxel.tsx.md/?project=voxel-farm&demo=JizE0fZ08lI) [<img src="https://i.ytimg.com/vi/Z0upnXTM_kk/mqdefault.jpg" width="158" alt="Watch Voxel Farm · Destroy the block (3)">](https://voxel.tsx.md/?project=voxel-farm&demo=Z0upnXTM_kk) [<img src="https://i.ytimg.com/vi/ornB_TgKbmo/mqdefault.jpg" width="158" alt="Watch Voxel Farm · Asteroid field (4)">](https://voxel.tsx.md/?project=voxel-farm&demo=ornB_TgKbmo)
-
-- [Turtle Mountain](https://www.youtube.com/watch?v=qNT-jKm2hOg) · [Procedural terrain](https://www.youtube.com/watch?v=JizE0fZ08lI) · [Destroy the block](https://www.youtube.com/watch?v=Z0upnXTM_kk) · [Asteroid field](https://www.youtube.com/watch?v=ornB_TgKbmo)
-
-### <a id="voxel-plugin"></a>Voxel Plugin · [Sculpting tools](https://docs.voxelplugin.com/2.0p8%20-%20v2/usage-docs/sculpting-tools)
-
-[<img src="https://voxelplugin.com/preview.jpg" width="288" alt="View Voxel Plugin · Sculpting tools">](https://voxel.tsx.md/?project=voxel-plugin&demo=image)
-
-- [YouTube](https://www.youtube.com/channel/UCcnxveFDCVqGTjKcurHISEA) · [Preview image](https://voxelplugin.com/preview.jpg)
-
-### <a id="voxelis"></a>Voxelis · [Wild Pixel Games](https://github.com/WildPixelGames/voxelis)
-
-[<img src="https://raw.githubusercontent.com/WildPixelGames/voxelis/master/docs/voxelis_logo.png" width="288" alt="View Voxelis · Wild Pixel Games">](https://voxel.tsx.md/?project=voxelis&demo=image)
-
-- [Preview image](https://raw.githubusercontent.com/WildPixelGames/voxelis/master/docs/voxelis_logo.png)

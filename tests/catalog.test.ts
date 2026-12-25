@@ -16,17 +16,18 @@ const sample = [
   "## Creators",
   entry,
   source,
-  "## Games and tools",
-  '### <a id="sand"></a>Sand · [Studio](https://example.org/)',
+  '### <a id="sand"></a>Studio · [Sand](https://example.org/)',
   "## Contributing",
   "- Other text",
 ].join("\r\n");
 
-test("ordinary Markdown outside the two lists is ignored", () => {
+test("one list accepts profiles and studios with named projects", () => {
   const [creator, game] = parseCatalog(sample);
   assert.equal(creator.name, "Sam");
-  assert.equal(creator.section, "creators");
-  assert.equal(game.section, "library");
+  assert.equal(creator.handle.label, "@sam");
+  assert.equal(game.name, "Studio");
+  assert.equal(game.work.label, "Sand");
+  assert.equal(game.handle, undefined);
   assert.deepEqual(demos(creator), [
     {
       label: "Demo",
@@ -84,18 +85,19 @@ test("invalid entries report the README line instead of silently dropping a cred
   );
 });
 
-test("game references must point to creators and cannot repeat", () => {
-  const game = (target: string) =>
-    sample.replace("## Contributing", target + "\n## Contributing");
-  const ref = "- [Demos by @sam](#sam)";
-  assert.deepEqual(demos(parseCatalog(game(ref))[1]), [
-    { label: "Demos by @sam", url: "#sam", items: [] },
-  ]);
-  assert.throws(
-    () => parseCatalog(game(ref.replace("#sam", "#missing"))),
-    /existing creator anchor/,
+test("a project and handle can share a heading", () => {
+  const [withUrl] = parseCatalog(
+    sample.replace(entry, entry + " · [Terrain](https://example.net/)"),
   );
-  assert.throws(() => parseCatalog(game(ref + "\n" + ref)), /Duplicate link/);
+  assert.equal(withUrl.work?.url, "https://example.net/");
+  assert.equal(withUrl.handle?.url, "https://x.com/sam");
+  const [named] = parseCatalog(sample.replace(entry, entry + " · Terrain"));
+  assert.equal(named.work?.label, "Terrain");
+  assert.equal(named.work?.url, undefined);
+  assert.throws(
+    () => parseCatalog(sample.replace(source, "- [Demos by @sam](#sam)")),
+    /README\.md:4/,
+  );
 });
 
 test("each cached post belongs to one creator and media stays on the original hosts", () => {
@@ -108,7 +110,9 @@ test("each cached post belongs to one creator and media stays on the original ho
       assert(p.links.some((l) => l.url === demo.url));
       if (!demo.avatar) continue;
       assert(demo.url.startsWith(profile(p) + "/status/"));
-      linked.add(postId(demo.url));
+      const id = postId(demo.url)!;
+      assert.equal(demo.text, posts[id].text);
+      linked.add(id);
       for (const item of demo.items) {
         assert.match(item.poster!, /^https:\/\/pbs\.twimg\.com\//);
         for (const src of [item.video, item.fallback, item.ultraHD]) {

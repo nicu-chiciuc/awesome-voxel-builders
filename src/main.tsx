@@ -1,4 +1,4 @@
-import { createSignal, For, onMount, Show } from "solid-js";
+import { createSignal, For, onCleanup, onMount, Show } from "solid-js";
 import { render } from "solid-js/web";
 import { ArrowUpRight, ChevronLeft, ChevronRight, Play, X } from "lucide-solid";
 import "@fontsource-variable/dm-sans";
@@ -9,12 +9,7 @@ import { demoId, demos, type Demo, type Clip } from "./catalog.ts";
 
 const params = new URLSearchParams(location.search);
 const linked = projects.find((p) => p.id === params.get("project"));
-const section =
-  linked?.section ??
-  (params.get("view") === "library" ? "library" : "creators");
-const list = projects
-  .filter((p) => p.section === section)
-  .map((project) => ({ project, items: demos(project) }));
+const list = projects.map((project) => ({ project, items: demos(project) }));
 const requested = list
   .find((row) => row.project === linked)
   ?.items.find((d) => d.items.length && demoId(d) === params.get("demo"));
@@ -77,14 +72,63 @@ function Media(props: { clip: Clip; demo: Demo }) {
   );
 }
 
-function Player(props: { demo: Demo }) {
+function PostText(props: { demo: Demo }) {
+  const [expanded, setExpanded] = createSignal(false);
+  const [long, setLong] = createSignal(false);
+  let quote!: HTMLQuoteElement;
+  onMount(() => {
+    const measure = () => {
+      if (!expanded()) setLong(quote.scrollHeight > quote.clientHeight + 1);
+    };
+    measure();
+    const resize = new ResizeObserver(measure);
+    resize.observe(quote);
+    onCleanup(() => resize.disconnect());
+  });
+  return (
+    <div class="post-text">
+      <blockquote
+        ref={quote}
+        cite={props.demo.url}
+        dir="auto"
+        classList={{ short: !expanded() }}
+      >
+        {props.demo.text}
+      </blockquote>
+      <Show when={long()}>
+        <button
+          aria-expanded={expanded()}
+          onClick={() => setExpanded(!expanded())}
+        >
+          {expanded() ? "Show less" : "Show more"}
+        </button>
+      </Show>
+    </div>
+  );
+}
+
+function Player(props: { demo: Demo; by: string }) {
   const items = props.demo.items;
   const [index, setIndex] = createSignal(0);
   let player!: HTMLDivElement;
-  onMount(() => player.scrollIntoView({ block: "nearest" }));
+  // Wait for the post to measure its text and insert the expansion button.
+  onMount(() =>
+    queueMicrotask(() => player.scrollIntoView({ block: "nearest" })),
+  );
   return (
     <div class="player" ref={player}>
       <div class="toolbar">
+        <Show when={props.demo.text}>
+          <a
+            class="attribution"
+            href={props.demo.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <strong>{props.by}</strong> · {props.demo.date ?? "Original post"}{" "}
+            <ArrowUpRight size={14} />
+          </a>
+        </Show>
         <Show when={items.length > 1}>
           <button
             aria-label="Previous image"
@@ -108,6 +152,9 @@ function Player(props: { demo: Demo }) {
           <X size={18} />
         </button>
       </div>
+      <Show when={props.demo.text}>
+        <PostText demo={props.demo} />
+      </Show>
       <div class="screen">
         <Show when={items[index()]} keyed>
           {(clip) => <Media clip={clip} demo={props.demo} />}
@@ -120,7 +167,6 @@ function Player(props: { demo: Demo }) {
 function Thumbnail(props: { demo: Demo; name: string }) {
   const demo = props.demo;
   const clip = demo.items[0];
-  const internal = demo.url.startsWith("#");
   const playable = clip?.video || clip?.youtube;
   const label = postId(demo.url)
     ? "Original post by " + props.name + " " + demo.label
@@ -156,15 +202,13 @@ function Thumbnail(props: { demo: Demo; name: string }) {
       </Show>
       <a
         class="source"
-        href={internal ? "/" + demo.url : demo.url}
+        href={demo.url}
         aria-label={label}
-        target={internal ? undefined : "_blank"}
+        target="_blank"
         rel="noreferrer"
       >
         <span>{caption}</span>
-        <Show when={!internal}>
-          <ArrowUpRight size={13} />
-        </Show>
+        <ArrowUpRight size={13} />
       </a>
     </div>
   );
@@ -172,48 +216,65 @@ function Thumbnail(props: { demo: Demo; name: string }) {
 
 function Entry(props: { project: Project; items: Demo[] }) {
   const { project: p, items } = props;
-  const creator = p.section === "creators";
-  const credit = p.links[0];
+  const by = p.handle?.label ?? p.name;
   const current = () => items.find((item) => item === opened());
   return (
     <li id={p.id}>
       <div class="row">
-        <a
-          class="name"
-          href={credit.url}
-          target="_blank"
-          rel="noreferrer"
-          title={creator ? undefined : credit.label}
-        >
-          <Show when={creator && items.find((d) => d.avatar)?.avatar}>
-            {(src) => (
-              <img
-                alt=""
-                width="26"
-                height="26"
-                loading="lazy"
-                src={src()}
-                onError={(e) => (e.currentTarget.hidden = true)}
-              />
+        <div class="credit">
+          <a
+            class="name"
+            href={p.links[0].url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Show when={items.find((d) => d.avatar)?.avatar}>
+              {(src) => (
+                <img
+                  alt=""
+                  width="26"
+                  height="26"
+                  loading="lazy"
+                  src={src()}
+                  onError={(e) => (e.currentTarget.hidden = true)}
+                />
+              )}
+            </Show>
+            <span class="identity">
+              <span>{p.name}</span>
+              <Show when={p.handle}>
+                {(handle) => <span class="handle">{handle().label}</span>}
+              </Show>
+            </span>
+          </a>
+          <Show when={p.work}>
+            {(work) => (
+              <Show
+                when={work().url}
+                fallback={<span class="project">{work().label}</span>}
+              >
+                {(url) => (
+                  <a
+                    class="project"
+                    href={url()}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {work().label} <ArrowUpRight size={12} />
+                  </a>
+                )}
+              </Show>
             )}
           </Show>
-          <span class="identity">
-            <span>{p.name}</span>
-            <Show when={creator}>
-              <span class="handle">{credit.label}</span>
-            </Show>
-          </span>
-        </a>
+        </div>
         <div class="posts">
           <For each={items}>
-            {(demo) => (
-              <Thumbnail demo={demo} name={creator ? credit.label : p.name} />
-            )}
+            {(demo) => <Thumbnail demo={demo} name={by} />}
           </For>
         </div>
       </div>
       <Show when={current()} keyed>
-        {(demo) => <Player demo={demo} />}
+        {(demo) => <Player demo={demo} by={by} />}
       </Show>
     </li>
   );
@@ -236,20 +297,9 @@ function App() {
             Voxel Builders
           </a>
         </h1>
-        <nav>
-          <a
-            href="/"
-            aria-current={section === "creators" ? "page" : undefined}
-          >
-            Creators
-          </a>
-          <a
-            href="/?view=library"
-            aria-current={section === "library" ? "page" : undefined}
-          >
-            Games &amp; tools
-          </a>
-        </nav>
+        <a class="github" href="https://github.com/nicu-chiciuc/voxel-builders">
+          GitHub <ArrowUpRight size={14} />
+        </a>
       </header>
       <main>
         <ul>
