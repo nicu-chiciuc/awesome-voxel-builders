@@ -1,0 +1,21 @@
+name: Suggest a project
+description: Add a builder, a first experiment or an update to an existing project.
+title: "Add "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original post, video or project URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Who made it?
+      description: A name, handle or profile link is enough.
+  - type: textarea
+    id: context
+    attributes:
+      label: What can we see or try?
+      description: If another project in the directory is related, tell us how.
