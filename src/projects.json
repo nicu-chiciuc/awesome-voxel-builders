@@ -31,6 +31,7 @@
   },
   {
     "id": "grimorium",
+    "inspiredBy": ["noita"],
     "name": "Grimorium",
     "builder": "Burkelbear Games",
     "type": "Game",
@@ -497,6 +498,7 @@
   },
   {
     "id": "bennett",
+    "inspiredBy": ["teardown"],
     "name": "Destruction sandbox",
     "builder": "Bennett Waisbren",
     "type": "Related",
@@ -518,6 +520,7 @@
   },
   {
     "id": "niel",
+    "inspiredBy": ["teardown"],
     "name": "Browser destruction sim",
     "builder": "Niel",
     "type": "Related",

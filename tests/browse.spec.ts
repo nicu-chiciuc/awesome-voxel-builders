@@ -53,3 +53,21 @@ test("phone browsing, clip switching, deep links and topic discovery", async ({
     await page.evaluate(() => document.body.scrollWidth <= innerWidth),
   ).toBe(true);
 });
+test("discover the inspiration for a game without losing the list", async ({
+  page,
+}) => {
+  await page.goto("/?view=list");
+  const related = page.getByRole("button", {
+    name: "Related to Grimorium",
+    exact: true,
+  });
+  await related.click();
+  await page
+    .getByRole("button", {
+      name: /Noita Nolla Games Inspiration for Grimorium/,
+    })
+    .click();
+  await expect(page.getByRole("dialog", { name: "Noita" })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(related).toHaveAttribute("aria-expanded", "true");
+});

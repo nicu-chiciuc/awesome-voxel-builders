@@ -43,18 +43,25 @@ export function matches(p: Project, search: string) {
     .every((s) => haystack.includes(s));
 }
 
+// Keep the direction of a creator's reference, even when browsing backwards.
+function reason(p: Project, other: Project) {
+  if (p.builder === other.builder) return "Same builder";
+  if (p.inspiredBy?.includes(other.id)) return "Inspiration for " + p.name;
+  if (other.inspiredBy?.includes(p.id)) return "Inspired by " + p.name;
+}
+
 export function connections(p: Project) {
   return projects
     .filter((x) => x !== p)
     .map((other) => ({
       other,
+      reason: reason(p, other),
       shared: p.tags.filter((t) => other.tags.includes(t)),
     }))
-    .filter((x) => x.shared.length || x.other.builder === p.builder)
+    .filter((x) => x.shared.length || x.reason)
     .sort(
       (a, b) =>
-        Number(b.other.builder === p.builder) -
-          Number(a.other.builder === p.builder) ||
+        Number(Boolean(b.reason)) - Number(Boolean(a.reason)) ||
         b.shared.length - a.shared.length,
     );
 }

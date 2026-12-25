@@ -460,8 +460,27 @@ p {
 .compact .tags {
   margin-top: 6px;
 }
-.compact .tags button {
+.compact .tags button,
+.neighbors {
   position: relative;
+}
+.tags .related {
+  background: transparent;
+  margin-left: auto;
+  padding-inline: 5px;
+}
+.tags .related[aria-expanded="true"] {
+  background: var(--tint);
+  color: var(--accent);
+}
+.neighbors {
+  margin-top: 12px;
+  max-height: 290px;
+  overflow: auto;
+}
+.neighbors .source {
+  padding: 9px 3px;
+  font-size: 13px;
 }
 .compact h2 {
   font-size: 18px;

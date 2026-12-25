@@ -20,6 +20,7 @@ import {
   Grid2X2,
   Layers,
   List,
+  Network,
   Plus,
   Search,
   SlidersHorizontal,
@@ -84,20 +85,55 @@ const openProject = (p: Project) =>
   update({ project: p.id }, Boolean(param("project")));
 const topic = (t: string) =>
   browse({ topic: t === param("topic") ? "" : t, type: "", q: "" });
-function Tags(props: { p: Project }) {
+function Related(props: { p: Project }) {
   return (
-    <div class="tags">
-      <For each={props.p.tags}>
-        {(t) => (
+    <For each={connections(props.p)}>
+      {(x) => (
+        <button class="source" onClick={() => openProject(x.other)}>
+          <span>
+            {x.other.name}
+            <small>{x.other.builder}</small>
+          </span>
+          <small>
+            {x.reason || x.shared.join(" · ")} <ChevronRight size={14} />
+          </small>
+        </button>
+      )}
+    </For>
+  );
+}
+function Tags(props: { p: Project; expandable?: boolean }) {
+  const [expanded, setExpanded] = createSignal(false);
+  return (
+    <>
+      <div class="tags">
+        <For each={props.p.tags}>
+          {(t) => (
+            <button
+              classList={{ selected: param("topic") === t }}
+              onClick={() => topic(t)}
+            >
+              {t}
+            </button>
+          )}
+        </For>
+        <Show when={props.expandable}>
           <button
-            classList={{ selected: param("topic") === t }}
-            onClick={() => topic(t)}
+            class="related"
+            aria-expanded={expanded()}
+            aria-label={"Related to " + props.p.name}
+            onClick={() => setExpanded(!expanded())}
           >
-            {t}
+            <Network size={14} /> Related
           </button>
-        )}
-      </For>
-    </div>
+        </Show>
+      </div>
+      <Show when={expanded()}>
+        <div class="neighbors">
+          <Related p={props.p} />
+        </div>
+      </Show>
+    </>
   );
 }
 function Entry(props: { p: Project; compact: boolean }) {
@@ -142,7 +178,7 @@ function Entry(props: { p: Project; compact: boolean }) {
       </Show>
       <div class="notes">
         <p>{p.description}</p>
-        <Tags p={p} />
+        <Tags p={p} expandable />
       </div>
     </article>
   );
@@ -217,19 +253,7 @@ function Details(props: { p: Project }) {
           )}
         </For>
         <h3>Connected projects</h3>
-        <For each={connections(p)}>
-          {(x) => (
-            <button class="source" onClick={() => openProject(x.other)}>
-              <span>
-                {x.other.name}
-                <small>{x.other.builder}</small>
-              </span>
-              <small>
-                {x.shared.join(" · ")} <ChevronRight size={14} />
-              </small>
-            </button>
-          )}
-        </For>
+        <Related p={p} />
       </div>
     </dialog>
   );

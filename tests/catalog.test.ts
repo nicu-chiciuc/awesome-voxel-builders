@@ -55,9 +55,9 @@ test("matching ignores case and accents, and accepts social handles", () => {
 });
 test("connections explain a shared topic or creator and exclude self", () => {
   for (const p of projects)
-    for (const { other, shared } of connections(p)) {
+    for (const { other, shared, reason } of connections(p)) {
       assert.notEqual(p, other);
-      assert(other.builder === p.builder || shared.length > 0);
+      assert(reason || shared.length > 0);
       for (const tag of shared)
         assert(other.tags.includes(tag) && p.tags.includes(tag));
     }
@@ -67,4 +67,13 @@ test("connections explain a shared topic or creator and exclude self", () => {
       .sort(),
     projects.map((p) => p.id).sort(),
   );
+});
+test("references resolve both ways before shared topics", () => {
+  for (const p of projects)
+    for (const id of p.inspiredBy ?? []) {
+      const original = projects.find((o) => o.id === id);
+      assert(original && original !== p);
+      assert(connections(p).find((x) => x.other === original)?.reason);
+      assert(connections(original).find((x) => x.other === p)?.reason);
+    }
 });
