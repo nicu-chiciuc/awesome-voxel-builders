@@ -117,7 +117,7 @@ function PostText(props: { demo: Demo }) {
   );
 }
 
-function Player(props: { demo: Demo; by: string }) {
+function Player(props: { demo: Demo }) {
   const items = props.demo.items;
   const [index, setIndex] = createSignal(0);
   let player!: HTMLDivElement;
@@ -135,7 +135,7 @@ function Player(props: { demo: Demo; by: string }) {
             target="_blank"
             rel="noreferrer"
           >
-            <strong>{props.by}</strong> · {props.demo.date ?? "Original post"}{" "}
+            {props.demo.date ?? "Original post"}{" "}
             <ArrowUpRight size={14} />
           </a>
         </Show>
@@ -325,7 +325,7 @@ function Entry(props: { project: Project; items: Demo[] }) {
         </div>
       </div>
       <Show when={current()} keyed>
-        {(demo) => <Player demo={demo} by={by} />}
+        {(demo) => <Player demo={demo} />}
       </Show>
     </li>
   );

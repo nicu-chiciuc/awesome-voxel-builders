@@ -261,7 +261,8 @@ test("opening a clip shows only that author's original post and expands long tex
   await page.goto("/?project=vrchat&demo=2136286308914061594");
   const quote = page.locator("blockquote");
   await expect(quote).toHaveText(posts["2136286308914061594"].text);
-  await expect(page.locator(".attribution")).toContainText("@Michael_Moroz_");
+  await expect(page.locator("#vrchat .handle")).toHaveText("@Michael_Moroz_");
+  await expect(page.locator(".attribution")).toHaveText("Dec 25, 2026");
   await expect(page.locator(".attribution")).toHaveAttribute(
     "href",
     /2136286308914061594$/,
