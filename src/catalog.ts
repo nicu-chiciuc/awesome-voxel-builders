@@ -21,7 +21,8 @@ export function demos(p: Project): Demo[] {
     const id = postId(link.url);
     if (id) {
       if (!link.url.startsWith(profile(p) + "/status/")) continue;
-      result.push({ ...link, items: [], ...posts[id] });
+      const post = posts[id];
+      if (post) result.push({ ...link, ...post });
     } else if (url.hostname === "www.youtube.com") {
       const youtube = url.pathname.startsWith("/shorts/")
         ? url.pathname.split("/")[2]

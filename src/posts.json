@@ -160,6 +160,11 @@
       }
     ]
   },
+  "2134640528381956169": {
+    "text": "Day 8 of building Satura in public.\n\nNo photo or video today.\n\nI'm not satisfied with the current perf results on weak devices, even when I use Unity Burst, so I'm pivoting to full native.\n\nI am researching alternatives and a completely new architecture for Satura.\n\nUnity is very limited for our purposes.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": []
+  },
   "2133630562154017236": {
     "text": "Testing some visuals for Satura.",
     "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",

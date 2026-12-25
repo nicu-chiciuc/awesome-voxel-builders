@@ -161,7 +161,6 @@ li:target .name {
   scroll-snap-align: start;
 }
 .poster,
-.note,
 .screen {
   display: grid;
   place-items: center;

@@ -1,7 +1,13 @@
 // Resolve public post links during catalog maintenance. The site never calls
 // a lookup service on behalf of visitors or stores copies of creators' media.
 import { readFile, writeFile } from "node:fs/promises";
-import { orderPosts, parseCatalog, postId, profile } from "../src/readme.ts";
+import {
+  orderPosts,
+  parseCatalog,
+  postId,
+  profile,
+  type Link,
+} from "../src/readme.ts";
 
 const readme = new URL("../README.md", import.meta.url);
 const projects = parseCatalog(orderPosts(await readFile(readme, "utf8")));
@@ -74,12 +80,13 @@ async function lookup(url: URL): Promise<Post> {
     media: tweet.media?.all ?? [],
   };
 }
-async function resolvePost(url: string) {
+async function resolvePost({ url, label }: Link) {
   const link = new URL(url);
   const post = await lookup(link);
   if (post.handle.toLowerCase() !== link.pathname.split("/")[1].toLowerCase())
     throw new Error("Check credit for " + url);
-  if (!post.media.length) return;
+  if (!post.media.length && !(label.startsWith("Note — ") && post.text.trim()))
+    return;
   const host = post.profile.startsWith(
     "https://abs.twimg.com/sticky/default_profile_images/",
   )
@@ -102,7 +109,7 @@ const data: Record<string, Awaited<ReturnType<typeof resolvePost>>> = {};
 const batchSize = 3;
 for (let i = 0; i < sources.length; i += batchSize) {
   const batch = sources.slice(i, i + batchSize);
-  const posts = await Promise.all(batch.map(({ url }) => resolvePost(url)));
+  const posts = await Promise.all(batch.map(resolvePost));
   batch.forEach(({ url }, j) => {
     data[postId(url)!] = posts[j];
   });

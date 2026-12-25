@@ -28,14 +28,13 @@ test("one list accepts profiles and studios with named projects", () => {
   assert.equal(game.name, "Studio");
   assert.equal(game.work.label, "Sand");
   assert.equal(game.handle, undefined);
-  assert.deepEqual(demos(creator), [
-    {
-      label: "Demo",
-      date: "Dec 25, 2026",
-      url: "https://x.com/sam/status/123",
-      items: [],
-    },
-  ]);
+  assert.deepEqual(creator.links[1], {
+    label: "Demo",
+    date: "Dec 25, 2026",
+    url: "https://x.com/sam/status/123",
+  });
+  // A missing preview must not produce a tile that goes straight to X.
+  assert(!demos(creator).some((d) => postId(d.url)));
   assert.equal(demos(game)[0].url, "https://example.org/");
 });
 
@@ -140,6 +139,10 @@ test("each cached post belongs to one creator and media stays on the original ho
       assert(demo.url.startsWith(profile(p) + "/status/"));
       const id = postId(demo.url)!;
       assert.equal(demo.text, posts[id].text);
+      if (!demo.items.length) {
+        assert.match(demo.label, /^Note — .+/);
+        assert(demo.text?.trim());
+      }
       linked.add(id);
       for (const item of demo.items) {
         assert.match(item.poster!, /^https:\/\/pbs\.twimg\.com\//);

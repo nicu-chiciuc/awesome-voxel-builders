@@ -222,6 +222,33 @@ test("a single list preserves the projects and doesn't repeat creator demos", as
   ).toBe(true);
 });
 
+test("a selected text-only note opens locally without an empty media player", async ({
+  page,
+}) => {
+  await page.goto("/?project=satura");
+  const row = page.locator("#satura");
+  const note = row.getByRole("button", { name: /Read .*Leaving Unity/ });
+  await row.locator(".poster").first().click();
+  await note.click();
+  await expect(note).toHaveAttribute("aria-expanded", "true");
+  await expect(row.locator("blockquote")).toHaveText(
+    posts["2134640528381956169"].text,
+  );
+  await expect(row.locator(".post-link")).toHaveAttribute(
+    "href",
+    "https://x.com/saturadev/status/2134640528381956169",
+  );
+  await expect(page.locator(".screen, video, iframe")).toHaveCount(0);
+  expect(page.context().pages()).toHaveLength(1);
+  await note.click();
+  await expect(row.locator(".player")).toHaveCount(0);
+  await page.goto("/?project=satura&demo=2134640528381956169");
+  await expect(note).toHaveAttribute("aria-expanded", "true");
+  await expect(
+    page.locator("#kalin .note, #kalin a[href*='2134477684503916836']"),
+  ).toHaveCount(0);
+});
+
 test("opening a clip shows only that author's original post and expands long text", async ({
   page,
 }) => {

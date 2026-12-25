@@ -12,7 +12,9 @@ const linked = projects.find((p) => p.id === params.get("project"));
 const list = projects.map((project) => ({ project, items: demos(project) }));
 const requested = list
   .find((row) => row.project === linked)
-  ?.items.find((d) => d.items.length && demoId(d) === params.get("demo"));
+  ?.items.find(
+    (d) => (d.items.length || d.text) && demoId(d) === params.get("demo"),
+  );
 const [opened, setOpened] = createSignal<Demo | undefined>(requested);
 const year = new Date().getFullYear();
 
@@ -163,11 +165,13 @@ function Player(props: { demo: Demo; by: string }) {
       <Show when={props.demo.text}>
         <PostText demo={props.demo} />
       </Show>
-      <div class="screen">
-        <Show when={items[index()]} keyed>
-          {(clip) => <Media clip={clip} demo={props.demo} />}
-        </Show>
-      </div>
+      <Show when={items[index()]} keyed>
+        {(clip) => (
+          <div class="screen">
+            <Media clip={clip} demo={props.demo} />
+          </div>
+        )}
+      </Show>
     </div>
   );
 }
@@ -176,6 +180,7 @@ function Thumbnail(props: { demo: Demo; name: string }) {
   const demo = props.demo;
   const clip = demo.items[0];
   const playable = clip?.video || clip?.youtube;
+  const action = !clip ? "Read" : playable ? "Play" : "View";
   const label = postId(demo.url)
     ? "Original post by " + props.name + " " + demo.label
     : demo.label;
@@ -183,14 +188,18 @@ function Thumbnail(props: { demo: Demo; name: string }) {
   const caption = demo.date?.replace(", " + year, "") ?? demo.label;
   return (
     <div class="demo">
-      <Show when={clip}>
+      <Show when={clip || demo.text}>
         <button
           class="poster"
-          aria-label={(playable ? "Play " : "View ") + label}
+          classList={{ note: !clip }}
+          aria-label={action + " " + label}
           aria-expanded={opened() === demo}
           onClick={() => setOpened(opened() === demo ? undefined : demo)}
         >
-          <Show when={poster()} fallback={!playable && "View image"}>
+          <Show
+            when={poster()}
+            fallback={clip ? !playable && "View image" : demo.label}
+          >
             <img
               src={poster()}
               alt=""
@@ -209,9 +218,6 @@ function Thumbnail(props: { demo: Demo; name: string }) {
         </button>
       </Show>
       <a href={demo.url} aria-label={label} target="_blank" rel="noreferrer">
-        <Show when={!clip && demo.date}>
-          <span class="note">{demo.label}</span>
-        </Show>
         <span class="source">
           <span>{caption}</span>
           <ArrowUpRight size={13} />

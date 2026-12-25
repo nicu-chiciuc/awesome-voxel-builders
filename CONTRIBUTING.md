@@ -10,6 +10,8 @@ Lead with projects where players can dig, build, break things or experiment with
 
 Check the creator’s recent and popular posts for the same project. Keep up to four links per bullet. Each row starts with the newest posts. Undated videos and other links follow in the order you add them. The README previews the first four illustrated demos. The site shows the full row.
 
+Prefer posts with video or images. Save text-only posts for updates that help explain a demo, such as an engine change. Start the link label with “Note — ” to include one in the row. Readers can open the original text in place.
+
 ```md
 ### <a id="sam"></a>Sam · [@sam](https://x.com/sam) · [Sand](https://example.org/)
 
