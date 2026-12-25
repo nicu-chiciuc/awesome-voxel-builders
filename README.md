@@ -6,11 +6,12 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 
 ## Creators
 
-### <a id="bennett"></a>Bennett Waisbren · [@BennettWaisbren](https://x.com/BennettWaisbren)
+### <a id="siege"></a>Isaac Dobbins · [@idobbins](https://x.com/idobbins)
 
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2136054601954799616/img/JfET5KKqfcJ8P2Y_.jpg?name=small" width="158" alt="Watch Bennett Waisbren · Destruction sandbox">](https://voxel.tsx.md/?project=bennett&demo=2136190184182120478)
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2135880197291610112/img/Nkf3jJQiHwWabbaL.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Truck impact (1)">](https://voxel.tsx.md/?project=siege&demo=2135881804590825716) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134041278002466816/img/z9leqQh_8fFYdcF-.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Structural supports (2)">](https://voxel.tsx.md/?project=siege&demo=2134041894451900683) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131882532979478529/img/FpbGjpQeysJ1GomP.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Bridge collapse (3)">](https://voxel.tsx.md/?project=siege&demo=2131884555707863115) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131659940750299136/img/SAl8Mlu66L8-HX7M.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Siege engine (4)">](https://voxel.tsx.md/?project=siege&demo=2131661963142840520)
 
-- [Destruction sandbox](https://x.com/BennettWaisbren/status/2136190184182120478 "Dec 24, 2026")
+- [Truck impact](https://x.com/idobbins/status/2135881804590825716 "Dec 23, 2026") · [Structural supports](https://x.com/idobbins/status/2134041894451900683 "Dec 18, 2026") · [Bridge collapse](https://x.com/idobbins/status/2131884555707863115 "Dec 12, 2026") · [Siege engine](https://x.com/idobbins/status/2131661963142840520 "Dec 12, 2026")
+- [Trebuchet barrage](https://x.com/idobbins/status/2131305451820392933 "Dec 11, 2026") · [Debris physics](https://x.com/idobbins/status/2130934797463961759 "Dec 10, 2026") · [Large scene](https://x.com/idobbins/status/2130349780438266364 "Dec 8, 2026") · [Dynamic destruction](https://x.com/idobbins/status/2129792569660064029 "Dec 7, 2026")
 
 ### <a id="cory"></a>⎝⎛c o r y⎞⎠ · [@cory_wasnt_here](https://x.com/cory_wasnt_here)
 
@@ -20,12 +21,48 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Debris piles](https://x.com/cory_wasnt_here/status/2134124554389987412 "Dec 19, 2026")
 - [Reply by @Data01](https://x.com/Data01/status/2134681282307080371)
 
-### <a id="siege"></a>Isaac Dobbins · [@idobbins](https://x.com/idobbins)
+### <a id="niel"></a>Niel · [@nieltenghu](https://x.com/nieltenghu)
 
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2135880197291610112/img/Nkf3jJQiHwWabbaL.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Truck impact (1)">](https://voxel.tsx.md/?project=siege&demo=2135881804590825716) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134041278002466816/img/z9leqQh_8fFYdcF-.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Structural supports (2)">](https://voxel.tsx.md/?project=siege&demo=2134041894451900683) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131882532979478529/img/FpbGjpQeysJ1GomP.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Bridge collapse (3)">](https://voxel.tsx.md/?project=siege&demo=2131884555707863115) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131659940750299136/img/SAl8Mlu66L8-HX7M.jpg?name=small" width="158" alt="Watch Isaac Dobbins · Siege engine (4)">](https://voxel.tsx.md/?project=siege&demo=2131661963142840520)
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2136174783184187392/img/rBBxznp_UVvrIxqv.jpg?name=small" width="158" alt="Watch Niel · Browser demo (1)">](https://voxel.tsx.md/?project=niel&demo=2136176763520573885) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135123064341897216/img/NJHeMJj2yJnWyTVp.jpg?name=small" width="158" alt="Watch Niel · Building test (2)">](https://voxel.tsx.md/?project=niel&demo=2135124854861131891) [<img src="https://pbs.twimg.com/amplify_video_thumb/2133220767596785664/img/VFYuCDhIKN5GG4d7.jpg?name=small" width="158" alt="Watch Niel · Development notes (3)">](https://voxel.tsx.md/?project=niel&demo=2133222167529635971) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131425104928120832/img/loppQTc2Va4_TRkA.jpg?name=small" width="158" alt="Watch Niel · Material tests (4)">](https://voxel.tsx.md/?project=niel&demo=2131425618998776319)
 
-- [Truck impact](https://x.com/idobbins/status/2135881804590825716 "Dec 23, 2026") · [Structural supports](https://x.com/idobbins/status/2134041894451900683 "Dec 18, 2026") · [Bridge collapse](https://x.com/idobbins/status/2131884555707863115 "Dec 12, 2026") · [Siege engine](https://x.com/idobbins/status/2131661963142840520 "Dec 12, 2026")
-- [Trebuchet barrage](https://x.com/idobbins/status/2131305451820392933 "Dec 11, 2026") · [Debris physics](https://x.com/idobbins/status/2130934797463961759 "Dec 10, 2026") · [Large scene](https://x.com/idobbins/status/2130349780438266364 "Dec 8, 2026") · [Dynamic destruction](https://x.com/idobbins/status/2129792569660064029 "Dec 7, 2026")
+- [Browser demo](https://x.com/nieltenghu/status/2136176763520573885 "Dec 24, 2026") · [Building test](https://x.com/nieltenghu/status/2135124854861131891 "Dec 21, 2026") · [Development notes](https://x.com/nieltenghu/status/2133222167529635971 "Dec 16, 2026") · [Material tests](https://x.com/nieltenghu/status/2131425618998776319 "Dec 11, 2026")
+- [Explosions](https://x.com/nieltenghu/status/2130381345151197209 "Dec 8, 2026") · [First build](https://x.com/nieltenghu/status/2129969307522113751 "Dec 7, 2026")
+- [Play in browser](https://solstice-metropolis.pages.dev/)
+
+### <a id="svet"></a>Svet — Voxel Engine · [@svet_voxel](https://x.com/svet_voxel) · [Svet](https://github.com/IgorKonovalov/Svet)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2136235739117400064/img/KDywQ26dxLbEWqtm.jpg?name=small" width="158" alt="Watch Svet — Voxel Engine · Castle demolition (1)">](https://voxel.tsx.md/?project=svet&demo=2136235811452404145) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135762168486207488/img/IGHbfM6yN02zbyR6.jpg?name=small" width="158" alt="Watch Svet — Voxel Engine · Svet walkthrough (2)">](https://voxel.tsx.md/?project=svet&demo=2135762258781221191) [<img src="https://pbs.twimg.com/media/HaKuT58XAAA0o1w.jpg?name=small" width="158" alt="View Svet — Voxel Engine · Water and physics (3)">](https://voxel.tsx.md/?project=svet&demo=2135460883400720767) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135122680340692992/img/j-2oMWR_XlXPLVJG.jpg?name=small" width="158" alt="Watch Svet — Voxel Engine · Rendering passes (4)">](https://voxel.tsx.md/?project=svet&demo=2135122822955417921)
+
+- [Castle demolition](https://x.com/svet_voxel/status/2136235811452404145 "Dec 24, 2026") · [Svet walkthrough](https://x.com/svet_voxel/status/2135762258781221191 "Dec 23, 2026") · [Water and physics](https://x.com/svet_voxel/status/2135460883400720767 "Dec 22, 2026") · [Rendering passes](https://x.com/svet_voxel/status/2135122822955417921 "Dec 21, 2026")
+- [Stained glass](https://x.com/svet_voxel/status/2135037303626039690 "Dec 21, 2026") · [Canyon flight](https://x.com/svet_voxel/status/2134991299371569267 "Dec 21, 2026")
+
+### <a id="mike"></a>Mike · [@the_mike_dev](https://x.com/the_mike_dev)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2134604429219303424/img/uPhYWaJfuMDUhkwp.jpg?name=small" width="158" alt="Watch Mike · Mesh cutting (1)">](https://voxel.tsx.md/?project=mike&demo=2134604631573504382) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132706735311712256/img/fEr8VUyis1qNR2Zr.jpg?name=small" width="158" alt="Watch Mike · Fantasy combat (2)">](https://voxel.tsx.md/?project=mike&demo=2132707099583078751) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132110349549686784/img/Z3xBNn3ywci8Ngsj.jpg?name=small" width="158" alt="Watch Mike · Scorpion physics (3)">](https://voxel.tsx.md/?project=mike&demo=2132111287316291911)
+
+- [Mesh cutting](https://x.com/the_mike_dev/status/2134604631573504382 "Dec 20, 2026") · [Fantasy combat](https://x.com/the_mike_dev/status/2132707099583078751 "Dec 15, 2026") · [Scorpion physics](https://x.com/the_mike_dev/status/2132111287316291911 "Dec 13, 2026")
+
+### <a id="vitex"></a>TheRedPixel · [@theredpix](https://x.com/theredpix) · ViteX Physics SDK
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2133872929809006592/img/Pd9Dg-5Cl43pm0uY.jpg?name=small" width="158" alt="Watch TheRedPixel · Networked destruction (1)">](https://voxel.tsx.md/?project=vitex&demo=2134061579016503504) [<img src="https://pbs.twimg.com/media/HYzts0bXAAARDm4.jpg?name=small" width="158" alt="View TheRedPixel · SDK benchmarks (2)">](https://voxel.tsx.md/?project=vitex&demo=2129338549912916343) [<img src="https://pbs.twimg.com/amplify_video_thumb/2129333207619223552/img/8Im9V4PAGpWS5ky7.jpg?name=small" width="158" alt="Watch TheRedPixel · Two million pieces (3)">](https://voxel.tsx.md/?project=vitex&demo=2129336677542088816) [<img src="https://pbs.twimg.com/amplify_video_thumb/2126731723719254016/img/QdBSO1K7m0_fmEvX.jpg?name=small" width="158" alt="Watch TheRedPixel · GPU debris (4)">](https://voxel.tsx.md/?project=vitex&demo=2126736242255540726)
+
+- [Networked destruction](https://x.com/theredpix/status/2134061579016503504 "Dec 18, 2026") · [SDK benchmarks](https://x.com/theredpix/status/2129338549912916343 "Dec 5, 2026") · [Two million pieces](https://x.com/theredpix/status/2129336677542088816 "Dec 5, 2026") · [GPU debris](https://x.com/theredpix/status/2126736242255540726 "Nov 28, 2026")
+- [Physics comparison](https://x.com/theredpix/status/2124311213483917687 "Nov 22, 2026")
+
+### <a id="brickadia"></a>Brickadia 🧱 | Early Access Out Now! 🌟 · [@brickadiagame](https://x.com/brickadiagame) · [Brickadia](https://brickadia.com/)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2135475110983401472/img/NLDwQQLttmS3lGDu.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Destruction timelapse (1)">](https://voxel.tsx.md/?project=brickadia&demo=2135475576152666264) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135101983895994368/img/s3dJG-3Ye-ENkErz.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Terrain (2)">](https://voxel.tsx.md/?project=brickadia&demo=2135105115258540119) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134322238166048768/img/PRNzh-wIW0OsEuZJ.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Update (3)">](https://voxel.tsx.md/?project=brickadia&demo=2134323619253870916) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134042854486142976/img/t6F8N5srnJj1EFRd.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Structures (4)">](https://voxel.tsx.md/?project=brickadia&demo=2134046181886218440)
+
+- [Destruction timelapse](https://x.com/brickadiagame/status/2135475576152666264 "Dec 22, 2026") · [Terrain](https://x.com/brickadiagame/status/2135105115258540119 "Dec 21, 2026") · [Update](https://x.com/brickadiagame/status/2134323619253870916 "Dec 19, 2026") · [Structures](https://x.com/brickadiagame/status/2134046181886218440 "Dec 18, 2026")
+- [Game mode](https://x.com/brickadiagame/status/2132204463423422931 "Dec 13, 2026") · [Multiplayer physics](https://x.com/brickadiagame/status/2131500324485820742 "Dec 11, 2026") · [Hand demolition](https://x.com/brickadiagame/status/2130397692677505165 "Dec 8, 2026") · [City destruction](https://x.com/brickadiagame/status/2129343147939668013 "Dec 5, 2026")
+- [Tower demolition](https://x.com/brickadiagame/status/2075679514819276801 "Jul 10, 2026") · [Collision detection](https://x.com/brickadiagame/status/1656348135189250085 "May 10, 2023")
+- [Terrain devlog](https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/)
+
+### <a id="bennett"></a>Bennett Waisbren · [@BennettWaisbren](https://x.com/BennettWaisbren)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2136054601954799616/img/JfET5KKqfcJ8P2Y_.jpg?name=small" width="158" alt="Watch Bennett Waisbren · Destruction sandbox">](https://voxel.tsx.md/?project=bennett&demo=2136190184182120478)
+
+- [Destruction sandbox](https://x.com/BennettWaisbren/status/2136190184182120478 "Dec 24, 2026")
 
 ### <a id="satura"></a>Satura Developer · [@saturadev](https://x.com/saturadev) · [Satura](https://satura.games/)
 
@@ -35,26 +72,11 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [First-person animation](https://x.com/saturadev/status/2133065084037689647 "Dec 16, 2026") · [Keyframes](https://x.com/saturadev/status/2132460604065747057 "Dec 14, 2026") · [Animation references](https://x.com/saturadev/status/2132097892165017705 "Dec 13, 2026") · [Character poses](https://x.com/saturadev/status/2131717900612542629 "Dec 12, 2026")
 - [Terrain destruction](https://x.com/saturadev/status/2131158331884773506 "Dec 10, 2026") · [Real-time lighting](https://x.com/saturadev/status/2130711350884409540 "Dec 9, 2026") · [Introducing Satura](https://x.com/saturadev/status/2129990257852678368 "Dec 7, 2026")
 
-### <a id="niel"></a>Niel · [@nieltenghu](https://x.com/nieltenghu)
-
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2136174783184187392/img/rBBxznp_UVvrIxqv.jpg?name=small" width="158" alt="Watch Niel · Browser demo (1)">](https://voxel.tsx.md/?project=niel&demo=2136176763520573885) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135123064341897216/img/NJHeMJj2yJnWyTVp.jpg?name=small" width="158" alt="Watch Niel · Building test (2)">](https://voxel.tsx.md/?project=niel&demo=2135124854861131891) [<img src="https://pbs.twimg.com/amplify_video_thumb/2133220767596785664/img/VFYuCDhIKN5GG4d7.jpg?name=small" width="158" alt="Watch Niel · Development notes (3)">](https://voxel.tsx.md/?project=niel&demo=2133222167529635971) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131425104928120832/img/loppQTc2Va4_TRkA.jpg?name=small" width="158" alt="Watch Niel · Material tests (4)">](https://voxel.tsx.md/?project=niel&demo=2131425618998776319)
-
-- [Browser demo](https://x.com/nieltenghu/status/2136176763520573885 "Dec 24, 2026") · [Building test](https://x.com/nieltenghu/status/2135124854861131891 "Dec 21, 2026") · [Development notes](https://x.com/nieltenghu/status/2133222167529635971 "Dec 16, 2026") · [Material tests](https://x.com/nieltenghu/status/2131425618998776319 "Dec 11, 2026")
-- [Explosions](https://x.com/nieltenghu/status/2130381345151197209 "Dec 8, 2026") · [First build](https://x.com/nieltenghu/status/2129969307522113751 "Dec 7, 2026")
-- [Play in browser](https://solstice-metropolis.pages.dev/)
-
 ### <a id="andtomorrow"></a>AndTomorrow · [@AndTomorrowPlay](https://x.com/AndTomorrowPlay)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2133694048443695104/img/AvXrnvV4BEQ0P3-Y.jpg?name=small" width="158" alt="Watch AndTomorrow · Skyscraper (1)">](https://voxel.tsx.md/?project=andtomorrow&demo=2133694291268731022) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132959687746490368/img/jD4LYC0Mr7YdohqW.jpg?name=small" width="158" alt="Watch AndTomorrow · Sledgehammer test (2)">](https://voxel.tsx.md/?project=andtomorrow&demo=2132960170858910042) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132743029987676160/img/tCLYz5hkIX4EtyTH.jpg?name=small" width="158" alt="Watch AndTomorrow · Early build (3)">](https://voxel.tsx.md/?project=andtomorrow&demo=2132743711016808507)
 
 - [Skyscraper](https://x.com/AndTomorrowPlay/status/2133694291268731022 "Dec 17, 2026") · [Sledgehammer test](https://x.com/AndTomorrowPlay/status/2132960170858910042 "Dec 15, 2026") · [Early build](https://x.com/AndTomorrowPlay/status/2132743711016808507 "Dec 15, 2026")
-
-### <a id="svet"></a>Svet — Voxel Engine · [@svet_voxel](https://x.com/svet_voxel) · [Svet](https://github.com/IgorKonovalov/Svet)
-
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2136235739117400064/img/KDywQ26dxLbEWqtm.jpg?name=small" width="158" alt="Watch Svet — Voxel Engine · Castle demolition (1)">](https://voxel.tsx.md/?project=svet&demo=2136235811452404145) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135762168486207488/img/IGHbfM6yN02zbyR6.jpg?name=small" width="158" alt="Watch Svet — Voxel Engine · Svet walkthrough (2)">](https://voxel.tsx.md/?project=svet&demo=2135762258781221191) [<img src="https://pbs.twimg.com/media/HaKuT58XAAA0o1w.jpg?name=small" width="158" alt="View Svet — Voxel Engine · Water and physics (3)">](https://voxel.tsx.md/?project=svet&demo=2135460883400720767) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135122680340692992/img/j-2oMWR_XlXPLVJG.jpg?name=small" width="158" alt="Watch Svet — Voxel Engine · Rendering passes (4)">](https://voxel.tsx.md/?project=svet&demo=2135122822955417921)
-
-- [Castle demolition](https://x.com/svet_voxel/status/2136235811452404145 "Dec 24, 2026") · [Svet walkthrough](https://x.com/svet_voxel/status/2135762258781221191 "Dec 23, 2026") · [Water and physics](https://x.com/svet_voxel/status/2135460883400720767 "Dec 22, 2026") · [Rendering passes](https://x.com/svet_voxel/status/2135122822955417921 "Dec 21, 2026")
-- [Stained glass](https://x.com/svet_voxel/status/2135037303626039690 "Dec 21, 2026") · [Canyon flight](https://x.com/svet_voxel/status/2134991299371569267 "Dec 21, 2026")
 
 ### <a id="cortex"></a>Daniel Tabár · [@Data01](https://x.com/Data01) · [Cortex Command 3D](https://cortexcommand.com/)
 
@@ -92,12 +114,6 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Graphics preview](https://x.com/BurkelbearGames/status/2099888068727574916 "Sep 15, 2026") · [Voxel shapes](https://x.com/BurkelbearGames/status/2099509115290533984 "Sep 14, 2026") · [Glowing voxels](https://x.com/BurkelbearGames/status/2098922266243285244 "Sep 12, 2026") · [Sandbox](https://x.com/BurkelbearGames/status/2093005708937560551 "Aug 27, 2026")
 - [Gameplay](https://x.com/BurkelbearGames/status/2089864996666687929 "Aug 19, 2026") · [Build a spell in two dimensions](https://www.youtube.com/watch?v=RsKU42ic850) · [Creature damage demo](https://www.youtube.com/shorts/0jq9tyD3_-k) · [How the game renders voxels](https://www.youtube.com/watch?v=Y8HRCXxI0BY)
 
-### <a id="mike"></a>Mike · [@the_mike_dev](https://x.com/the_mike_dev)
-
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2134604429219303424/img/uPhYWaJfuMDUhkwp.jpg?name=small" width="158" alt="Watch Mike · Mesh cutting (1)">](https://voxel.tsx.md/?project=mike&demo=2134604631573504382) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132706735311712256/img/fEr8VUyis1qNR2Zr.jpg?name=small" width="158" alt="Watch Mike · Fantasy combat (2)">](https://voxel.tsx.md/?project=mike&demo=2132707099583078751) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132110349549686784/img/Z3xBNn3ywci8Ngsj.jpg?name=small" width="158" alt="Watch Mike · Scorpion physics (3)">](https://voxel.tsx.md/?project=mike&demo=2132111287316291911)
-
-- [Mesh cutting](https://x.com/the_mike_dev/status/2134604631573504382 "Dec 20, 2026") · [Fantasy combat](https://x.com/the_mike_dev/status/2132707099583078751 "Dec 15, 2026") · [Scorpion physics](https://x.com/the_mike_dev/status/2132111287316291911 "Dec 13, 2026")
-
 ### <a id="lightwell"></a>Chipken · [@ChipkenBeak](https://x.com/ChipkenBeak) · [LIGHTWELL](https://funkychickencape.itch.io/lightwell)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2136422129516097536/img/95eHnhD4agGvHQE9.jpg?name=small" width="158" alt="Watch Chipken · Curtain physics (1)">](https://voxel.tsx.md/?project=lightwell&demo=2136422258298036514) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136380279673458688/img/ob7tIHjS6D8-kVZj.jpg?name=small" width="158" alt="Watch Chipken · Christmas build (2)">](https://voxel.tsx.md/?project=lightwell&demo=2136380612063772883) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136323080813223936/img/8Tuavtmz1V2fQYEc.jpg?name=small" width="158" alt="Watch Chipken · Physics puzzle (3)">](https://voxel.tsx.md/?project=lightwell&demo=2136323191005970560) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136034350764355584/img/w9WMhvIpewXz1ArC.jpg?name=small" width="158" alt="Watch Chipken · Barrel physics (4)">](https://voxel.tsx.md/?project=lightwell&demo=2136034424449806775)
@@ -113,13 +129,6 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Building destruction](https://x.com/fiofiogame/status/2136395195029622824 "Dec 25, 2026") · [Necrobinder vs. Regent](https://x.com/fiofiogame/status/2136121730674643377 "Dec 24, 2026") · [Hunter vs. Defect](https://x.com/fiofiogame/status/2135353166535524693 "Dec 22, 2026") · [Fire spread](https://x.com/fiofiogame/status/2133487894082060661 "Dec 17, 2026")
 - [Character movement](https://x.com/fiofiogame/status/2132485339361296419 "Dec 14, 2026") · [Animation polish](https://x.com/fiofiogame/status/2131411340162154945 "Dec 11, 2026")
 
-### <a id="vitex"></a>TheRedPixel · [@theredpix](https://x.com/theredpix) · ViteX Physics SDK
-
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2133872929809006592/img/Pd9Dg-5Cl43pm0uY.jpg?name=small" width="158" alt="Watch TheRedPixel · Networked destruction (1)">](https://voxel.tsx.md/?project=vitex&demo=2134061579016503504) [<img src="https://pbs.twimg.com/media/HYzts0bXAAARDm4.jpg?name=small" width="158" alt="View TheRedPixel · SDK benchmarks (2)">](https://voxel.tsx.md/?project=vitex&demo=2129338549912916343) [<img src="https://pbs.twimg.com/amplify_video_thumb/2129333207619223552/img/8Im9V4PAGpWS5ky7.jpg?name=small" width="158" alt="Watch TheRedPixel · Two million pieces (3)">](https://voxel.tsx.md/?project=vitex&demo=2129336677542088816) [<img src="https://pbs.twimg.com/amplify_video_thumb/2126731723719254016/img/QdBSO1K7m0_fmEvX.jpg?name=small" width="158" alt="Watch TheRedPixel · GPU debris (4)">](https://voxel.tsx.md/?project=vitex&demo=2126736242255540726)
-
-- [Networked destruction](https://x.com/theredpix/status/2134061579016503504 "Dec 18, 2026") · [SDK benchmarks](https://x.com/theredpix/status/2129338549912916343 "Dec 5, 2026") · [Two million pieces](https://x.com/theredpix/status/2129336677542088816 "Dec 5, 2026") · [GPU debris](https://x.com/theredpix/status/2126736242255540726 "Nov 28, 2026")
-- [Physics comparison](https://x.com/theredpix/status/2124311213483917687 "Nov 22, 2026")
-
 ### <a id="water"></a>John Lin · [@ProgrammerLin](https://x.com/ProgrammerLin)
 
 [<img src="https://pbs.twimg.com/ext_tw_video_thumb/1342785353380335616/pu/img/S7DexP4uEdnn30s1.jpg?name=small" width="158" alt="Watch John Lin · Butterflies and flowers (1)">](https://voxel.tsx.md/?project=water&demo=1342786223811698688) [<img src="https://pbs.twimg.com/ext_tw_video_thumb/1296645338585915392/pu/img/diLA11BlcYGKHIaR.jpg?name=small" width="158" alt="Watch John Lin · Fluid simulation (2)">](https://voxel.tsx.md/?project=water&demo=1296646481286324224) [<img src="https://pbs.twimg.com/ext_tw_video_thumb/1282307673308839937/pu/img/E0RksF-rgzotLAxB.jpg?name=small" width="158" alt="Watch John Lin · Digging (3)">](https://voxel.tsx.md/?project=water&demo=1282314314188075017) [<img src="https://pbs.twimg.com/ext_tw_video_thumb/1272874129847275522/pu/img/bRQqIomuoI1eFRs6.jpg?name=small" width="158" alt="Watch John Lin · Forest walk (4)">](https://voxel.tsx.md/?project=water&demo=1272882766640627712)
@@ -128,15 +137,6 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Glass](https://x.com/ProgrammerLin/status/1235967097739423745 "Mar 6, 2020") · [Grass and flowers](https://x.com/ProgrammerLin/status/1209000354676760576 "Dec 23, 2019") · [Wind](https://x.com/ProgrammerLin/status/1206842454613168129 "Dec 17, 2019") · [Waterfalls, rivers and tunnels](https://www.youtube.com/watch?v=1R5WFZk86kE)
 - [A boat you can break](https://www.youtube.com/watch?v=BoPZIojpbmw) · [Water wheels](https://www.youtube.com/watch?v=8O1bsNaFZLE)
 - [@johnlin9665](https://www.youtube.com/channel/UCM2RhfMLoLqG24e_DYgTQeA)
-
-### <a id="brickadia"></a>Brickadia 🧱 | Early Access Out Now! 🌟 · [@brickadiagame](https://x.com/brickadiagame) · [Brickadia](https://brickadia.com/)
-
-[<img src="https://pbs.twimg.com/amplify_video_thumb/2135475110983401472/img/NLDwQQLttmS3lGDu.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Destruction timelapse (1)">](https://voxel.tsx.md/?project=brickadia&demo=2135475576152666264) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135101983895994368/img/s3dJG-3Ye-ENkErz.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Terrain (2)">](https://voxel.tsx.md/?project=brickadia&demo=2135105115258540119) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134322238166048768/img/PRNzh-wIW0OsEuZJ.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Update (3)">](https://voxel.tsx.md/?project=brickadia&demo=2134323619253870916) [<img src="https://pbs.twimg.com/amplify_video_thumb/2134042854486142976/img/t6F8N5srnJj1EFRd.jpg?name=small" width="158" alt="Watch Brickadia 🧱 | Early Access Out Now! 🌟 · Structures (4)">](https://voxel.tsx.md/?project=brickadia&demo=2134046181886218440)
-
-- [Destruction timelapse](https://x.com/brickadiagame/status/2135475576152666264 "Dec 22, 2026") · [Terrain](https://x.com/brickadiagame/status/2135105115258540119 "Dec 21, 2026") · [Update](https://x.com/brickadiagame/status/2134323619253870916 "Dec 19, 2026") · [Structures](https://x.com/brickadiagame/status/2134046181886218440 "Dec 18, 2026")
-- [Game mode](https://x.com/brickadiagame/status/2132204463423422931 "Dec 13, 2026") · [Multiplayer physics](https://x.com/brickadiagame/status/2131500324485820742 "Dec 11, 2026") · [Hand demolition](https://x.com/brickadiagame/status/2130397692677505165 "Dec 8, 2026") · [City destruction](https://x.com/brickadiagame/status/2129343147939668013 "Dec 5, 2026")
-- [Tower demolition](https://x.com/brickadiagame/status/2075679514819276801 "Jul 10, 2026") · [Collision detection](https://x.com/brickadiagame/status/1656348135189250085 "May 10, 2023")
-- [Terrain devlog](https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/)
 
 ### <a id="lay-of-the-land"></a>Southern Cross Interactive · [@Tooley1998](https://x.com/Tooley1998) · [Lay of the Land](https://store.steampowered.com/app/2776090/Lay_of_the_Land/)
 
