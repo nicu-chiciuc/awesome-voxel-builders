@@ -5,12 +5,15 @@ import "@fontsource-variable/dm-sans";
 import "./style.css";
 import projects from "../README.md";
 import { postId, type Project } from "./readme.ts";
-import { demoId, demos, type Demo, type Clip } from "./catalog.ts";
+import { demoId, demos, visitOrder, type Demo, type Clip } from "./catalog.ts";
 
 const repository = "https://github.com/nicu-chiciuc/awesome-voxel-builders";
 const params = new URLSearchParams(location.search);
 const linked = projects.find((p) => p.id === params.get("project"));
-const list = projects.map((project) => ({ project, items: demos(project) }));
+const list = visitOrder(projects).map((project) => ({
+  project,
+  items: demos(project),
+}));
 const requested = list
   .find((row) => row.project === linked)
   ?.items.find(

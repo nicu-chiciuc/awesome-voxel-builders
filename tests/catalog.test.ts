@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { orderPosts, parseCatalog, profile, postId } from "../src/readme.ts";
 import { withPreviews } from "../scripts/previews.ts";
-import { demoId, demos } from "../src/catalog.ts";
+import { demoId, demos, visitOrder } from "../src/catalog.ts";
 import posts from "../src/posts.json" with { type: "json" };
 
 const markdown = readFileSync(new URL("../README.md", import.meta.url), "utf8");
@@ -81,6 +81,26 @@ test("invalid entries report the README line instead of silently dropping a cred
   assert.throws(
     () => parseCatalog(sample.replace("## Creators", "## Typo")),
     /Missing ## Creators/,
+  );
+});
+
+test("each group shuffles independently without rewriting the README order", () => {
+  const ids = projects.map((p) => p.id);
+  const split = projects.findIndex((p) => p.related);
+  assert.equal(projects.find((p) => p.id === "brickadia")?.related, false);
+  assert.equal(projects.find((p) => p.id === "teardown")?.related, true);
+  const order = visitOrder(projects, () => 0);
+  assert.deepEqual(
+    order.map((p) => p.id),
+    [...ids.slice(1, split), ids[0], ...ids.slice(split + 1), ids[split]],
+  );
+  assert.deepEqual(
+    projects.map((p) => p.id),
+    ids,
+  );
+  assert.deepEqual(
+    visitOrder(projects, () => 0.999),
+    projects,
   );
 });
 

@@ -2,6 +2,7 @@ export type Link = { label: string; url: string; date?: string };
 export type Project = {
   id: string;
   name: string;
+  related: boolean;
   handle?: Link;
   work?: { label: string; url?: string };
   links: Link[];
@@ -89,12 +90,15 @@ export function orderPosts(markdown: string) {
   return lines.join(newline);
 }
 
+const divider = "<!-- Established games and related work -->";
+
 export function parseCatalog(markdown: string): Project[] {
   const lines = markdown.split(/\r?\n/);
   const projects: Project[] = [];
   const ids = new Set<string>();
   const creators = new Set<string>();
   const posts = new Set<string>();
+  let related = false;
   const start = lines.indexOf("## Creators");
   if (start < 0) invalid(1, "Missing ## Creators");
   if (start !== lines.lastIndexOf("## Creators"))
@@ -105,6 +109,11 @@ export function parseCatalog(markdown: string): Project[] {
     if (/^##? /.test(line)) break;
     if (!line.trim()) continue;
     const fail = (message: string) => invalid(i + 1, message);
+    if (line === divider) {
+      if (related) fail("Repeated creator group divider");
+      related = true;
+      continue;
+    }
     const heading =
       /^### <a id="([a-z0-9]+(?:-[a-z0-9]+)*)"><\/a>(.+?) · (\[.+)$/.exec(
         line,
@@ -139,11 +148,15 @@ export function parseCatalog(markdown: string): Project[] {
     const key = links[0].url.toLowerCase();
     if (creators.has(key)) fail("Group this creator’s posts under one heading");
     creators.add(key);
-    const project: Project = { id, name, handle, work, links };
+    const project: Project = { id, name, related, handle, work, links };
     const seen = new Set(links.map((l) => l.url));
     if (seen.size !== links.length) fail("Duplicate link");
     const author = profile(project);
-    while (i + 1 < lines.length && !lines[i + 1].startsWith("#")) {
+    while (
+      i + 1 < lines.length &&
+      !lines[i + 1].startsWith("#") &&
+      lines[i + 1] !== divider
+    ) {
       const row = lines[++i];
       if (!row.trim() || row.startsWith("[<img ")) continue;
       if (!row.startsWith("- ")) fail("Expected a bullet with source links");

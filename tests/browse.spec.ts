@@ -19,9 +19,9 @@ test("one row per creator with direct source links and playback only on request"
   });
   await page.goto("/");
   const rows = page.locator("main li");
-  expect(await rows.evaluateAll((items) => items.map((el) => el.id))).toEqual(
-    projects.map((p) => p.id),
-  );
+  const order = () => rows.evaluateAll((items) => items.map((el) => el.id));
+  const initial = await order();
+  expect([...initial].sort()).toEqual(projects.map((p) => p.id).sort());
   const tops = await rows.evaluateAll((items) =>
     items.map((el) => el.getBoundingClientRect().top),
   );
@@ -57,6 +57,7 @@ test("one row per creator with direct source links and playback only on request"
     "720",
   ]);
   await expect(page.locator(".screen")).toHaveCount(1);
+  expect(await order()).toEqual(initial);
 });
 
 test("game links land on the right entry in the same list", async ({
@@ -86,6 +87,7 @@ test("desktop rows show four full previews and a glimpse of the next one", async
   for (const width of [801, 960, 1440]) {
     await page.setViewportSize({ width, height: 800 });
     const posters = page.locator("#siege .poster");
+    await posters.first().scrollIntoViewIfNeeded();
     await expect(posters.nth(3)).toBeInViewport({ ratio: 0.99 });
     await expect(posters.nth(4)).toBeInViewport({ ratio: 0.2 });
     await expect(posters.nth(4)).not.toBeInViewport({ ratio: 0.5 });
@@ -103,6 +105,7 @@ test("arrows sit on the thumbnail edges and only show available directions", asy
   const previous = row.getByRole("button", { name: /Previous posts/ });
   for (const width of [1440, 801, 768, 390]) {
     await page.setViewportSize({ width, height: 800 });
+    await row.scrollIntoViewIfNeeded();
     const strip = (await row.locator(".posts").boundingBox())!;
     const poster = (await row.locator(".poster").first().boundingBox())!;
     const center = poster.y + poster.height / 2;

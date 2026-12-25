@@ -8,6 +8,8 @@ Give each person, team or studio one heading under **Creators**. List each demo 
 
 Lead with projects where players can dig, build, break things or experiment with how a world reacts. A 3D physics sandbox fits here even if it uses no voxels. When two projects fit equally well, put the smaller experiment first. Keep related work such as terrain flyovers, rendering studies and libraries further down the same list.
 
+Put hands-on experiments above `<!-- Established games and related work -->` and established games and related projects below it. The site shuffles each group separately when the page loads. GitHub keeps the order you write here.
+
 Check the creator’s recent and popular posts for the same project. Keep up to four links per bullet. Each row starts with the newest posts. Undated videos and other links follow in the order you add them. The README previews the first four illustrated demos. The site shows the full row.
 
 Prefer posts with video or images. Save text-only posts for updates that help explain a demo, such as an engine change. Start the link label with “Note — ” to include one in the row. Readers can open the original text in place.

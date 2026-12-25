@@ -14,6 +14,20 @@ const posts: Record<
   { text: string; avatar: string; items: Clip[] } | undefined
 > = metadata;
 
+export function visitOrder(projects: readonly Project[], random = Math.random) {
+  function shuffle(group: Project[]) {
+    for (let i = group.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [group[i], group[j]] = [group[j], group[i]];
+    }
+    return group;
+  }
+  return [
+    ...shuffle(projects.filter((p) => !p.related)),
+    ...shuffle(projects.filter((p) => p.related)),
+  ];
+}
+
 export function demos(p: Project): Demo[] {
   const result: Demo[] = [];
   for (const link of p.links) {

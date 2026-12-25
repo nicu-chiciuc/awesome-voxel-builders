@@ -146,6 +146,8 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Encounters](https://x.com/Tooley1998/status/2009480042594881681 "Jan 9, 2026") · [River generation](https://x.com/Tooley1998/status/2001851029034557502 "Dec 19, 2025") · [Moving voxels](https://x.com/Tooley1998/status/1942794755425087500 "Jul 9, 2025")
 - [Preview image](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg)
 
+<!-- Established games and related work -->
+
 ### <a id="teardown"></a>Dennis Gustafsson and Tuxedo Labs · [@teardowngame](https://x.com/teardowngame) · [Teardown](https://teardowngame.com/)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2130276557121875968/img/N9CtzykSg3W33BpK.jpg?name=small" width="158" alt="Watch Dennis Gustafsson and Tuxedo Labs · Rally (1)">](https://voxel.tsx.md/?project=teardown&demo=2130291737046229496) [<img src="https://pbs.twimg.com/amplify_video_thumb/1940741654509465600/img/GBDzb-EMcCTwl2nR.jpg?name=small" width="158" alt="Watch Dennis Gustafsson and Tuxedo Labs · Deathmatch (2)">](https://voxel.tsx.md/?project=teardown&demo=1940743090631070157) [<img src="https://pbs.twimg.com/amplify_video_thumb/1934933046979121157/img/hFhHqIzLT8rvg9kV.jpg?name=small" width="158" alt="Watch Dennis Gustafsson and Tuxedo Labs · Multiplayer development (3)">](https://voxel.tsx.md/?project=teardown&demo=1934944123921863166) [<img src="https://pbs.twimg.com/ext_tw_video_thumb/1510972138530000914/pu/img/yooTVJq1WqGc2oI6.jpg?name=small" width="158" alt="Watch Dennis Gustafsson and Tuxedo Labs · Particle effects (4)">](https://voxel.tsx.md/?project=teardown&demo=1510972538310074373)
