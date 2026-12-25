@@ -42,8 +42,8 @@ test("one row per creator with direct source links and playback only on request"
     "https://x.com/idobbins",
   );
   const sources = row.getByRole("link", { name: /Original post by @idobbins/ });
-  await expect(sources.nth(0)).toHaveAttribute("href", /2131884555707863115$/);
-  await expect(sources.nth(2)).toHaveAttribute("href", /2135881804590825716$/);
+  await expect(sources.nth(0)).toHaveAttribute("href", /2135881804590825716$/);
+  await expect(sources.nth(2)).toHaveAttribute("href", /2131884555707863115$/);
   await row.getByRole("button", { name: /Truck impact/ }).click();
   await expect(row.getByText("Open original")).toHaveAttribute(
     "href",
@@ -66,7 +66,9 @@ test("game links land on the right entry in the same list", async ({
   await expect(page.locator("#grimorium")).toBeInViewport();
   await expect(page.locator("main li")).toHaveCount(projects.length);
   await expect(page.locator("#noita")).toBeAttached();
-  await page.locator("#grimorium .poster").first().click();
+  await page
+    .getByRole("button", { name: /Build a spell in two dimensions/ })
+    .click();
   await expect(page.locator("iframe")).toHaveAttribute(
     "src",
     /youtube-nocookie.com\/embed\/RsKU42ic850/,
@@ -94,6 +96,20 @@ test("desktop readers can page through a long row with a mouse or keyboard", asy
   await expect(previous).toBeDisabled();
   await expect(row.locator(".poster").first()).toBeInViewport({ ratio: 0.99 });
   await expect(page.locator(".player")).toHaveCount(0);
+});
+
+test("a single preview uses the same dimensions as a preview in a longer row", async ({
+  page,
+}) => {
+  await page.goto("/");
+  for (const width of [320, 390, 768, 1100]) {
+    await page.setViewportSize({ width, height: 800 });
+    const single = await page.locator("#bennett .poster").boundingBox();
+    const multiple = await page.locator("#cory .poster").first().boundingBox();
+    expect(single!.width).toBeGreaterThan(0);
+    expect(single!.width).toBeCloseTo(multiple!.width);
+    expect(single!.height).toBeCloseTo(multiple!.height);
+  }
 });
 
 test("small touch screens scroll through posts without widening the page", async ({
@@ -169,7 +185,7 @@ test("a README preview selects the requested clip or gallery and ignores unknown
     "href",
     /2136286308914061594$/,
   );
-  await expect(page.locator("#vrchat .poster").nth(1)).toHaveAttribute(
+  await expect(page.locator("#vrchat .poster").first()).toHaveAttribute(
     "aria-expanded",
     "true",
   );
@@ -218,7 +234,7 @@ test("opening a clip shows only that author's original post and expands long tex
     "href",
     /2136286308914061594$/,
   );
-  await page.locator("#vrchat .poster").first().click();
+  await page.getByRole("button", { name: /Multiplayer barrel test/ }).click();
   await expect(quote).toHaveText(posts["2136286306468548871"].text);
   await page.getByRole("button", { name: /Meteor barrage/ }).click();
   await page.getByRole("button", { name: "Show more" }).click();

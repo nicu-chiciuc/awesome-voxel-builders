@@ -13,14 +13,6 @@ function thumbnails(p: Project) {
   const items = demos(p)
     .filter((d) => d.items[0]?.poster)
     .slice(0, 4);
-  const width =
-    items.length === 1
-      ? 288
-      : items.length === 2
-        ? "47%"
-        : items.length === 3
-          ? "32%"
-          : 158;
   return items
     .map((demo, i) => {
       const clip = demo.items[0];
@@ -34,7 +26,7 @@ function thumbnails(p: Project) {
       const alt = escapeAttribute(
         `${action} ${p.name} · ${demo.label}${items.length > 1 ? " (" + (i + 1) + ")" : ""}`,
       );
-      return `[<img src="${escapeAttribute(poster)}" width="${width}" alt="${alt}">](${url.href})`;
+      return `[<img src="${escapeAttribute(poster)}" width="158" alt="${alt}">](${url.href})`;
     })
     .join(" ");
 }

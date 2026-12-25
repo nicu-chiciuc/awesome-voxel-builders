@@ -8,12 +8,12 @@ Give each person, team or studio one heading under **Creators**. List each demo 
 
 Lead with projects where players can dig, build, break things or experiment with how a world reacts. A 3D physics sandbox fits here even if it uses no voxels. When two projects fit equally well, put the smaller experiment first. Keep related work such as terrain flyovers, rendering studies and libraries further down the same list.
 
-Check the creator’s recent posts and search their older posts for the same project. Lead with a few distinct demos that show what it does. A popular clip is a useful lead if it belongs to this project. Keep the rest in the same entry, with up to four links per bullet. The README previews the first four illustrated demos. The site shows the full row in that order.
+Check the creator’s recent and popular posts for the same project. Keep up to four links per bullet. Each row starts with the newest posts. Undated videos and other links follow in the order you add them. The README previews the first four illustrated demos. The site shows the full row.
 
 ```md
 ### <a id="sam"></a>Sam · [@sam](https://x.com/sam) · [Sand](https://example.org/)
 
-- [Bridge collapse](https://x.com/sam/status/123 "Dec 19, 2026") · [Water flow](https://x.com/sam/status/456 "Dec 20, 2026")
+- [Water flow](https://x.com/sam/status/456 "Dec 20, 2026") · [Bridge collapse](https://x.com/sam/status/123 "Dec 19, 2026")
 - [Play in browser](https://example.org/play)
 ```
 
@@ -21,7 +21,7 @@ Keep the anchor ID stable so shared previews keep working. Use the creator’s p
 
 Use short topic labels and canonical X links without tracking parameters. An optional date in quotes supplies the site caption. Label replies from someone else “Reply by @handle”. For a standalone image, use the label “Preview image”.
 
-Run `pnpm refresh` after changing links. It checks X credits with FxTwitter, caches the original post text and media URLs, and fills in preview images. The site displays the author’s words only when someone opens the media. Only link media that creators make available to share. Review the changes and run `pnpm build` before committing.
+Run `pnpm refresh` after changing links. It sorts posts within each row, checks X credits with FxTwitter, caches the original post text and media URLs, and fills in preview images. The site displays the author’s words only when someone opens the media. Only link media that creators make available to share. Review the changes and run `pnpm build` before committing.
 
 ## Develop
 

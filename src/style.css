@@ -160,15 +160,8 @@ li:target .name {
   flex: none;
   scroll-snap-align: start;
 }
-.demo.link-only {
-  width: auto;
-}
-.link-only .source {
-  min-height: 36px;
-  padding-right: 8px;
-  font-size: 14px;
-}
 .poster,
+.note,
 .screen {
   display: grid;
   place-items: center;
@@ -178,6 +171,11 @@ li:target .name {
   overflow: hidden;
   position: relative;
   background: #edf0f2;
+}
+.note {
+  padding: 0 8px;
+  text-align: center;
+  font-size: 13px;
 }
 .poster img,
 video,
@@ -351,9 +349,6 @@ footer {
     .demo {
       width: calc((100% - 24px) / 3.18);
     }
-  }
-  .demo:only-child {
-    width: min(57vw, 240px);
   }
   .source {
     min-height: 34px;

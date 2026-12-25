@@ -1,11 +1,10 @@
 // Resolve public post links during catalog maintenance. The site never calls
 // a lookup service on behalf of visitors or stores copies of creators' media.
 import { readFile, writeFile } from "node:fs/promises";
-import { parseCatalog, postId, profile } from "../src/readme.ts";
+import { orderPosts, parseCatalog, postId, profile } from "../src/readme.ts";
 
-const projects = parseCatalog(
-  await readFile(new URL("../README.md", import.meta.url), "utf8"),
-);
+const readme = new URL("../README.md", import.meta.url);
+const projects = parseCatalog(orderPosts(await readFile(readme, "utf8")));
 
 type Item = {
   type: string;
@@ -115,6 +114,5 @@ await writeFile(
 
 // Import after writing so the preview links use the newly resolved media.
 const { withPreviews } = await import("./previews.ts");
-const readme = new URL("../README.md", import.meta.url);
-const markdown = await readFile(readme, "utf8");
+const markdown = orderPosts(await readFile(readme, "utf8"));
 await writeFile(readme, withPreviews(markdown));

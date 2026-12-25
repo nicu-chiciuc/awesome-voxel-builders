@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseCatalog, profile, postId } from "../src/readme.ts";
+import { orderPosts, parseCatalog, profile, postId } from "../src/readme.ts";
 import { withPreviews } from "../scripts/previews.ts";
 import { demoId, demos } from "../src/catalog.ts";
 import posts from "../src/posts.json" with { type: "json" };
@@ -100,6 +100,28 @@ test("a project and handle can share a heading", () => {
   );
 });
 
+test("posts sort newest first inside each creator, with undated links last", () => {
+  const earlier = '- [Older](https://x.com/sam/status/100 "Jan 1, 2025")';
+  const later = '- [Later](https://x.com/sam/status/124 "Dec 25, 2026")';
+  const extras =
+    "- [Trailer](https://example.org/clip.mp4) · [Site](https://example.org/)";
+  const input = sample.replace(
+    source,
+    [extras, earlier, source, later].join("\r\n"),
+  );
+  const [creator, game] = parseCatalog(orderPosts(input));
+  assert.deepEqual(
+    creator.links.map((l) => l.label),
+    ["@sam", "Later", "Demo", "Older", "Trailer", "Site"],
+  );
+  assert.deepEqual(game, parseCatalog(sample)[1]);
+  assert.equal(
+    orderPosts(markdown),
+    markdown,
+    "Run pnpm refresh to sort posts",
+  );
+});
+
 test("each cached post belongs to one creator and media stays on the original hosts", () => {
   const linked = new Set();
   for (const p of projects) {
@@ -157,6 +179,10 @@ test("refresh previews the first four illustrated demos without dropping later s
     "Run pnpm refresh to update previews",
   );
   assert.equal(withPreviews(markdown), markdown);
+  const widths = [...markdown.matchAll(/<img [^>]*width="([^"]+)"/g)].map(
+    (m) => m[1],
+  );
+  assert.deepEqual(new Set(widths), new Set(["158"]));
   const keys = [...markdown.matchAll(/\[<img [^>]+>\]\(([^)]+)\)/g)].map(
     (m) => {
       const url = new URL(m[1]);

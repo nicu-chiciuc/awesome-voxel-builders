@@ -175,7 +175,7 @@ function Thumbnail(props: { demo: Demo; name: string }) {
   const [poster, setPoster] = createSignal(clip?.poster);
   const caption = demo.date?.replace(", " + year, "") ?? demo.label;
   return (
-    <div class="demo" classList={{ "link-only": !clip }}>
+    <div class="demo">
       <Show when={clip}>
         <button
           class="poster"
@@ -201,15 +201,14 @@ function Thumbnail(props: { demo: Demo; name: string }) {
           </Show>
         </button>
       </Show>
-      <a
-        class="source"
-        href={demo.url}
-        aria-label={label}
-        target="_blank"
-        rel="noreferrer"
-      >
-        <span>{caption}</span>
-        <ArrowUpRight size={13} />
+      <a href={demo.url} aria-label={label} target="_blank" rel="noreferrer">
+        <Show when={!clip && demo.date}>
+          <span class="note">{demo.label}</span>
+        </Show>
+        <span class="source">
+          <span>{caption}</span>
+          <ArrowUpRight size={13} />
+        </span>
       </a>
     </div>
   );

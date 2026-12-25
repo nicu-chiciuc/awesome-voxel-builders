@@ -45,6 +45,50 @@ function parseLink(text: string, line: number): Link {
   return date ? { label, url, date } : { label, url };
 }
 
+// Keep each creator's bullet sizes and the relative order of undated links.
+export function orderPosts(markdown: string) {
+  const newline = markdown.includes("\r\n") ? "\r\n" : "\n";
+  const lines = markdown.split(newline);
+  const start = lines.indexOf("## Creators");
+  if (start < 0) return markdown;
+  let sources: { raw: string; date: number; id: bigint }[] = [];
+  const bullets = new Map<number, number>();
+  function flush() {
+    sources.sort((a, b) => b.date - a.date || Number(b.id - a.id));
+    let offset = 0;
+    for (const [line, count] of bullets) {
+      lines[line] =
+        "- " +
+        sources
+          .slice(offset, offset + count)
+          .map((s) => s.raw)
+          .join(" · ");
+      offset += count;
+    }
+    sources = [];
+    bullets.clear();
+  }
+  for (let i = start + 1; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^##? /.test(line)) break;
+    if (line.startsWith("### ")) flush();
+    if (!line.startsWith("- ")) continue;
+    const values = line.slice(2).split(" · ");
+    bullets.set(i, values.length);
+    for (const raw of values) {
+      const { date, url } = parseLink(raw, i + 1);
+      sources.push({
+        raw,
+        date: date ? Date.parse(date + " UTC") : -Infinity,
+        // X IDs increase in publication order, including within one day.
+        id: date ? BigInt(postId(url)!) : 0n,
+      });
+    }
+  }
+  flush();
+  return lines.join(newline);
+}
+
 export function parseCatalog(markdown: string): Project[] {
   const lines = markdown.split(/\r?\n/);
   const projects: Project[] = [];
