@@ -1,73 +1,76 @@
 import { test, expect } from "@playwright/test";
 import { projects } from "../src/catalog.ts";
+
 test.beforeEach(async ({ page }) => {
   await page.route("https://**/*", (r) => r.abort());
 });
-test("filter by builder, open a connected project, return and reset", async ({
+test("creator view has original sources, without the full tweet or editorial text", async ({
   page,
 }) => {
   await page.goto("/");
-  await expect(page.locator("article")).toHaveCount(projects.length);
-  await page.getByRole("searchbox").fill("jovanovic");
-  await expect(page.locator("article")).toHaveCount(1);
+  await expect(page.locator("main li")).toHaveCount(
+    projects.filter((p) => p.section === "creators").length,
+  );
   await expect(
-    page.getByText("Post unavailable", { exact: false }),
-  ).toBeVisible();
-  await page
-    .getByRole("button", { name: "Voxel game in progress", exact: true })
-    .click();
-  const dialog = page.getByRole("dialog");
-  await dialog.getByRole("button", { name: /Svet/ }).click();
-  await expect(dialog.getByRole("heading", { name: "Svet" })).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(dialog).toHaveCount(0);
-  await expect(page.getByRole("searchbox")).toHaveValue("jovanovic");
-  await page.getByRole("searchbox").fill("empty12345");
-  await page.getByText("Clear search and filters").click();
-  await page.getByRole("button", { name: "Shuffle projects" }).click();
-  await expect(page.locator("article")).toHaveCount(projects.length);
-  await page.getByRole("button", { name: "List view" }).click();
-  await expect(page.locator("article .media")).toHaveCount(0);
+    page.locator(
+      'iframe,script[src*="twitter"],video,aside,dialog,main p,.tags,#noita',
+    ),
+  ).toHaveCount(0);
+  const row = page.locator("#siege");
+  await expect(row.locator(".name")).toHaveText("@idobbins");
+  await expect(row.locator(".name")).toHaveAttribute(
+    "href",
+    "https://x.com/idobbins",
+  );
+  const source = row.getByRole("link", { name: "Original post by @idobbins" });
+  await expect(source).toHaveAttribute("href", /2131884555707863115$/);
+  await row.getByRole("button", { name: "Next demo by @idobbins" }).click();
+  await expect(source).toHaveAttribute("href", /2135881804590825716$/);
+  await row.getByRole("button", { name: "Play Demo by @idobbins" }).click();
+  await expect(row.getByText("Watch at source")).toHaveAttribute(
+    "href",
+    /2135881804590825716$/,
+  );
 });
-test("phone browsing, clip switching, deep links and topic discovery", async ({
+test("games stay separate, legacy links land on the right entry, players load on click", async ({
   page,
 }) => {
-  await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/?project=grimorium");
-  const dialog = page.getByRole("dialog");
-  await dialog.getByRole("button", { name: "Next clip" }).click();
-  await expect(
-    dialog.getByRole("link", { name: /Creature damage/ }).first(),
-  ).toBeVisible();
-  await dialog.getByRole("button", { name: "Magic", exact: true }).click();
-  await expect(dialog).toHaveCount(0);
-  await expect(page.locator("article")).toHaveCount(
-    projects.filter((p) => p.tags.includes("Magic")).length,
+  await expect(page.locator("#grimorium")).toBeInViewport();
+  await expect(page.locator("main li")).toHaveCount(
+    projects.filter((p) => p.section === "library").length,
   );
-  await page.getByRole("button", { name: "Filters" }).click();
-  await page.getByRole("button", { name: /Engines & tools/ }).click();
-  await expect(page.locator("article")).toHaveCount(
-    projects.filter((p) => p.type === "Engine & tool").length,
+  await expect(page.locator("#noita")).toBeAttached();
+  await page.locator("#grimorium .poster").click();
+  await expect(page.locator("iframe")).toHaveAttribute(
+    "src",
+    /youtube-nocookie.com\/embed\/RsKU42ic850/,
   );
-  expect(
-    await page.evaluate(() => document.body.scrollWidth <= innerWidth),
-  ).toBe(true);
+  await page
+    .locator("#grimorium")
+    .getByRole("button", { name: /Next demo/ })
+    .click();
+  await expect(page.locator("iframe")).toHaveCount(0);
+  await page.getByRole("link", { name: "Creators", exact: true }).click();
+  await expect(page.locator("#noita")).toHaveCount(0);
 });
-test("discover the inspiration for a game without losing the list", async ({
+test("narrow screens keep handles and controls in the viewport", async ({
   page,
 }) => {
-  await page.goto("/?view=list");
-  const related = page.getByRole("button", {
-    name: "Related to Grimorium",
-    exact: true,
-  });
-  await related.click();
+  await page.setViewportSize({ width: 320, height: 720 });
+  await page.goto("/?project=jovan");
+  await expect(page.locator("#jovan")).toBeInViewport();
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
   await page
-    .getByRole("button", {
-      name: /Noita Nolla Games Inspiration for Grimorium/,
-    })
+    .locator("#jovan")
+    .getByRole("button", { name: /Next demo/ })
     .click();
-  await expect(page.getByRole("dialog", { name: "Noita" })).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(related).toHaveAttribute("aria-expanded", "true");
+  await expect(page.locator("#jovan .source")).toHaveAttribute(
+    "href",
+    /2135507582018003154$/,
+  );
 });

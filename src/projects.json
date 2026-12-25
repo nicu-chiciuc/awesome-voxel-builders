@@ -1,15 +1,333 @@
 [
   {
+    "id": "bennett",
+    "name": "Destruction sandbox",
+    "builder": "Bennett Waisbren",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Bennett Waisbren",
+        "url": "https://x.com/BennettWaisbren"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/BennettWaisbren/status/2136190184182120478"
+      }
+    ]
+  },
+  {
+    "id": "cory",
+    "name": "Debris piles",
+    "builder": "Cory",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Cory",
+        "url": "https://x.com/cory_wasnt_here"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/cory_wasnt_here/status/2134124554389987412"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/cory_wasnt_here/status/2134589416945680635"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/Data01/status/2134681282307080371"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/cory_wasnt_here/status/2136098572911472649"
+      }
+    ]
+  },
+  {
+    "id": "jovan",
+    "name": "Voxel game in progress",
+    "builder": "Jovan Jovanović",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Jovan Jovanović",
+        "url": "https://x.com/jj3maj"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/jj3maj/status/2133967169671082412"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/jj3maj/status/2135507582018003154"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/jj3maj/status/2132757954021761144"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/jj3maj/status/2133661120699215911"
+      }
+    ]
+  },
+  {
+    "id": "andtomorrow",
+    "name": "Sledgehammer sandbox",
+    "builder": "AndTomorrow",
+    "section": "creators",
+    "links": [
+      {
+        "label": "AndTomorrow",
+        "url": "https://x.com/AndTomorrowPlay"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/AndTomorrowPlay/status/2133694291268731022"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/AndTomorrowPlay/status/2132960170858910042"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/AndTomorrowPlay/status/2132743711016808507"
+      }
+    ]
+  },
+  {
+    "id": "niel",
+    "name": "Browser destruction sim",
+    "builder": "Niel",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Niel",
+        "url": "https://x.com/nieltenghu"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/nieltenghu/status/2136176763520573885"
+      },
+      {
+        "label": "Play in browser",
+        "url": "https://solstice-metropolis.pages.dev/"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/nieltenghu/status/2133222167529635971"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/nieltenghu/status/2129969307522113751"
+      }
+    ]
+  },
+  {
+    "id": "siege",
+    "name": "Voxel siege simulator",
+    "builder": "Isaac Dobbins",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Isaac Dobbins",
+        "url": "https://x.com/idobbins"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/idobbins/status/2131884555707863115"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/idobbins/status/2135881804590825716"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/idobbins/status/2130349780438266364"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/idobbins/status/2134041894451900683"
+      }
+    ]
+  },
+  {
+    "id": "svet",
+    "name": "Svet",
+    "builder": "Igor Konovalov",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Igor Konovalov",
+        "url": "https://x.com/svet_voxel"
+      },
+      {
+        "label": "Svet",
+        "url": "https://github.com/IgorKonovalov/Svet"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/svet_voxel/status/2135762258781221191"
+      }
+    ]
+  },
+  {
+    "id": "mike",
+    "name": "Fantasy combat",
+    "builder": "Mike",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Mike",
+        "url": "https://x.com/the_mike_dev"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/the_mike_dev/status/2132707099583078751"
+      }
+    ]
+  },
+  {
+    "id": "kalin",
+    "name": "RPG terrain engine",
+    "builder": "Kalin",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Kalin",
+        "url": "https://x.com/kalin_t"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/kalin_t/status/2134390648879120602"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/kalin_t/status/2134477684503916836"
+      }
+    ]
+  },
+  {
+    "id": "sandshaft",
+    "name": "SANDSHAFT",
+    "builder": "Basty",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Basty",
+        "url": "https://x.com/Bastyardin"
+      },
+      {
+        "label": "SANDSHAFT",
+        "url": "https://bastyardin.itch.io/sandshaft"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/Bastyardin/status/2136073197858549990"
+      }
+    ]
+  },
+  {
+    "id": "mdtools",
+    "name": "MDTools",
+    "builder": "Antonio Lattanzio",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Antonio Lattanzio",
+        "url": "https://x.com/alattanzio"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/alattanzio/status/2135452310704713982"
+      }
+    ]
+  },
+  {
+    "id": "vrchat",
+    "name": "VRChat physics",
+    "builder": "Mykhailo Moroz",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Mykhailo Moroz",
+        "url": "https://x.com/Michael_Moroz_"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/Michael_Moroz_/status/2135939594076172289"
+      }
+    ]
+  },
+  {
+    "id": "mote",
+    "name": "mote",
+    "builder": "3merillon",
+    "section": "creators",
+    "links": [
+      {
+        "label": "3merillon",
+        "url": "https://x.com/3merillon"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/3merillon/status/2134350463088853272"
+      }
+    ]
+  },
+  {
+    "id": "mogmek",
+    "name": "Vulkan simulation",
+    "builder": "Mogmek",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Mogmek",
+        "url": "https://x.com/mogmek"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/mogmek/status/2130974479564022059"
+      }
+    ]
+  },
+  {
+    "id": "vitex",
+    "name": "ViteX Physics SDK",
+    "builder": "TheRedPixel",
+    "section": "creators",
+    "links": [
+      {
+        "label": "TheRedPixel",
+        "url": "https://x.com/theredpix"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/theredpix/status/2134061579016503504"
+      }
+    ]
+  },
+  {
+    "id": "andrea",
+    "name": "Signed distance field engine",
+    "builder": "Andrea Intg.",
+    "section": "creators",
+    "links": [
+      {
+        "label": "Andrea Intg.",
+        "url": "https://x.com/andreintg"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/andreintg/status/2127408525051654559"
+      }
+    ]
+  },
+  {
     "id": "water",
     "name": "Voxel sandbox",
     "builder": "John Lin",
-    "type": "Experiment",
-    "tags": [
-      "Water",
-      "Physics",
-      "Destruction"
-    ],
-    "description": "Divert a river through a tunnel, build a water wheel or punch a hole in a boat.",
+    "section": "creators",
     "links": [
       {
         "label": "John Lin",
@@ -30,17 +348,31 @@
     ]
   },
   {
+    "id": "ue5",
+    "name": "UE5 Voxel Terrain Demo",
+    "builder": "bw2012",
+    "section": "creators",
+    "image": "https://raw.githubusercontent.com/bw2012/UE5VoxelTerrainDemo/master/cave_demo.gif",
+    "links": [
+      {
+        "label": "UE5 Voxel Terrain Demo",
+        "url": "https://github.com/bw2012/UE5VoxelTerrainDemo"
+      },
+      {
+        "label": "Terrain plugin",
+        "url": "https://github.com/bw2012/UnrealSandboxTerrain"
+      },
+      {
+        "label": "Terrain template",
+        "url": "https://github.com/bw2012/UE5VoxelTerrainTemplate"
+      }
+    ]
+  },
+  {
     "id": "grimorium",
-    "inspiredBy": ["noita"],
     "name": "Grimorium",
     "builder": "Burkelbear Games",
-    "type": "Game",
-    "tags": [
-      "Magic",
-      "Destruction",
-      "Simulation"
-    ],
-    "description": "Draw spells in two dimensions, then cast them into a dungeon where even creatures break apart voxel by voxel.",
+    "section": "library",
     "links": [
       {
         "label": "Grimorium",
@@ -61,95 +393,21 @@
     ]
   },
   {
-    "id": "siege",
-    "name": "Voxel siege simulator",
-    "builder": "Isaac Dobbins",
-    "type": "Experiment",
-    "tags": [
-      "Destruction",
-      "Physics",
-      "Rendering"
-    ],
-    "description": "One bridge falls onto another. Can the lower span survive the falling debris?",
-    "links": [
-      {
-        "label": "Isaac Dobbins",
-        "url": "https://x.com/idobbins"
-      },
-      {
-        "label": "One bridge falls onto another",
-        "url": "https://x.com/idobbins/status/2131884555707863115"
-      },
-      {
-        "label": "42-ton truck hitting ten furnished townhouses",
-        "url": "https://x.com/idobbins/status/2135881804590825716"
-      },
-      {
-        "label": "Large scene test",
-        "url": "https://x.com/idobbins/status/2130349780438266364"
-      },
-      {
-        "label": "Structural support work",
-        "url": "https://x.com/idobbins/status/2134041894451900683"
-      }
-    ]
-  },
-  {
-    "id": "jovan",
-    "name": "Voxel game in progress",
-    "builder": "Jovan Jovanović",
-    "type": "Experiment",
-    "tags": [
-      "Rendering",
-      "Terrain",
-      "Lighting"
-    ],
-    "description": "Three months of world generation, distant scenery and colored light through glass.",
-    "links": [
-      {
-        "label": "Jovan Jovanović",
-        "url": "https://x.com/jj3maj"
-      },
-      {
-        "label": "Three months of progress",
-        "url": "https://x.com/jj3maj/status/2135507582018003154"
-      },
-      {
-        "label": "World generation",
-        "url": "https://x.com/jj3maj/status/2132757954021761144"
-      },
-      {
-        "label": "Distant detail",
-        "url": "https://x.com/jj3maj/status/2133661120699215911"
-      },
-      {
-        "label": "Colored light through glass",
-        "url": "https://x.com/jj3maj/status/2133967169671082412"
-      }
-    ]
-  },
-  {
     "id": "cortex",
     "name": "Cortex Command 3D",
     "builder": "Daniel Tabár and Data Realms",
-    "type": "Game",
-    "tags": [
-      "Destruction",
-      "Multiplayer",
-      "Physics"
-    ],
-    "description": "A tactical battlefield that remembers every bullet hole and pile of debris between fights.",
+    "section": "library",
     "links": [
-      {
-        "label": "Daniel Tabár",
-        "url": "https://x.com/Data01"
-      },
       {
         "label": "Cortex Command 3D",
         "url": "https://cortexcommand.com/"
       },
       {
-        "label": "Microvoxel fracture test",
+        "label": "Daniel Tabár",
+        "url": "https://x.com/Data01"
+      },
+      {
+        "label": "Original post",
         "url": "https://x.com/Data01/status/2134976988842483812"
       }
     ]
@@ -158,89 +416,31 @@
     "id": "brickadia",
     "name": "Brickadia",
     "builder": "Brickadia team",
-    "type": "Game",
-    "tags": [
-      "Destruction",
-      "Terrain",
-      "Multiplayer"
-    ],
-    "description": "Blow holes in brick buildings and dig through the ground they stand on.",
+    "section": "library",
     "links": [
-      {
-        "label": "Brickadia team",
-        "url": "https://x.com/brickadiagame"
-      },
-      {
-        "label": "Blasting away terrain",
-        "url": "https://x.com/brickadiagame/status/2135105115258540119"
-      },
-      {
-        "label": "Breaking built structures",
-        "url": "https://x.com/brickadiagame/status/2134046181886218440"
-      },
       {
         "label": "Terrain devlog",
         "url": "https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/"
       },
       {
-        "label": "Game mode prototype",
+        "label": "Brickadia team",
+        "url": "https://x.com/brickadiagame"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/brickadiagame/status/2135105115258540119"
+      },
+      {
+        "label": "Original post",
+        "url": "https://x.com/brickadiagame/status/2134046181886218440"
+      },
+      {
+        "label": "Original post",
         "url": "https://x.com/brickadiagame/status/2132204463423422931"
       },
       {
-        "label": "Update announcement",
+        "label": "Original post",
         "url": "https://x.com/brickadiagame/status/2134323619253870916"
-      }
-    ]
-  },
-  {
-    "id": "svet",
-    "name": "Svet",
-    "builder": "Igor Konovalov",
-    "type": "Engine & tool",
-    "tags": [
-      "Rendering",
-      "Lighting",
-      "Water",
-      "Physics"
-    ],
-    "description": "Ray-marched glass, optical water and fracturing objects in a Rust engine with 10 cm voxels.",
-    "links": [
-      {
-        "label": "Igor Konovalov",
-        "url": "https://x.com/svet_voxel"
-      },
-      {
-        "label": "Svet",
-        "url": "https://github.com/IgorKonovalov/Svet"
-      },
-      {
-        "label": "Five-minute tour",
-        "url": "https://x.com/svet_voxel/status/2135762258781221191"
-      }
-    ]
-  },
-  {
-    "id": "kalin",
-    "name": "RPG terrain engine",
-    "builder": "Kalin",
-    "type": "Engine & tool",
-    "tags": [
-      "Terrain",
-      "Rendering"
-    ],
-    "description": "An editable world generated on the CPU, fast enough to fly across it at high speed.",
-    "links": [
-      {
-        "label": "Kalin",
-        "url": "https://x.com/kalin_t"
-      },
-      {
-        "label": "Fly across terrain generated on the CPU",
-        "url": "https://x.com/kalin_t/status/2134390648879120602"
-      },
-      {
-        "label": "Follow-up on water and sand",
-        "url": "https://x.com/kalin_t/status/2134477684503916836"
       }
     ]
   },
@@ -248,13 +448,7 @@
     "id": "lay-of-the-land",
     "name": "Lay of the Land",
     "builder": "Southern Cross Interactive",
-    "type": "Game",
-    "tags": [
-      "Simulation",
-      "Water",
-      "Terrain"
-    ],
-    "description": "Dig under loose sand, let a fire spread or change the course of flowing water.",
+    "section": "library",
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg",
     "links": [
       {
@@ -267,13 +461,7 @@
     "id": "teardown",
     "name": "Teardown",
     "builder": "Dennis Gustafsson and Tuxedo Labs",
-    "type": "Game",
-    "tags": [
-      "Destruction",
-      "Physics",
-      "Multiplayer"
-    ],
-    "description": "Plan a heist by carving shortcuts through buildings. Then run the route against the clock.",
+    "section": "library",
     "links": [
       {
         "label": "Teardown",
@@ -294,41 +482,10 @@
     ]
   },
   {
-    "id": "ue5",
-    "name": "UE5 Voxel Terrain Demo",
-    "builder": "bw2012",
-    "type": "Experiment",
-    "tags": [
-      "Terrain",
-      "Building"
-    ],
-    "description": "An early forest sandbox for digging caves and reshaping hills. Development stopped with Unreal Engine 5.3.",
-    "image": "https://raw.githubusercontent.com/bw2012/UE5VoxelTerrainDemo/master/cave_demo.gif",
-    "links": [
-      {
-        "label": "UE5 Voxel Terrain Demo",
-        "url": "https://github.com/bw2012/UE5VoxelTerrainDemo"
-      },
-      {
-        "label": "Terrain plugin",
-        "url": "https://github.com/bw2012/UnrealSandboxTerrain"
-      },
-      {
-        "label": "Terrain template",
-        "url": "https://github.com/bw2012/UE5VoxelTerrainTemplate"
-      }
-    ]
-  },
-  {
     "id": "vintage-story",
     "name": "Vintage Story",
     "builder": "Anego Studios",
-    "type": "Game",
-    "tags": [
-      "Building",
-      "Terrain"
-    ],
-    "description": "Carve a window frame by chiseling a single block into a 16 × 16 × 16 grid.",
+    "section": "library",
     "links": [
       {
         "label": "Vintage Story",
@@ -348,22 +505,16 @@
     "id": "veloren",
     "name": "Veloren",
     "builder": "Veloren contributors",
-    "type": "Game",
-    "tags": [
-      "Terrain",
-      "Multiplayer",
-      "Simulation"
-    ],
-    "description": "An open-source RPG with a procedurally generated world, settlements and simulated inhabitants.",
+    "section": "library",
     "image": "https://veloren.net/images/backgrounds/bg_main.jpg",
     "links": [
       {
-        "label": "Veloren contributors",
-        "url": "https://gitlab.com/veloren/veloren"
-      },
-      {
         "label": "Veloren",
         "url": "https://veloren.net/"
+      },
+      {
+        "label": "Veloren contributors",
+        "url": "https://gitlab.com/veloren/veloren"
       },
       {
         "label": "Trailer",
@@ -372,55 +523,30 @@
     ]
   },
   {
-    "id": "voxelis",
-    "name": "Voxelis",
-    "builder": "Wild Pixel Games",
-    "type": "Engine & tool",
-    "tags": [
-      "Terrain",
-      "Building"
-    ],
-    "description": "A Rust library for editing many cells at once and sharing storage across repeated shapes.",
+    "id": "noita",
+    "name": "Noita",
+    "builder": "Nolla Games",
+    "section": "library",
     "links": [
       {
-        "label": "Voxelis",
-        "url": "https://github.com/WildPixelGames/voxelis"
-      }
-    ]
-  },
-  {
-    "id": "voxel-plugin",
-    "name": "Sculpting tools",
-    "builder": "Voxel Plugin",
-    "type": "Engine & tool",
-    "tags": [
-      "Terrain",
-      "Building"
-    ],
-    "description": "Compare terrain brushes that leave editable stamps with changes baked into the volume.",
-    "image": "https://voxelplugin.com/preview.jpg",
-    "links": [
-      {
-        "label": "Voxel Plugin",
-        "url": "https://www.youtube.com/channel/UCcnxveFDCVqGTjKcurHISEA"
+        "label": "Noita",
+        "url": "https://www.noitagame.com/"
       },
       {
-        "label": "Sculpting tools",
-        "url": "https://docs.voxelplugin.com/2.0p8%20-%20v2/usage-docs/sculpting-tools"
+        "label": "Launch trailer",
+        "url": "https://www.youtube.com/watch?v=0cDkmQ0F0Jw"
+      },
+      {
+        "label": "Reveal trailer",
+        "url": "https://www.youtube.com/watch?v=ZBLoffoZLH8"
       }
     ]
   },
   {
     "id": "voxel-farm",
-    "name": "Unreal Engine demos",
+    "name": "Voxel Farm",
     "builder": "Voxel Farm",
-    "type": "Engine & tool",
-    "tags": [
-      "Terrain",
-      "Destruction",
-      "Rendering"
-    ],
-    "description": "From procedural mountain ranges to demolishing a city block in Unreal Engine.",
+    "section": "library",
     "links": [
       {
         "label": "Unreal Engine demos",
@@ -445,325 +571,33 @@
     ]
   },
   {
-    "id": "noita",
-    "name": "Noita",
-    "builder": "Nolla Games",
-    "type": "Related",
-    "tags": [
-      "Magic",
-      "Simulation",
-      "Water"
-    ],
-    "description": "A 2D world of simulated pixels. The same spell can fight enemies, excavate rock or redirect a liquid.",
+    "id": "voxel-plugin",
+    "name": "Voxel Plugin",
+    "builder": "Voxel Plugin",
+    "section": "library",
+    "image": "https://voxelplugin.com/preview.jpg",
     "links": [
       {
-        "label": "Noita",
-        "url": "https://www.noitagame.com/"
+        "label": "Sculpting tools",
+        "url": "https://docs.voxelplugin.com/2.0p8%20-%20v2/usage-docs/sculpting-tools"
       },
       {
-        "label": "Launch trailer",
-        "url": "https://www.youtube.com/watch?v=0cDkmQ0F0Jw"
-      },
-      {
-        "label": "Reveal trailer",
-        "url": "https://www.youtube.com/watch?v=ZBLoffoZLH8"
+        "label": "Voxel Plugin",
+        "url": "https://www.youtube.com/channel/UCcnxveFDCVqGTjKcurHISEA"
       }
     ]
   },
   {
-    "id": "sandshaft",
-    "name": "SANDSHAFT",
-    "builder": "Basty",
-    "type": "Related",
-    "tags": [
-      "Terrain",
-      "Simulation",
-      "Building"
-    ],
-    "description": "Mark the ore and watch a mining crew dig tunnels, put up ladders and shore up the mine.",
+    "id": "voxelis",
+    "name": "Voxelis",
+    "builder": "Wild Pixel Games",
+    "section": "library",
     "links": [
       {
-        "label": "Basty",
-        "url": "https://x.com/Bastyardin"
-      },
-      {
-        "label": "SANDSHAFT",
-        "url": "https://bastyardin.itch.io/sandshaft"
-      },
-      {
-        "label": "Mark the ore",
-        "url": "https://x.com/Bastyardin/status/2136073197858549990"
+        "label": "Voxelis",
+        "url": "https://github.com/WildPixelGames/voxelis"
       }
-    ]
-  },
-  {
-    "id": "bennett",
-    "inspiredBy": ["teardown"],
-    "name": "Destruction sandbox",
-    "builder": "Bennett Waisbren",
-    "type": "Related",
-    "tags": [
-      "Destruction",
-      "Water"
     ],
-    "description": "Walls hide pipes and wiring. Dig up a road and you might rupture a water main.",
-    "links": [
-      {
-        "label": "Bennett Waisbren",
-        "url": "https://x.com/BennettWaisbren"
-      },
-      {
-        "label": "Destruction sandbox",
-        "url": "https://x.com/BennettWaisbren/status/2136190184182120478"
-      }
-    ]
-  },
-  {
-    "id": "niel",
-    "inspiredBy": ["teardown"],
-    "name": "Browser destruction sim",
-    "builder": "Niel",
-    "type": "Related",
-    "tags": [
-      "Destruction",
-      "Physics"
-    ],
-    "description": "A browser playground built with Three.js and Box3D, inspired by Teardown.",
-    "links": [
-      {
-        "label": "Niel",
-        "url": "https://x.com/nieltenghu"
-      },
-      {
-        "label": "Browser destruction sim",
-        "url": "https://x.com/nieltenghu/status/2136176763520573885"
-      },
-      {
-        "label": "Play in browser",
-        "url": "https://solstice-metropolis.pages.dev/"
-      },
-      {
-        "label": "Development notes",
-        "url": "https://x.com/nieltenghu/status/2133222167529635971"
-      },
-      {
-        "label": "First Teardown-inspired experiment",
-        "url": "https://x.com/nieltenghu/status/2129969307522113751"
-      }
-    ]
-  },
-  {
-    "id": "cory",
-    "name": "Debris piles",
-    "builder": "Cory",
-    "type": "Related",
-    "tags": [
-      "Physics",
-      "Destruction",
-      "Simulation"
-    ],
-    "description": "An explosion throws material into the air. Watch the pieces collide and settle back into piles.",
-    "links": [
-      {
-        "label": "Cory",
-        "url": "https://x.com/cory_wasnt_here"
-      },
-      {
-        "label": "Debris piles",
-        "url": "https://x.com/cory_wasnt_here/status/2134124554389987412"
-      },
-      {
-        "label": "Engine demo",
-        "url": "https://x.com/cory_wasnt_here/status/2134589416945680635"
-      },
-      {
-        "label": "Discussion of the technique",
-        "url": "https://x.com/Data01/status/2134681282307080371"
-      },
-      {
-        "label": "Later update",
-        "url": "https://x.com/cory_wasnt_here/status/2136098572911472649"
-      }
-    ]
-  },
-  {
-    "id": "mike",
-    "name": "Fantasy combat",
-    "builder": "Mike",
-    "type": "Related",
-    "tags": [
-      "Destruction",
-      "Lighting",
-      "Magic"
-    ],
-    "description": "Real-time lighting and shadows change as combat cuts through the scenery.",
-    "links": [
-      {
-        "label": "Mike",
-        "url": "https://x.com/the_mike_dev"
-      },
-      {
-        "label": "Fantasy combat",
-        "url": "https://x.com/the_mike_dev/status/2132707099583078751"
-      }
-    ]
-  },
-  {
-    "id": "mdtools",
-    "name": "MDTools",
-    "builder": "Antonio Lattanzio",
-    "type": "Related",
-    "tags": [
-      "Destruction",
-      "Simulation"
-    ],
-    "description": "A meteor barrage hits a coastal city in a stress test for a procedural destruction toolkit.",
-    "links": [
-      {
-        "label": "Antonio Lattanzio",
-        "url": "https://x.com/alattanzio"
-      },
-      {
-        "label": "MDTools",
-        "url": "https://x.com/alattanzio/status/2135452310704713982"
-      }
-    ]
-  },
-  {
-    "id": "vrchat",
-    "name": "VRChat physics",
-    "builder": "Mykhailo Moroz",
-    "type": "Related",
-    "tags": [
-      "Physics",
-      "Multiplayer",
-      "Water"
-    ],
-    "description": "A deterministic simulation with deformable cars, explosions and sounds generated by collisions.",
-    "links": [
-      {
-        "label": "Mykhailo Moroz",
-        "url": "https://x.com/Michael_Moroz_"
-      },
-      {
-        "label": "VRChat physics",
-        "url": "https://x.com/Michael_Moroz_/status/2135939594076172289"
-      }
-    ]
-  },
-  {
-    "id": "andtomorrow",
-    "name": "Sledgehammer sandbox",
-    "builder": "AndTomorrow",
-    "type": "Related",
-    "tags": [
-      "Destruction",
-      "Physics"
-    ],
-    "description": "A sledgehammer takes on a skyscraper built from 18,410 connected pieces.",
-    "links": [
-      {
-        "label": "AndTomorrow",
-        "url": "https://x.com/AndTomorrowPlay"
-      },
-      {
-        "label": "Sledgehammer sandbox",
-        "url": "https://x.com/AndTomorrowPlay/status/2132960170858910042"
-      },
-      {
-        "label": "Early build",
-        "url": "https://x.com/AndTomorrowPlay/status/2132743711016808507"
-      },
-      {
-        "label": "Skyscraper made of 18,410 connected pieces",
-        "url": "https://x.com/AndTomorrowPlay/status/2133694291268731022"
-      }
-    ]
-  },
-  {
-    "id": "mote",
-    "name": "mote",
-    "builder": "3merillon",
-    "type": "Related",
-    "tags": [
-      "Terrain",
-      "Rendering"
-    ],
-    "description": "Fly around a planet rendered with Gaussian splats generated on the GPU from a density field.",
-    "links": [
-      {
-        "label": "3merillon",
-        "url": "https://x.com/3merillon"
-      },
-      {
-        "label": "Mote",
-        "url": "https://x.com/3merillon/status/2134350463088853272"
-      }
-    ]
-  },
-  {
-    "id": "mogmek",
-    "name": "Vulkan simulation",
-    "builder": "Mogmek",
-    "type": "Related",
-    "tags": [
-      "Simulation",
-      "Rendering",
-      "Physics"
-    ],
-    "description": "Eight million particles with separate grids for simulation and the visible surface.",
-    "links": [
-      {
-        "label": "Mogmek",
-        "url": "https://x.com/mogmek"
-      },
-      {
-        "label": "Vulkan simulation",
-        "url": "https://x.com/mogmek/status/2130974479564022059"
-      }
-    ]
-  },
-  {
-    "id": "vitex",
-    "name": "ViteX Physics SDK",
-    "builder": "TheRedPixel",
-    "type": "Related",
-    "tags": [
-      "Physics",
-      "Destruction",
-      "Multiplayer"
-    ],
-    "description": "A networked physics demo where players can break apart the scenery.",
-    "links": [
-      {
-        "label": "TheRedPixel",
-        "url": "https://x.com/theredpix"
-      },
-      {
-        "label": "ViteX Physics SDK",
-        "url": "https://x.com/theredpix/status/2134061579016503504"
-      }
-    ]
-  },
-  {
-    "id": "andrea",
-    "name": "Signed distance field engine",
-    "builder": "Andrea Intg.",
-    "type": "Related",
-    "tags": [
-      "Rendering",
-      "Terrain"
-    ],
-    "description": "An early engine experiment exploring another way to represent solid shapes.",
-    "links": [
-      {
-        "label": "Andrea Intg.",
-        "url": "https://x.com/andreintg"
-      },
-      {
-        "label": "Signed distance field engine",
-        "url": "https://x.com/andreintg/status/2127408525051654559"
-      }
-    ]
+    "image": "https://raw.githubusercontent.com/WildPixelGames/voxelis/master/docs/voxelis_logo.png"
   }
 ]

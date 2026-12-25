@@ -1,76 +1,49 @@
 import projects from "./projects.json" with { type: "json" };
+import metadata from "./posts.json" with { type: "json" };
 
 export { projects };
 export type Project = (typeof projects)[number];
-export type Link = Project["links"][number];
-export const types = ["Game", "Engine & tool", "Experiment", "Related"];
-export const topics = [...new Set(projects.flatMap((p) => p.tags))].sort();
+type Link = Project["links"][number];
+export type Demo = Link & {
+  poster?: string;
+  video?: string;
+  youtube?: string;
+  avatar?: string;
+};
+const posts: Record<
+  string,
+  { avatar: string; items: { poster: string; video?: string }[] }
+> = metadata;
 
-export function video(url: string) {
-  const u = new URL(url);
-  if (u.hostname === "x.com") {
-    const id = u.pathname.match(/^\/\w+\/status\/(\d+)$/)?.[1];
-    if (id) return { source: "X", id };
+export function profile(p: Project) {
+  return p.links.find((l) => /^https:\/\/x\.com\/\w+$/.test(l.url))?.url;
+}
+
+export function demos(p: Project): Demo[] {
+  const result: Demo[] = [];
+  for (const link of p.links) {
+    const url = new URL(link.url);
+    const id =
+      url.hostname === "x.com" &&
+      url.pathname.match(/^\/\w+\/status\/(\d+)$/)?.[1];
+    if (id && posts[id]) {
+      const { avatar, items } = posts[id];
+      result.push(...items.map((item) => ({ ...link, ...item, avatar })));
+    } else if (url.hostname === "www.youtube.com") {
+      const youtube = url.pathname.startsWith("/shorts/")
+        ? url.pathname.split("/")[2]
+        : url.searchParams.get("v");
+      if (youtube && /^[\w-]{11}$/.test(youtube))
+        result.push({
+          ...link,
+          youtube,
+          poster: "https://i.ytimg.com/vi/" + youtube + "/hqdefault.jpg",
+        });
+    } else if (url.pathname.endsWith(".mp4")) {
+      result.push({ ...link, video: link.url, poster: p.image });
+    }
   }
-  if (u.hostname === "www.youtube.com") {
-    const id = u.pathname.startsWith("/shorts/")
-      ? u.pathname.split("/")[2]
-      : u.searchParams.get("v");
-    if (id && /^[\w-]{11}$/.test(id)) return { source: "YouTube", id };
-  }
-  if (u.pathname.endsWith(".mp4")) return { source: "Video", id: url };
-}
-
-function norm(s: string) {
-  return s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
-}
-
-export function matches(p: Project, search: string) {
-  const haystack = norm(
-    [
-      p.name,
-      p.builder,
-      p.description,
-      p.type,
-      ...p.tags,
-      ...p.links.flatMap((l) => [l.url, l.label]),
-    ].join(" "),
-  );
-  return norm(search)
-    .replace(/^@/, "")
-    .trim()
-    .split(/\s+/)
-    .every((s) => haystack.includes(s));
-}
-
-// Keep the direction of a creator's reference, even when browsing backwards.
-function reason(p: Project, other: Project) {
-  if (p.builder === other.builder) return "Same builder";
-  if (p.inspiredBy?.includes(other.id)) return "Inspiration for " + p.name;
-  if (other.inspiredBy?.includes(p.id)) return "Inspired by " + p.name;
-}
-
-export function connections(p: Project) {
-  return projects
-    .filter((x) => x !== p)
-    .map((other) => ({
-      other,
-      reason: reason(p, other),
-      shared: p.tags.filter((t) => other.tags.includes(t)),
-    }))
-    .filter((x) => x.shared.length || x.reason)
-    .sort(
-      (a, b) =>
-        Number(Boolean(b.reason)) - Number(Boolean(a.reason)) ||
-        b.shared.length - a.shared.length,
-    );
-}
-
-export function shuffle<T>(items: T[]) {
-  const result = items.slice();
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
+  if (result.length) return result;
+  const source = p.links.find((l) => l.url.includes("/status/")) ?? p.links[0];
+  return [p.image ? { ...source, poster: p.image } : source];
 }

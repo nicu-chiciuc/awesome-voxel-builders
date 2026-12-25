@@ -11,9 +11,6 @@ importers:
       '@fontsource-variable/dm-sans':
         specifier: ^5.2.5
         version: 5.3.1
-      '@fontsource-variable/space-grotesk':
-        specifier: ^5.2.5
-        version: 5.3.1
       lucide-solid:
         specifier: ^0.577.0
         version: 0.577.0(solid-js@1.9.21)
@@ -338,9 +335,6 @@ packages:
 
   '@fontsource-variable/dm-sans@5.3.1':
     resolution: {integrity: sha512-0BcrkzE8zG/6tShi1iXIZ2HXRflTtgtKICxRGOOls/+oxrOhDRbDGdmHvRIe4DY6XcDVP6fukIQJGBSmNEygeg==}
-
-  '@fontsource-variable/space-grotesk@5.3.1':
-    resolution: {integrity: sha512-GhwnT6YFaclGwj/9pICM7l1TIXxlV1SH4m2hc0dFkkrmonervA/Hl88sMblYVYMFxfDVLaUQ7Hr4xw8lqM4+Dg==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -1743,8 +1737,6 @@ snapshots:
     optional: true
 
   '@fontsource-variable/dm-sans@5.3.1': {}
-
-  '@fontsource-variable/space-grotesk@5.3.1': {}
 
   '@img/colour@1.1.0': {}
 

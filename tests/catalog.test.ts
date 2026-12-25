@@ -1,79 +1,49 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {
-  projects,
-  types,
-  matches,
-  video,
-  connections,
-  shuffle,
-} from "../src/catalog.ts";
+import { projects, demos, profile } from "../src/catalog.ts";
+import posts from "../src/posts.json" with { type: "json" };
 
-test("every contribution has a unique address, attribution, topics and secure public sources", () => {
+test("entries have stable IDs, clear credits and secure public sources", () => {
   const ids = new Set();
   for (const p of projects) {
     assert.match(p.id, /^[a-z0-9-]+$/);
     assert(!ids.has(p.id));
     ids.add(p.id);
-    assert(
-      p.name &&
-        p.builder &&
-        p.description &&
-        types.includes(p.type) &&
-        p.tags.length &&
-        p.links.length,
-    );
-    assert.equal(new Set(p.tags).size, p.tags.length);
+    assert(p.builder && p.name && p.links.length);
+    assert(["creators", "library"].includes(p.section));
     assert.equal(new Set(p.links.map((l) => l.url)).size, p.links.length);
-    for (const link of p.links) {
-      assert(link.label.trim());
-      const url = new URL(link.url);
-      assert.equal(url.protocol, "https:");
-      assert(!url.username && !url.password);
-      if (url.pathname.includes("/status/"))
-        assert.equal(video(link.url)?.source, "X");
+    for (const l of p.links) {
+      const u = new URL(l.url);
+      assert(u.protocol === "https:" && !u.username && !u.password);
+      if (u.hostname === "x.com" && u.pathname.includes("/status/"))
+        assert.equal(l.label, "Original post");
     }
-    if (p.image) assert.equal(new URL(p.image).protocol, "https:");
+    if (p.section === "creators" && profile(p))
+      assert.equal(p.links[0].url, profile(p));
   }
 });
-test("only posts and videos become players", () => {
-  assert.equal(video("https://x.com/jj3maj"), undefined);
-  assert.equal(video("https://www.youtube.com/channel/abc"), undefined);
-  assert.equal(
-    video("https://www.youtube.com/shorts/0jq9tyD3_-k")?.id,
-    "0jq9tyD3_-k",
-  );
-  assert.equal(
-    video("https://x.com/idobbins/status/2131884555707863115")?.id,
-    "2131884555707863115",
-  );
-});
-test("matching ignores case and accents, and accepts social handles", () => {
-  const p = projects.find((p) => p.id === "jovan")!;
-  assert(matches(p, "JOVANOVIC glass"));
-  assert(matches(p, "@jj3maj"));
-});
-test("connections explain a shared topic or creator and exclude self", () => {
-  for (const p of projects)
-    for (const { other, shared, reason } of connections(p)) {
-      assert.notEqual(p, other);
-      assert(reason || shared.length > 0);
-      for (const tag of shared)
-        assert(other.tags.includes(tag) && p.tags.includes(tag));
+test("images and videos point to the credit and source for that specific demo", () => {
+  const linked = new Set();
+  for (const p of projects) {
+    const clips = demos(p);
+    assert(clips.length > 0);
+    for (const clip of clips) {
+      assert(p.links.some((l) => l.url === clip.url));
+      if (clip.avatar) {
+        assert(clip.url.startsWith(profile(p) + "/status/"));
+        linked.add(clip.url.split("/").at(-1));
+        assert.match(clip.poster!, /^https:\/\/pbs\.twimg\.com\//);
+        if (clip.video)
+          assert.match(clip.video, /^https:\/\/video\.twimg\.com\/.+\.mp4/);
+      }
     }
-  assert.deepEqual(
-    shuffle(projects)
-      .map((p) => p.id)
-      .sort(),
-    projects.map((p) => p.id).sort(),
-  );
+  }
+  assert.deepEqual(linked, new Set(Object.keys(posts)));
 });
-test("references resolve both ways before shared topics", () => {
-  for (const p of projects)
-    for (const id of p.inspiredBy ?? []) {
-      const original = projects.find((o) => o.id === id);
-      assert(original && original !== p);
-      assert(connections(p).find((x) => x.other === original)?.reason);
-      assert(connections(original).find((x) => x.other === p)?.reason);
-    }
+test("a text-only submission still links out when it has no playable demo", () => {
+  const link = {
+    label: "Original post",
+    url: "https://x.com/kalin_t/status/2134477684503916836",
+  };
+  assert.deepEqual(demos({ ...projects[0], links: [link] }), [link]);
 });
