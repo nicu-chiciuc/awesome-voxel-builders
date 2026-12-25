@@ -32,7 +32,10 @@ test("one row per creator with direct source links and playback only on request"
   ).toHaveCount(0);
   expect(requests).toEqual([]);
   const row = page.locator("#siege");
-  await expect(row.locator(".name")).toHaveText("@idobbins");
+  await expect(row.locator(".identity > span")).toHaveText([
+    "Isaac Dobbins",
+    "@idobbins",
+  ]);
   await expect(row.locator(".name")).toHaveAttribute(
     "href",
     "https://x.com/idobbins",
@@ -130,4 +133,27 @@ test("a README preview selects the requested clip or gallery and ignores unknown
   );
   await page.goto("/?project=vrchat&demo=unknown");
   await expect(page.locator(".player")).toHaveCount(0);
+});
+
+test("the game index links to the creator’s demos without repeating them", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 740 });
+  await page.goto("/?view=library");
+  const game = page.locator("#brickadia-game");
+  await expect(game.locator(".poster")).toHaveCount(0);
+  await game.getByRole("link", { name: "Demos by @brickadiagame" }).click();
+  const row = page.locator("#brickadia");
+  await expect(row).toBeInViewport();
+  await expect(row.locator(".name")).toContainText("Brickadia");
+  await expect(row.locator(".handle")).toHaveText("@brickadiagame");
+  await expect(row.locator(".poster")).toHaveCount(4);
+  await expect(page.locator("#water .handle")).toHaveText("@johnlin9665");
+  await expect(page.locator("#ue5 .handle")).toHaveText("@bw2012");
+  await expect(page.locator("#cortex .handle")).toHaveText("@Data01");
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
 });

@@ -63,21 +63,19 @@ export function parseCatalog(markdown: string): Project[] {
       if (/^##? /.test(line)) break;
       if (!line.trim()) continue;
       const fail = (message: string) => invalid(i + 1, message);
-      if (!line.startsWith("### ")) fail("Expected a creator or game heading");
-      const heading = line.slice(4).split(" · ");
-      if (heading.length !== 2)
-        fail("Use a project link and a credit link in the heading");
-      const [page, credit] = heading.map((s) => parseLink(s, i + 1));
-      const id =
-        /^https:\/\/voxel\.tsx\.md\/\?project=([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(
-          page.url,
-        )?.[1] ??
-        fail("First link must point to https://voxel.tsx.md/?project=your-id");
+      const heading =
+        /^### <a id="([a-z0-9]+(?:-[a-z0-9]+)*)"><\/a>(.+?) · (\[.+)$/.exec(
+          line,
+        ) ?? fail("Expected a stable anchor, name and linked credit");
+      const [, id, name, creditLink] = heading;
+      const credit = parseLink(creditLink, i + 1);
       if (ids.has(id)) fail(`Duplicate project ID ${id}`);
       ids.add(id);
-      if (!credit || postId(credit.url) || credit.label === "Preview image")
-        fail("Second link must credit the creator or project");
+      if (postId(credit.url) || credit.label === "Preview image")
+        fail("Link the heading to the creator or project");
       if (section === "creators") {
+        if (!credit.label.startsWith("@"))
+          fail("Include the creator’s @handle in the heading");
         const key = credit.url.toLowerCase();
         if (creators.has(key))
           fail("Group this creator’s posts under one heading");
@@ -90,7 +88,7 @@ export function parseCatalog(markdown: string): Project[] {
       }
       const project: Project = {
         id,
-        name: page.label,
+        name,
         section,
         links: [credit],
       };
@@ -101,6 +99,19 @@ export function parseCatalog(markdown: string): Project[] {
         if (!row.trim() || row.startsWith("[<img ")) continue;
         if (!row.startsWith("- ")) fail("Expected a bullet with source links");
         for (const value of row.slice(2).split(" · ")) {
+          const reference = /^\[([^\[\]]+)\]\(#([a-z0-9-]+)\)$/.exec(value);
+          if (reference) {
+            const [, label, target] = reference;
+            if (
+              section !== "library" ||
+              !projects.some((p) => p.section === "creators" && p.id === target)
+            )
+              fail("Link to an existing creator anchor from Games and tools");
+            if (seen.has("#" + target)) fail("Duplicate link");
+            seen.add("#" + target);
+            project.links.push({ label, url: "#" + target });
+            continue;
+          }
           const link = parseLink(value, i + 1);
           if (seen.has(link.url)) fail("Duplicate link");
           seen.add(link.url);
@@ -119,7 +130,7 @@ export function parseCatalog(markdown: string): Project[] {
             section === "creators" &&
             /^https:\/\/x\.com\/\w+$/.test(link.url)
           )
-            fail("Use the creator’s X profile as the second link");
+            fail("Use the creator’s X profile in the heading");
           project.links.push(link);
         }
       }

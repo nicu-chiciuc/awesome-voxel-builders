@@ -15,6 +15,7 @@ const posts: Record<string, { avatar: string; items: Clip[] } | undefined> =
 export function demos(p: Project): Demo[] {
   const result: Demo[] = [];
   for (const link of p.links) {
+    if (link.url.startsWith("#")) continue;
     const url = new URL(link.url);
     const id = postId(link.url);
     if (id) {
@@ -39,7 +40,13 @@ export function demos(p: Project): Demo[] {
     }
   }
   if (result.length) return result;
-  return [{ ...p.links[0], items: p.image ? [{ poster: p.image }] : [] }];
+  if (p.links.some((l) => l.url.startsWith("#")))
+    return p.links.slice(1).map((link) => ({ ...link, items: [] }));
+  const source =
+    p.section === "creators" && p.image
+      ? (p.links.find((l, i) => i > 0 && !postId(l.url)) ?? p.links[0])
+      : p.links[0];
+  return [{ ...source, items: p.image ? [{ poster: p.image }] : [] }];
 }
 
 // A shared preview keeps pointing to the same post when earlier demos move.

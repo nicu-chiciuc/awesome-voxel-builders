@@ -77,9 +77,9 @@ async function lookup(url: URL): Promise<Post> {
 const data: Record<string, { avatar: string; items: Clip[] }> = {};
 for (const project of projects) {
   for (const { url } of project.links) {
-    const link = new URL(url);
     const id = postId(url);
     if (!id || !url.startsWith(profile(project) + "/status/")) continue;
+    const link = new URL(url);
     const post = await lookup(link);
     if (post.handle.toLowerCase() !== link.pathname.split("/")[1].toLowerCase())
       throw new Error("Check credit for " + url);

@@ -41,7 +41,7 @@ function thumbnails(p: Project) {
 export function withPreviews(markdown: string) {
   const projects = new Map(parseCatalog(markdown).map((p) => [p.id, p]));
   return markdown.replace(
-    /^(### \[.+?\]\(https:\/\/voxel\.tsx\.md\/\?project=([a-z0-9-]+)\).*)(?:\r?\n(?:\r?\n\[<img .*)+)?/gm,
+    /^(### <a id="([a-z0-9-]+)"><\/a>.*)(?:\r?\n(?:\r?\n\[<img .*)+)?/gm,
     (match, heading, id) => {
       const project = projects.get(id);
       if (!project) return match;

@@ -4,7 +4,7 @@ import { ArrowUpRight, ChevronLeft, ChevronRight, Play, X } from "lucide-solid";
 import "@fontsource-variable/dm-sans";
 import "./style.css";
 import projects from "../README.md";
-import { profile, postId, type Project } from "./readme.ts";
+import { postId, type Project } from "./readme.ts";
 import { demoId, demos, type Demo, type Clip } from "./catalog.ts";
 
 const params = new URLSearchParams(location.search);
@@ -120,6 +120,7 @@ function Player(props: { demo: Demo }) {
 function Thumbnail(props: { demo: Demo; name: string }) {
   const demo = props.demo;
   const clip = demo.items[0];
+  const internal = demo.url.startsWith("#");
   const playable = clip?.video || clip?.youtube;
   const label = postId(demo.url)
     ? "Original post by " + props.name + " " + demo.label
@@ -127,7 +128,7 @@ function Thumbnail(props: { demo: Demo; name: string }) {
   const [poster, setPoster] = createSignal(clip?.poster);
   const caption = demo.date?.split(",")[0] ?? demo.label;
   return (
-    <div class="demo">
+    <div class="demo" classList={{ "link-only": !clip }}>
       <Show when={clip}>
         <button
           class="poster"
@@ -155,13 +156,15 @@ function Thumbnail(props: { demo: Demo; name: string }) {
       </Show>
       <a
         class="source"
-        href={demo.url}
+        href={internal ? "/" + demo.url : demo.url}
         aria-label={label}
-        target="_blank"
+        target={internal ? undefined : "_blank"}
         rel="noreferrer"
       >
         <span>{caption}</span>
-        <ArrowUpRight size={13} />
+        <Show when={!internal}>
+          <ArrowUpRight size={13} />
+        </Show>
       </a>
     </div>
   );
@@ -169,24 +172,20 @@ function Thumbnail(props: { demo: Demo; name: string }) {
 
 function Entry(props: { project: Project; items: Demo[] }) {
   const { project: p, items } = props;
-  const name =
-    section === "creators" && profile(p) === p.links[0].url
-      ? p.links[0].label
-      : p.name;
+  const creator = p.section === "creators";
+  const credit = p.links[0];
   const current = () => items.find((item) => item === opened());
   return (
     <li id={p.id}>
       <div class="row">
         <a
           class="name"
-          href={p.links[0].url}
+          href={credit.url}
           target="_blank"
           rel="noreferrer"
-          title={section === "creators" ? p.name : p.links[0].label}
+          title={creator ? undefined : credit.label}
         >
-          <Show
-            when={section === "creators" && items.find((d) => d.avatar)?.avatar}
-          >
+          <Show when={creator && items.find((d) => d.avatar)?.avatar}>
             {(src) => (
               <img
                 alt=""
@@ -198,11 +197,18 @@ function Entry(props: { project: Project; items: Demo[] }) {
               />
             )}
           </Show>
-          {name}
+          <span class="identity">
+            <span>{p.name}</span>
+            <Show when={creator}>
+              <span class="handle">{credit.label}</span>
+            </Show>
+          </span>
         </a>
         <div class="posts">
           <For each={items}>
-            {(demo) => <Thumbnail demo={demo} name={name} />}
+            {(demo) => (
+              <Thumbnail demo={demo} name={creator ? credit.label : p.name} />
+            )}
           </For>
         </div>
       </div>

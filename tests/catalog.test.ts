@@ -9,8 +9,7 @@ import posts from "../src/posts.json" with { type: "json" };
 const markdown = readFileSync(new URL("../README.md", import.meta.url), "utf8");
 const projects = parseCatalog(markdown);
 
-const entry =
-  "### [Sam](https://voxel.tsx.md/?project=sam) · [@sam](https://x.com/sam)";
+const entry = '### <a id="sam"></a>Sam · [@sam](https://x.com/sam)';
 const source = '- [Demo](https://x.com/sam/status/123 "Dec 25, 2026")';
 const sample = [
   "# Title",
@@ -18,7 +17,7 @@ const sample = [
   entry,
   source,
   "## Games and tools",
-  "### [Sand](https://voxel.tsx.md/?project=sand) · [Studio](https://example.org/)",
+  '### <a id="sand"></a>Sand · [Studio](https://example.org/)',
   "## Contributing",
   "- Other text",
 ].join("\r\n");
@@ -45,7 +44,7 @@ test("invalid entries report the README line instead of silently dropping a cred
     entry.replace("https://x.com/sam", "javascript:bad"),
     entry.replace("https://x.com/sam", "https://secret@x.com/sam"),
     entry.replace("@sam", "@someone"),
-
+    entry.replace("@sam", "Sam"),
     entry.split(" · ")[0],
     entry + " · [Again](https://x.com/sam/status/123)",
     "text",
@@ -72,7 +71,10 @@ test("invalid entries report the README line instead of silently dropping a cred
   assert.throws(
     () =>
       parseCatalog(
-        sample.replace(entry, entry + "\n" + entry.replace("=sam", "=second")),
+        sample.replace(
+          entry,
+          entry + "\n" + entry.replace('id="sam"', 'id="second"'),
+        ),
       ),
     /README\.md:4 .*Group this creator/,
   );
@@ -80,6 +82,20 @@ test("invalid entries report the README line instead of silently dropping a cred
     () => parseCatalog(sample.replace("## Creators", "## Typo")),
     /Missing ## Creators/,
   );
+});
+
+test("game references must point to creators and cannot repeat", () => {
+  const game = (target: string) =>
+    sample.replace("## Contributing", target + "\n## Contributing");
+  const ref = "- [Demos by @sam](#sam)";
+  assert.deepEqual(demos(parseCatalog(game(ref))[1]), [
+    { label: "Demos by @sam", url: "#sam", items: [] },
+  ]);
+  assert.throws(
+    () => parseCatalog(game(ref.replace("#sam", "#missing"))),
+    /existing creator anchor/,
+  );
+  assert.throws(() => parseCatalog(game(ref + "\n" + ref)), /Duplicate link/);
 });
 
 test("each cached post belongs to one creator and media stays on the original hosts", () => {

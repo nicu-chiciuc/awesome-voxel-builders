@@ -4,16 +4,18 @@
 
 ## Editing the list
 
+Group people, teams and studios under **Creators** regardless of which platform they use. Use their public display name and link their handle to their profile. Put games and tools under **Games and tools**. If both belong here, list the clips once under the creator and link to that heading from the game with `[Demos by @sam](#sam)`.
+
 Each creator or game has one heading. Put the original links in bullets below it. For example, a creator with two posts and a playable demo looks like this.
 
 ```md
-### [Sam](https://voxel.tsx.md/?project=sam) · [@sam](https://x.com/sam)
+### <a id="sam"></a>Sam · [@sam](https://x.com/sam)
 
 - [Bridge collapse](https://x.com/sam/status/123 "Dec 19, 2026") · [Water flow](https://x.com/sam/status/456 "Dec 20, 2026")
 - [Play in browser](https://example.org/)
 ```
 
-Keep the project ID stable. Use the creator’s profile or the game’s homepage as the second link. Use short topic labels and canonical X links without tracking parameters. An optional date in quotes supplies the site caption. Label replies from someone else “Reply by @handle”. For a standalone image, use the label “Preview image”.
+Keep the anchor ID stable so shared previews keep working. For a game, link the studio name to the game’s homepage. Use short topic labels and canonical X links without tracking parameters. An optional date in quotes supplies the site caption. Label replies from someone else “Reply by @handle”. For a standalone image, use the label “Preview image”.
 
 Run `pnpm refresh` after changing links. It checks X credits with FxTwitter, updates the media cache and fills in the preview images. Only link media that creators make available to share. Review the changes and run `pnpm build` before committing.
 
