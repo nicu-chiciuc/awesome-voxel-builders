@@ -6,6 +6,7 @@ A list of people building with voxels. First attempts, unfinished experiments an
 
 ## Creators
 
+- [fiofio](https://voxel.tsx.md/?project=fiofio) · [@fiofiogame](https://x.com/fiofiogame) · [Dec 25, 2026](https://x.com/fiofiogame/status/2136395195029622824)
 - [Bennett Waisbren](https://voxel.tsx.md/?project=bennett) · [@BennettWaisbren](https://x.com/BennettWaisbren) · [Dec 24, 2026](https://x.com/BennettWaisbren/status/2136190184182120478)
 - [Cory](https://voxel.tsx.md/?project=cory) · [@cory_wasnt_here](https://x.com/cory_wasnt_here) · [Dec 19, 2026](https://x.com/cory_wasnt_here/status/2134124554389987412) · [Dec 20, 2026](https://x.com/cory_wasnt_here/status/2134589416945680635) · [Reply by @Data01](https://x.com/Data01/status/2134681282307080371) · [Dec 24, 2026](https://x.com/cory_wasnt_here/status/2136098572911472649)
 - [Jovan Jovanović](https://voxel.tsx.md/?project=jovan) · [@jj3maj](https://x.com/jj3maj) · [Dec 18, 2026](https://x.com/jj3maj/status/2133967169671082412) · [Dec 22, 2026](https://x.com/jj3maj/status/2135507582018003154) · [Dec 15, 2026](https://x.com/jj3maj/status/2132757954021761144) · [Dec 17, 2026](https://x.com/jj3maj/status/2133661120699215911)
