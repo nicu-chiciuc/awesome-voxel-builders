@@ -1,34 +1,25 @@
-import projects from "./projects.json" with { type: "json" };
 import metadata from "./posts.json" with { type: "json" };
+import { postId, profile, type Link, type Project } from "./readme.ts";
 
-export { projects };
-export type Project = (typeof projects)[number];
-type Link = Project["links"][number];
-export type Demo = Link & {
+export type Clip = {
   poster?: string;
   video?: string;
+  ultraHD?: string;
+  fallback?: string;
   youtube?: string;
-  avatar?: string;
 };
-const posts: Record<
-  string,
-  { avatar: string; items: { poster: string; video?: string }[] }
-> = metadata;
-
-export function profile(p: Project) {
-  return p.links.find((l) => /^https:\/\/x\.com\/\w+$/.test(l.url))?.url;
-}
+export type Demo = Link & { avatar?: string; items: Clip[] };
+const posts: Record<string, { avatar: string; items: Clip[] } | undefined> =
+  metadata;
 
 export function demos(p: Project): Demo[] {
   const result: Demo[] = [];
   for (const link of p.links) {
     const url = new URL(link.url);
-    const id =
-      url.hostname === "x.com" &&
-      url.pathname.match(/^\/\w+\/status\/(\d+)$/)?.[1];
-    if (id && posts[id]) {
-      const { avatar, items } = posts[id];
-      result.push(...items.map((item) => ({ ...link, ...item, avatar })));
+    const id = postId(link.url);
+    if (id) {
+      if (!link.url.startsWith(profile(p) + "/status/")) continue;
+      result.push({ ...link, items: [], ...posts[id] });
     } else if (url.hostname === "www.youtube.com") {
       const youtube = url.pathname.startsWith("/shorts/")
         ? url.pathname.split("/")[2]
@@ -36,14 +27,17 @@ export function demos(p: Project): Demo[] {
       if (youtube && /^[\w-]{11}$/.test(youtube))
         result.push({
           ...link,
-          youtube,
-          poster: "https://i.ytimg.com/vi/" + youtube + "/hqdefault.jpg",
+          items: [
+            {
+              youtube,
+              poster: "https://i.ytimg.com/vi/" + youtube + "/hqdefault.jpg",
+            },
+          ],
         });
     } else if (url.pathname.endsWith(".mp4")) {
-      result.push({ ...link, video: link.url, poster: p.image });
+      result.push({ ...link, items: [{ video: link.url, poster: p.image }] });
     }
   }
   if (result.length) return result;
-  const source = p.links.find((l) => l.url.includes("/status/")) ?? p.links[0];
-  return [p.image ? { ...source, poster: p.image } : source];
+  return [{ ...p.links[0], items: p.image ? [{ poster: p.image }] : [] }];
 }

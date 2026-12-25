@@ -1,38 +1,61 @@
 import { test, expect } from "@playwright/test";
-import { projects } from "../src/catalog.ts";
+import { readFileSync } from "node:fs";
+import { parseCatalog } from "../src/readme.ts";
 
+const projects = parseCatalog(
+  readFileSync(new URL("../README.md", import.meta.url), "utf8"),
+);
 test.beforeEach(async ({ page }) => {
   await page.route("https://**/*", (r) => r.abort());
 });
-test("creator view has original sources, without the full tweet or editorial text", async ({
+
+test("one row per creator with direct source links and playback only on request", async ({
   page,
 }) => {
+  const requests: string[] = [];
+  page.on("request", (r) => {
+    if (r.resourceType() === "media") requests.push(r.url());
+  });
   await page.goto("/");
-  await expect(page.locator("main li")).toHaveCount(
-    projects.filter((p) => p.section === "creators").length,
+  const rows = page.locator("main li");
+  expect(await rows.evaluateAll((items) => items.map((el) => el.id))).toEqual(
+    projects.filter((p) => p.section === "creators").map((p) => p.id),
   );
+  const tops = await rows.evaluateAll((items) =>
+    items.map((el) => el.getBoundingClientRect().top),
+  );
+  expect(tops.every((top, i) => i === 0 || top > tops[i - 1])).toBe(true);
   await expect(
     page.locator(
       'iframe,script[src*="twitter"],video,aside,dialog,main p,.tags,#noita',
     ),
   ).toHaveCount(0);
+  expect(requests).toEqual([]);
   const row = page.locator("#siege");
   await expect(row.locator(".name")).toHaveText("@idobbins");
   await expect(row.locator(".name")).toHaveAttribute(
     "href",
     "https://x.com/idobbins",
   );
-  const source = row.getByRole("link", { name: "Original post by @idobbins" });
-  await expect(source).toHaveAttribute("href", /2131884555707863115$/);
-  await row.getByRole("button", { name: "Next demo by @idobbins" }).click();
-  await expect(source).toHaveAttribute("href", /2135881804590825716$/);
-  await row.getByRole("button", { name: "Play Demo by @idobbins" }).click();
-  await expect(row.getByText("Watch at source")).toHaveAttribute(
+  const sources = row.getByRole("link", { name: /Original post by @idobbins/ });
+  await expect(sources.nth(0)).toHaveAttribute("href", /2131884555707863115$/);
+  await expect(sources.nth(1)).toHaveAttribute("href", /2135881804590825716$/);
+  await row.locator(".poster").nth(1).click();
+  await expect(row.getByText("Open original")).toHaveAttribute(
     "href",
     /2135881804590825716$/,
   );
+  await page.locator("#jovan .poster").first().click();
+  await expect(page.locator("#jovan .screen a")).toBeVisible();
+  expect(requests.slice(-3).map((url) => url.match(/x(\d+)\//)?.[1])).toEqual([
+    "2160",
+    "1080",
+    "720",
+  ]);
+  await expect(page.locator(".screen")).toHaveCount(1);
 });
-test("games stay separate, legacy links land on the right entry, players load on click", async ({
+
+test("games stay separate and legacy links land on the right entry", async ({
   page,
 }) => {
   await page.goto("/?project=grimorium");
@@ -41,36 +64,45 @@ test("games stay separate, legacy links land on the right entry, players load on
     projects.filter((p) => p.section === "library").length,
   );
   await expect(page.locator("#noita")).toBeAttached();
-  await page.locator("#grimorium .poster").click();
+  await page.locator("#grimorium .poster").first().click();
   await expect(page.locator("iframe")).toHaveAttribute(
     "src",
     /youtube-nocookie.com\/embed\/RsKU42ic850/,
   );
-  await page
-    .locator("#grimorium")
-    .getByRole("button", { name: /Next demo/ })
-    .click();
+  await page.getByRole("button", { name: "Close" }).click();
   await expect(page.locator("iframe")).toHaveCount(0);
   await page.getByRole("link", { name: "Creators", exact: true }).click();
   await expect(page.locator("#noita")).toHaveCount(0);
 });
-test("narrow screens keep handles and controls in the viewport", async ({
-  page,
+
+test("small touch screens scroll through posts without widening the page", async ({
+  browser,
 }) => {
-  await page.setViewportSize({ width: 320, height: 720 });
+  const page = await browser.newPage({
+    viewport: { width: 320, height: 720 },
+    hasTouch: true,
+    isMobile: true,
+  });
+  await page.route("https://**/*", (r) => r.abort());
+  const requests: string[] = [];
+  page.on("request", (r) => {
+    if (r.resourceType() === "media") requests.push(r.url());
+  });
   await page.goto("/?project=jovan");
-  await expect(page.locator("#jovan")).toBeInViewport();
+  const row = page.locator("#jovan");
+  await expect(row).toBeInViewport();
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
-  await page
-    .locator("#jovan")
-    .getByRole("button", { name: /Next demo/ })
-    .click();
-  await expect(page.locator("#jovan .source")).toHaveAttribute(
-    "href",
-    /2135507582018003154$/,
-  );
+  await expect(row.locator(".poster")).toHaveCount(4);
+  await row.getByText("20 photos").tap();
+  await row.getByRole("button", { name: "Next image" }).tap();
+  await expect(row.locator(".toolbar")).toContainText("2 / 20");
+  await row.locator(".poster").last().tap();
+  await expect(row.locator(".screen a")).toBeVisible();
+  expect(requests[0]).toMatch(/x1080\//);
+  await expect(row.locator(".source").last()).toBeInViewport();
+  await page.close();
 });

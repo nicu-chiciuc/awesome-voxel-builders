@@ -1,15 +1,11 @@
 import { createSignal, For, onMount, Show } from "solid-js";
 import { render } from "solid-js/web";
-import { ArrowUpRight, ChevronLeft, ChevronRight, Play } from "lucide-solid";
+import { ArrowUpRight, ChevronLeft, ChevronRight, Play, X } from "lucide-solid";
 import "@fontsource-variable/dm-sans";
 import "./style.css";
-import {
-  demos,
-  profile,
-  projects,
-  type Demo,
-  type Project,
-} from "./catalog.ts";
+import projects from "../README.md";
+import { profile, postId, type Project } from "./readme.ts";
+import { demos, type Demo, type Clip } from "./catalog.ts";
 
 const params = new URLSearchParams(location.search);
 const linked = projects.find((p) => p.id === params.get("project"));
@@ -17,102 +13,150 @@ const section =
   linked?.section ??
   (params.get("view") === "library" ? "library" : "creators");
 const list = projects.filter((p) => p.section === section);
-const [playing, setPlaying] = createSignal<Demo>();
+const [opened, setOpened] = createSignal<Demo>();
 
-function Preview(props: { demo: Demo; by: string }) {
-  const demo = props.demo;
-  const label = demo.avatar ? "Demo by " + props.by : demo.label;
+function Media(props: { clip: Clip; demo: Demo }) {
+  const clip = props.clip;
+  const sources = [
+    matchMedia("(min-width: 1024px)").matches && clip.ultraHD,
+    clip.video,
+    clip.fallback,
+  ].filter((url): url is string => !!url);
+  const [index, setIndex] = createSignal(0);
   const [failed, setFailed] = createSignal(false);
-  const [poster, setPoster] = createSignal(demo.poster);
-  const unavailable = () => {
-    setFailed(true);
-    if (playing() === demo) setPlaying(undefined);
-  };
-  const image = () => (
+  if (clip.youtube)
+    return (
+      <iframe
+        title={props.demo.label}
+        src={
+          "https://www.youtube-nocookie.com/embed/" +
+          clip.youtube +
+          "?autoplay=1&rel=0"
+        }
+        referrerpolicy="strict-origin"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen
+      />
+    );
+  return (
     <Show
-      when={poster()}
+      when={!failed()}
       fallback={
-        <span class="fallback">
-          {demo.video || demo.youtube ? "Play video" : demo.label}
-        </span>
+        <a href={props.demo.url} target="_blank" rel="noreferrer">
+          Open original ↗
+        </a>
       }
     >
-      <img
-        src={poster()}
-        alt=""
-        loading="lazy"
-        onError={() => setPoster(undefined)}
-      />
+      {clip.video ? (
+        <video
+          src={sources[index()]}
+          aria-label={props.demo.label}
+          autoplay
+          controls
+          playsinline
+          onError={() =>
+            index() + 1 < sources.length
+              ? setIndex(index() + 1)
+              : setFailed(true)
+          }
+        />
+      ) : (
+        <img
+          src={clip.poster}
+          alt={props.demo.label}
+          onError={() => setFailed(true)}
+        />
+      )}
     </Show>
   );
-  if (!demo.video && !demo.youtube) {
-    return (
+}
+
+function Player(props: { demo: Demo }) {
+  const items = props.demo.items;
+  const [index, setIndex] = createSignal(0);
+  let player!: HTMLDivElement;
+  onMount(() => player.scrollIntoView({ block: "nearest" }));
+  return (
+    <div class="player" ref={player}>
+      <div class="toolbar">
+        <Show when={items.length > 1}>
+          <button
+            aria-label="Previous image"
+            onClick={() =>
+              setIndex((index() + items.length - 1) % items.length)
+            }
+          >
+            <ChevronLeft size={18} />
+          </button>
+          <span aria-live="polite">
+            {index() + 1} / {items.length}
+          </span>
+          <button
+            aria-label="Next image"
+            onClick={() => setIndex((index() + 1) % items.length)}
+          >
+            <ChevronRight size={18} />
+          </button>
+        </Show>
+        <button aria-label="Close" onClick={() => setOpened(undefined)}>
+          <X size={18} />
+        </button>
+      </div>
+      <div class="screen">
+        <Show when={items[index()]} keyed>
+          {(clip) => <Media clip={clip} demo={props.demo} />}
+        </Show>
+      </div>
+    </div>
+  );
+}
+
+function Thumbnail(props: { demo: Demo; name: string }) {
+  const demo = props.demo;
+  const clip = demo.items[0];
+  const playable = clip?.video || clip?.youtube;
+  const label = postId(demo.url)
+    ? "Original post by " + props.name + " " + demo.label
+    : demo.label;
+  const [poster, setPoster] = createSignal(clip?.poster);
+  const caption = demo.label.replace(/, \d{4}( .*)?$/, "");
+  return (
+    <div class="demo">
+      <Show when={clip}>
+        <button
+          class="poster"
+          aria-label={(playable ? "Play " : "View ") + label}
+          aria-expanded={opened() === demo}
+          onClick={() => setOpened(opened() === demo ? undefined : demo)}
+        >
+          <Show when={poster()} fallback={!playable && "View image"}>
+            <img
+              src={poster()}
+              alt=""
+              loading="lazy"
+              onError={() => setPoster(undefined)}
+            />
+          </Show>
+          <Show when={playable}>
+            <span class="play">
+              <Play size={14} fill="currentColor" />
+            </span>
+          </Show>
+          <Show when={demo.items.length > 1}>
+            <span class="count">{demo.items.length} photos</span>
+          </Show>
+        </button>
+      </Show>
       <a
-        class="frame"
+        class="source"
         href={demo.url}
         aria-label={label}
         target="_blank"
         rel="noreferrer"
       >
-        {image()}
+        <span>{caption}</span>
+        <ArrowUpRight size={13} />
       </a>
-    );
-  }
-  return (
-    <div class="frame">
-      <Show
-        when={!failed()}
-        fallback={
-          <a class="fallback" href={demo.url} target="_blank" rel="noreferrer">
-            Watch at source ↗
-          </a>
-        }
-      >
-        <Show
-          when={playing() === demo}
-          fallback={
-            <button
-              class="poster"
-              aria-label={"Play " + label}
-              onClick={() => setPlaying(demo)}
-            >
-              {image()}{" "}
-              <span class="play">
-                <Play size={16} fill="currentColor" strokeWidth={1} />
-              </span>
-            </button>
-          }
-        >
-          <Show
-            when={demo.youtube}
-            fallback={
-              <video
-                src={demo.video}
-                aria-label={label}
-                autoplay
-                controls
-                playsinline
-                onError={unavailable}
-                onEnded={() => setPlaying(undefined)}
-              />
-            }
-          >
-            {(id) => (
-              <iframe
-                title={demo.label}
-                src={
-                  "https://www.youtube-nocookie.com/embed/" +
-                  id() +
-                  "?autoplay=1&rel=0"
-                }
-                referrerpolicy="strict-origin"
-                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-                allowfullscreen
-              />
-            )}
-          </Show>
-        </Show>
-      </Show>
     </div>
   );
 }
@@ -120,39 +164,29 @@ function Preview(props: { demo: Demo; by: string }) {
 function Entry(props: { project: Project }) {
   const p = props.project;
   const items = demos(p);
-  const [index, setIndex] = createSignal(0);
-  const current = () => items[index()];
-  const url = profile(p);
-  const creator = section === "creators";
-  const name = creator
-    ? url
-      ? "@" + url.split("/").at(-1)
-      : p.builder
-    : p.name;
-  const credit = p.links[0].url;
-  const change = (delta: number) => {
-    if (playing() === current()) setPlaying(undefined);
-    setIndex((i) => (i + delta + items.length) % items.length);
-  };
+  const name =
+    section === "creators" && profile(p) === p.links[0].url
+      ? p.links[0].label
+      : p.name;
+  const current = () => items.find((item) => item === opened());
   return (
     <li id={p.id}>
-      <Show when={current()} keyed>
-        {(demo) => <Preview demo={demo} by={name} />}
-      </Show>
-      <div class="credit">
+      <div class="row">
         <a
           class="name"
-          href={credit}
+          href={p.links[0].url}
           target="_blank"
           rel="noreferrer"
-          title={p.builder}
+          title={section === "creators" ? p.name : p.links[0].label}
         >
-          <Show when={creator && items[0].avatar}>
+          <Show
+            when={section === "creators" && items.find((d) => d.avatar)?.avatar}
+          >
             {(src) => (
               <img
                 alt=""
-                width="22"
-                height="22"
+                width="26"
+                height="26"
                 loading="lazy"
                 src={src()}
                 onError={(e) => (e.currentTarget.hidden = true)}
@@ -161,40 +195,15 @@ function Entry(props: { project: Project }) {
           </Show>
           {name}
         </a>
-        <Show when={items.length > 1}>
-          <div class="pages">
-            <button
-              aria-label={"Previous demo by " + name}
-              onClick={() => change(-1)}
-            >
-              <ChevronLeft size={15} />
-            </button>
-            <span aria-live="polite">
-              {index() + 1}/{items.length}
-            </span>
-            <button
-              aria-label={"Next demo by " + name}
-              onClick={() => change(1)}
-            >
-              <ChevronRight size={15} />
-            </button>
-          </div>
-        </Show>
-        <a
-          class="source"
-          href={current().url}
-          aria-label={
-            current().avatar
-              ? "Original post by " + name
-              : "Open " + current().label
-          }
-          target="_blank"
-          rel="noreferrer"
-        >
-          <Show when={current().avatar}>Original post</Show>
-          <ArrowUpRight size={14} />
-        </a>
+        <div class="posts">
+          <For each={items}>
+            {(demo) => <Thumbnail demo={demo} name={name} />}
+          </For>
+        </div>
       </div>
+      <Show when={current()} keyed>
+        {(demo) => <Player demo={demo} />}
+      </Show>
     </li>
   );
 }
