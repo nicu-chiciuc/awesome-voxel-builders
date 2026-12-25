@@ -79,6 +79,20 @@ test("game links land on the right entry in the same list", async ({
   await expect(page.locator("blockquote")).toHaveCount(0);
 });
 
+test("desktop rows show four full previews and a glimpse of the next one", async ({
+  page,
+}) => {
+  await page.goto("/");
+  for (const width of [801, 960, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    const posters = page.locator("#siege .poster");
+    await expect(posters.nth(3)).toBeInViewport({ ratio: 0.99 });
+    await expect(posters.nth(4)).toBeInViewport({ ratio: 0.2 });
+    await expect(posters.nth(4)).not.toBeInViewport({ ratio: 0.5 });
+    await expect(page.locator("#mdtools .browse")).toHaveCount(0);
+  }
+});
+
 test("desktop readers can page through a long row with a mouse or keyboard", async ({
   page,
 }) => {
@@ -88,10 +102,12 @@ test("desktop readers can page through a long row with a mouse or keyboard", asy
   const previous = row.getByRole("button", { name: /Previous posts/ });
   await expect(page.locator("#bennett .browse")).toHaveCount(0);
   await expect(previous).toBeDisabled();
+  await expect(row.locator(".posts")).not.toHaveCSS("mask-image", "none");
   await expect(row.locator(".poster").last()).not.toBeInViewport();
   await next.click();
   await expect(row.locator(".poster").last()).toBeInViewport({ ratio: 0.99 });
   await expect(next).toBeDisabled();
+  await expect(row.locator(".posts")).toHaveCSS("mask-image", "none");
   await previous.press("Enter");
   await expect(previous).toBeDisabled();
   await expect(row.locator(".poster").first()).toBeInViewport({ ratio: 0.99 });

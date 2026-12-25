@@ -135,6 +135,11 @@ li:target .name {
   overscroll-behavior-x: contain;
   scrollbar-width: none;
 }
+@media (width > 800px) {
+  .posts.has-next {
+    mask-image: linear-gradient(to right, black 94%, transparent);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
   .posts {
     scroll-behavior: smooth;
@@ -156,7 +161,7 @@ li:target .name {
   cursor: default;
 }
 .demo {
-  width: calc((100% - 24px) / 4);
+  width: calc((100% - 32px) / 4.28);
   flex: none;
   scroll-snap-align: start;
 }

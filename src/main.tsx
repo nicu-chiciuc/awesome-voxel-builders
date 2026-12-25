@@ -319,7 +319,12 @@ function Entry(props: { project: Project; items: Demo[] }) {
             </div>
           </Show>
         </div>
-        <div class="posts" ref={strip} onScroll={measure}>
+        <div
+          class="posts"
+          classList={{ "has-next": next() }}
+          ref={strip}
+          onScroll={measure}
+        >
           <For each={items}>
             {(demo) => <Thumbnail demo={demo} name={by} />}
           </For>
