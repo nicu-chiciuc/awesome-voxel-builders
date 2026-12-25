@@ -4,7 +4,9 @@
 
 ## Editing the list
 
-Give each person, team or studio one heading under **Creators**. Keep small experiments near the top and established games further down. List each demo once, regardless of where the creator shared it.
+Give each person, team or studio one heading under **Creators**. List each demo once, regardless of where the creator shared it.
+
+Lead with projects where players can dig, build, break things or experiment with how a world reacts. A 3D physics sandbox fits here even if it uses no voxels. When two projects fit equally well, put the smaller experiment first. Keep related work such as terrain flyovers, rendering studies and libraries further down the same list.
 
 Check the creator’s recent posts and search their older posts for the same project. Lead with a few distinct demos that show what it does. A popular clip is a useful lead if it belongs to this project. Keep the rest in the same entry, with up to four links per bullet. The README previews the first four illustrated demos. The site shows the full row in that order.
 
