@@ -41,3 +41,12 @@ export function demos(p: Project): Demo[] {
   if (result.length) return result;
   return [{ ...p.links[0], items: p.image ? [{ poster: p.image }] : [] }];
 }
+
+// A shared preview keeps pointing to the same post when earlier demos move.
+export function demoId(demo: Demo) {
+  return (
+    postId(demo.url) ??
+    demo.items[0]?.youtube ??
+    (demo.items[0]?.video ? "video" : "image")
+  );
+}

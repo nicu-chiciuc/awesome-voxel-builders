@@ -5,15 +5,20 @@ import "@fontsource-variable/dm-sans";
 import "./style.css";
 import projects from "../README.md";
 import { profile, postId, type Project } from "./readme.ts";
-import { demos, type Demo, type Clip } from "./catalog.ts";
+import { demoId, demos, type Demo, type Clip } from "./catalog.ts";
 
 const params = new URLSearchParams(location.search);
 const linked = projects.find((p) => p.id === params.get("project"));
 const section =
   linked?.section ??
   (params.get("view") === "library" ? "library" : "creators");
-const list = projects.filter((p) => p.section === section);
-const [opened, setOpened] = createSignal<Demo>();
+const list = projects
+  .filter((p) => p.section === section)
+  .map((project) => ({ project, items: demos(project) }));
+const requested = list
+  .find((row) => row.project === linked)
+  ?.items.find((d) => d.items.length && demoId(d) === params.get("demo"));
+const [opened, setOpened] = createSignal<Demo | undefined>(requested);
 
 function Media(props: { clip: Clip; demo: Demo }) {
   const clip = props.clip;
@@ -51,6 +56,7 @@ function Media(props: { clip: Clip; demo: Demo }) {
         <video
           src={sources[index()]}
           aria-label={props.demo.label}
+          muted={props.demo === requested}
           autoplay
           controls
           playsinline
@@ -119,7 +125,7 @@ function Thumbnail(props: { demo: Demo; name: string }) {
     ? "Original post by " + props.name + " " + demo.label
     : demo.label;
   const [poster, setPoster] = createSignal(clip?.poster);
-  const caption = demo.label.replace(/, \d{4}( .*)?$/, "");
+  const caption = demo.date?.split(",")[0] ?? demo.label;
   return (
     <div class="demo">
       <Show when={clip}>
@@ -161,9 +167,8 @@ function Thumbnail(props: { demo: Demo; name: string }) {
   );
 }
 
-function Entry(props: { project: Project }) {
-  const p = props.project;
-  const items = demos(p);
+function Entry(props: { project: Project; items: Demo[] }) {
+  const { project: p, items } = props;
   const name =
     section === "creators" && profile(p) === p.links[0].url
       ? p.links[0].label
@@ -209,8 +214,12 @@ function Entry(props: { project: Project }) {
 }
 function App() {
   onMount(() => {
-    if (linked)
-      document.getElementById(linked.id)?.scrollIntoView({ block: "center" });
+    if (!linked) return;
+    const row = document.getElementById(linked.id);
+    row
+      ?.querySelector('[aria-expanded="true"]')
+      ?.scrollIntoView({ block: "nearest", inline: "center" });
+    (row?.querySelector(".player") ?? row)?.scrollIntoView({ block: "center" });
   });
   return (
     <>
@@ -238,7 +247,7 @@ function App() {
       </header>
       <main>
         <ul>
-          <For each={list}>{(p) => <Entry project={p} />}</For>
+          <For each={list}>{(row) => <Entry {...row} />}</For>
         </ul>
       </main>
       <footer>

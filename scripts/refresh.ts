@@ -101,3 +101,9 @@ await writeFile(
   new URL("../src/posts.json", import.meta.url),
   JSON.stringify(data, null, 2) + "\n",
 );
+
+// Import after writing so the preview links use the newly resolved media.
+const { withPreviews } = await import("./previews.ts");
+const readme = new URL("../README.md", import.meta.url);
+const markdown = await readFile(readme, "utf8");
+await writeFile(readme, withPreviews(markdown));

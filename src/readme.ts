@@ -1,4 +1,4 @@
-export type Link = { label: string; url: string };
+export type Link = { label: string; url: string; date?: string };
 export type Project = {
   id: string;
   name: string;
@@ -20,10 +20,15 @@ function invalid(line: number, problem: string): never {
 }
 
 function parseLink(text: string, line: number): Link {
-  const match = /^\[([^\[\]]+)\]\((https:\/\/[^\s()\\]+)\)$/.exec(text);
+  const match =
+    /^\[([^\[\]]+)\]\((https:\/\/[^\s()\\"]+)(?: "([A-Z][a-z]{2} \d{1,2}, \d{4})")?\)$/.exec(
+      text,
+    );
   if (!match || !match[1].trim() || !URL.canParse(match[2]))
     invalid(line, "Expected [label](https://…) links separated by ‘ · ’");
-  const [, label, url] = match;
+  const [, label, url, date] = match;
+  if (date && (!postId(url) || Number.isNaN(Date.parse(date))))
+    invalid(line, "Use a post date such as Dec 25, 2026");
   const parsed = new URL(url);
   if (parsed.username || parsed.password)
     invalid(line, "Use a public URL without credentials");
@@ -36,7 +41,7 @@ function parseLink(text: string, line: number): Link {
       line,
       "Use an X profile or a canonical https://x.com/handle/status/id URL",
     );
-  return { label, url };
+  return date ? { label, url, date } : { label, url };
 }
 
 export function parseCatalog(markdown: string): Project[] {
@@ -58,11 +63,11 @@ export function parseCatalog(markdown: string): Project[] {
       if (/^##? /.test(line)) break;
       if (!line.trim()) continue;
       const fail = (message: string) => invalid(i + 1, message);
-      if (!line.startsWith("- ")) fail("Expected one bullet per entry");
-      const [page, credit, ...rest] = line
-        .slice(2)
-        .split(" · ")
-        .map((s) => parseLink(s, i + 1));
+      if (!line.startsWith("### ")) fail("Expected a creator or game heading");
+      const heading = line.slice(4).split(" · ");
+      if (heading.length !== 2)
+        fail("Use a project link and a credit link in the heading");
+      const [page, credit] = heading.map((s) => parseLink(s, i + 1));
       const id =
         /^https:\/\/voxel\.tsx\.md\/\?project=([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(
           page.url,
@@ -74,7 +79,8 @@ export function parseCatalog(markdown: string): Project[] {
         fail("Second link must credit the creator or project");
       if (section === "creators") {
         const key = credit.url.toLowerCase();
-        if (creators.has(key)) fail("Group this creator’s posts on one line");
+        if (creators.has(key))
+          fail("Group this creator’s posts under one heading");
         creators.add(key);
         if (
           key.startsWith("https://x.com/") &&
@@ -82,31 +88,49 @@ export function parseCatalog(markdown: string): Project[] {
         )
           fail("Handle must match the X profile");
       }
-      const links = [credit, ...rest];
-      if (new Set(links.map((l) => l.url)).size !== links.length)
-        fail("Duplicate link");
-      const images = rest.filter((l) => l.label === "Preview image");
-      if (images.length > 1) fail("Use one preview image");
       const project: Project = {
         id,
-        section,
         name: page.label,
-        links: links.filter((l) => l.label !== "Preview image"),
-        image: images[0]?.url,
+        section,
+        links: [credit],
       };
+      const seen = new Set([credit.url]);
+      const statuses: { link: Link; line: number }[] = [];
+      while (i + 1 < lines.length && !lines[i + 1].startsWith("#")) {
+        const row = lines[++i];
+        if (!row.trim() || row.startsWith("[<img ")) continue;
+        if (!row.startsWith("- ")) fail("Expected a bullet with source links");
+        for (const value of row.slice(2).split(" · ")) {
+          const link = parseLink(value, i + 1);
+          if (seen.has(link.url)) fail("Duplicate link");
+          seen.add(link.url);
+          if (link.label === "Preview image") {
+            if (project.image) fail("Use one preview image");
+            project.image = link.url;
+            continue;
+          }
+          const status = postId(link.url);
+          if (status) {
+            if (posts.has(status)) fail("Duplicate post " + status);
+            posts.add(status);
+            statuses.push({ link, line: i + 1 });
+          }
+          if (
+            section === "creators" &&
+            /^https:\/\/x\.com\/\w+$/.test(link.url)
+          )
+            fail("Use the creator’s X profile as the second link");
+          project.links.push(link);
+        }
+      }
       const author = profile(project);
-      if (author && section === "creators" && author !== credit.url)
-        fail("Use the creator’s X profile as the second link");
-      for (const link of rest) {
-        const status = postId(link.url);
-        if (!status) continue;
-        if (posts.has(status)) fail(`Duplicate post ${status}`);
-        posts.add(status);
+      for (const { link, line } of statuses) {
         if (
           !link.url.startsWith(author + "/status/") &&
           link.label !== "Reply by @" + link.url.split("/")[3]
         )
-          fail(
+          invalid(
+            line,
             "Post author must match the profile, or label the link ‘Reply by @handle’",
           );
       }

@@ -2,20 +2,23 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { parseCatalog, profile, postId } from "../src/readme.ts";
-import { demos } from "../src/catalog.ts";
+import { withPreviews } from "../scripts/previews.ts";
+import { demoId, demos } from "../src/catalog.ts";
 import posts from "../src/posts.json" with { type: "json" };
 
 const markdown = readFileSync(new URL("../README.md", import.meta.url), "utf8");
 const projects = parseCatalog(markdown);
 
 const entry =
-  "- [Sam](https://voxel.tsx.md/?project=sam) · [@sam](https://x.com/sam) · [Demo](https://x.com/sam/status/123)";
+  "### [Sam](https://voxel.tsx.md/?project=sam) · [@sam](https://x.com/sam)";
+const source = '- [Demo](https://x.com/sam/status/123 "Dec 25, 2026")';
 const sample = [
   "# Title",
   "## Creators",
   entry,
+  source,
   "## Games and tools",
-  "- [Sand](https://voxel.tsx.md/?project=sand) · [Studio](https://example.org/)",
+  "### [Sand](https://voxel.tsx.md/?project=sand) · [Studio](https://example.org/)",
   "## Contributing",
   "- Other text",
 ].join("\r\n");
@@ -26,7 +29,12 @@ test("ordinary Markdown outside the two lists is ignored", () => {
   assert.equal(creator.section, "creators");
   assert.equal(game.section, "library");
   assert.deepEqual(demos(creator), [
-    { label: "Demo", url: "https://x.com/sam/status/123", items: [] },
+    {
+      label: "Demo",
+      date: "Dec 25, 2026",
+      url: "https://x.com/sam/status/123",
+      items: [],
+    },
   ]);
   assert.equal(demos(game)[0].url, "https://example.org/");
 });
@@ -37,8 +45,7 @@ test("invalid entries report the README line instead of silently dropping a cred
     entry.replace("https://x.com/sam", "javascript:bad"),
     entry.replace("https://x.com/sam", "https://secret@x.com/sam"),
     entry.replace("@sam", "@someone"),
-    entry.replace("/sam/status", "/someone/status"),
-    entry.replace("123", "123?tracking=true"),
+
     entry.split(" · ")[0],
     entry + " · [Again](https://x.com/sam/status/123)",
     "text",
@@ -46,6 +53,17 @@ test("invalid entries report the README line instead of silently dropping a cred
     assert.throws(
       () => parseCatalog(sample.replace(entry, broken)),
       /README\.md:3 /,
+    );
+  for (const broken of [
+    source.replace("/sam/status", "/someone/status"),
+    source.replace("123", "123?tracking=true"),
+    source.replace("Dec", "Abc"),
+    source + " · [Again](https://x.com/sam/status/123)",
+    "unknown text",
+  ])
+    assert.throws(
+      () => parseCatalog(sample.replace(source, broken)),
+      /README\.md:4 /,
     );
   assert.throws(
     () => parseCatalog(sample.replace(entry, entry + "\n" + entry)),
@@ -95,4 +113,31 @@ test("each post has one preview even when it contains a gallery", () => {
   assert(!byId("cory").some((d) => d.url.includes("/Data01/")));
   assert.match(byId("vrchat")[0].items[0].video!, /x1080\//);
   assert.match(byId("jovan")[0].items[0].ultraHD!, /x2160\//);
+});
+
+test("refresh generates one stable preview per illustrated source without changing the catalog", () => {
+  const withoutImages = markdown.replace(/^\[<img .+\r?\n\r?\n/gm, "");
+  assert.deepEqual(parseCatalog(withoutImages), projects);
+  assert.equal(
+    withPreviews(withoutImages),
+    markdown,
+    "Run pnpm refresh to update previews",
+  );
+  assert.equal(withPreviews(markdown), markdown);
+  const keys = [...markdown.matchAll(/\[<img [^>]+>\]\(([^)]+)\)/g)].map(
+    (m) => {
+      const url = new URL(m[1]);
+      assert.equal(url.origin, "https://voxel.tsx.md");
+      return [url.searchParams.get("project"), url.searchParams.get("demo")];
+    },
+  );
+  assert.deepEqual(
+    keys,
+    projects.flatMap((p) =>
+      demos(p)
+        .filter((d) => d.items[0]?.poster)
+        .map((d) => [p.id, demoId(d)]),
+    ),
+  );
+  assert.equal(new Set(keys.map((key) => key.join("/"))).size, keys.length);
 });

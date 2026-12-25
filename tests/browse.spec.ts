@@ -106,3 +106,28 @@ test("small touch screens scroll through posts without widening the page", async
   await expect(row.locator(".source").last()).toBeInViewport();
   await page.close();
 });
+
+test("a README preview selects the requested clip or gallery and ignores unknown media", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto("/?project=grimorium&demo=0jq9tyD3_-k");
+  await expect(page.locator("#grimorium iframe")).toHaveAttribute(
+    "src",
+    /embed\/0jq9tyD3_-k/,
+  );
+  await expect(page.locator("#grimorium iframe")).toBeInViewport();
+  await page.goto("/?project=jovan&demo=2135507582018003154");
+  await expect(page.locator("#jovan .toolbar")).toContainText("1 / 20");
+  await page.goto("/?project=vrchat&demo=2136286308914061594");
+  await expect(page.locator("#vrchat .screen a")).toHaveAttribute(
+    "href",
+    /2136286308914061594$/,
+  );
+  await expect(page.locator("#vrchat .poster").nth(1)).toHaveAttribute(
+    "aria-expanded",
+    "true",
+  );
+  await page.goto("/?project=vrchat&demo=unknown");
+  await expect(page.locator(".player")).toHaveCount(0);
+});
