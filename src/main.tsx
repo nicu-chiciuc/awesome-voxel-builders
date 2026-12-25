@@ -300,6 +300,8 @@ function Entry(props: { project: Project; items: Demo[] }) {
               </Show>
             )}
           </Show>
+        </div>
+        <div class="strip">
           <Show when={previous() || next()}>
             <div class="browse">
               <button
@@ -307,27 +309,27 @@ function Entry(props: { project: Project; items: Demo[] }) {
                 disabled={!previous()}
                 onClick={() => move(-1)}
               >
-                <ChevronLeft size={17} />
+                <ChevronLeft size={19} />
               </button>
               <button
                 aria-label={"Next posts by " + by}
                 disabled={!next()}
                 onClick={() => move(1)}
               >
-                <ChevronRight size={17} />
+                <ChevronRight size={19} />
               </button>
             </div>
           </Show>
-        </div>
-        <div
-          class="posts"
-          classList={{ "has-next": next() }}
-          ref={strip}
-          onScroll={measure}
-        >
-          <For each={items}>
-            {(demo) => <Thumbnail demo={demo} name={by} />}
-          </For>
+          <div
+            class="posts"
+            classList={{ "has-next": next() }}
+            ref={strip}
+            onScroll={measure}
+          >
+            <For each={items}>
+              {(demo) => <Thumbnail demo={demo} name={by} />}
+            </For>
+          </div>
         </div>
       </div>
       <Show when={current()} keyed>

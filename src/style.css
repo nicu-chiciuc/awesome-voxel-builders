@@ -125,11 +125,15 @@ li:target .name {
   font-weight: 450;
   letter-spacing: 0;
 }
+.strip {
+  --caption-height: 28px;
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
 .posts {
   display: flex;
-  flex: 1;
   gap: 8px;
-  min-width: 0;
   overflow-x: auto;
   scroll-snap-type: x proximity;
   overscroll-behavior-x: contain;
@@ -146,19 +150,28 @@ li:target .name {
   }
 }
 .browse {
+  position: absolute;
+  inset: 0 -8px var(--caption-height);
+  z-index: 1;
   display: flex;
-  margin: 4px 0 0 -7px;
-  color: #525962;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
 }
 .browse button {
+  pointer-events: auto;
   display: grid;
   place-items: center;
   width: 32px;
   height: 32px;
+  border-radius: 50%;
+  background: white;
+  box-shadow:
+    0 1px 5px #0003,
+    0 0 0 1px #0001;
 }
 .browse button:disabled {
-  color: #c6c9cd;
-  cursor: default;
+  visibility: hidden;
 }
 .demo {
   width: calc((100% - 32px) / 4.28);
@@ -232,7 +245,7 @@ iframe,
   gap: 2px;
   color: #5e626b;
   font-size: 12px;
-  min-height: 28px;
+  min-height: var(--caption-height);
 }
 .source span {
   white-space: nowrap;
@@ -338,8 +351,8 @@ footer {
     margin-right: -14px;
     padding-right: 14px;
   }
-  .browse {
-    margin: 0 0 0 auto;
+  .strip {
+    --caption-height: 34px;
   }
   @media (pointer: coarse) {
     .browse {
@@ -355,7 +368,6 @@ footer {
     }
   }
   .source {
-    min-height: 34px;
     font-size: 13px;
   }
 }

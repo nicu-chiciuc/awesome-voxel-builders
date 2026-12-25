@@ -93,6 +93,35 @@ test("desktop rows show four full previews and a glimpse of the next one", async
   }
 });
 
+test("arrows sit on the thumbnail edges and only show available directions", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  const row = page.locator("#siege");
+  const next = row.getByRole("button", { name: /Next posts/ });
+  const previous = row.getByRole("button", { name: /Previous posts/ });
+  for (const width of [1440, 801, 768, 390]) {
+    await page.setViewportSize({ width, height: 800 });
+    const strip = (await row.locator(".posts").boundingBox())!;
+    const poster = (await row.locator(".poster").first().boundingBox())!;
+    const center = poster.y + poster.height / 2;
+    await expect(previous).toBeHidden();
+    const right = (await next.boundingBox())!;
+    expect(right.y + right.height / 2).toBeCloseTo(center, 0);
+    expect(right.x + right.width).toBeGreaterThanOrEqual(
+      strip.x + strip.width - 8,
+    );
+    await next.click();
+    await expect(previous).toBeVisible();
+    const left = (await previous.boundingBox())!;
+    expect(left.y + left.height / 2).toBeCloseTo(center, 0);
+    expect(left.x).toBeLessThanOrEqual(strip.x);
+    await previous.click();
+    await expect(previous).toBeHidden();
+  }
+});
+
 test("desktop readers can page through a long row with a mouse or keyboard", async ({
   page,
 }) => {
@@ -101,15 +130,15 @@ test("desktop readers can page through a long row with a mouse or keyboard", asy
   const next = row.getByRole("button", { name: /Next posts/ });
   const previous = row.getByRole("button", { name: /Previous posts/ });
   await expect(page.locator("#bennett .browse")).toHaveCount(0);
-  await expect(previous).toBeDisabled();
+  await expect(previous).toBeHidden();
   await expect(row.locator(".posts")).not.toHaveCSS("mask-image", "none");
   await expect(row.locator(".poster").last()).not.toBeInViewport();
   await next.click();
   await expect(row.locator(".poster").last()).toBeInViewport({ ratio: 0.99 });
-  await expect(next).toBeDisabled();
+  await expect(next).toBeHidden();
   await expect(row.locator(".posts")).toHaveCSS("mask-image", "none");
   await previous.press("Enter");
-  await expect(previous).toBeDisabled();
+  await expect(previous).toBeHidden();
   await expect(row.locator(".poster").first()).toBeInViewport({ ratio: 0.99 });
   await expect(page.locator(".player")).toHaveCount(0);
 });
