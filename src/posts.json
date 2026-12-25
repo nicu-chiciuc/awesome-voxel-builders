@@ -643,6 +643,135 @@
       }
     ]
   },
+  "2136509488072900746": {
+    "text": "A few more rewrites of my physics engine later, and I'm finally at a point where it's starting to play nicely together with everything else.\n\nThe whole map is fully destructible, my hope is that we can have a 20 minute siege with continuous bombardment on the city, while maintaining nice performance, targetting M1 and SteamDeck.\n\nThere's still quite a few hitches, but I'm starting to be happy with the results :)\n\nKinda crazy that this started as a 2.5D tile based game with sprites.",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136508354017005568/img/a5zgfKQyG58Zfowm.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136508354017005568/vid/avc1/1920x1080/EdPlGjOxy8ycokQW.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2136508354017005568/vid/avc1/3840x2160/xJ2WPAUmMsjPOGTe.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2136508354017005568/vid/avc1/1280x720/rZe94jYVoEt5W0n4.mp4?tag=29"
+      }
+    ]
+  },
+  "2136075443719512542": {
+    "text": "okay so finally starting to put it all together, more gorup fighting with siege engines and healers\n\nit's still very early, happy for any kind of feedback :) I really want to make this good, but it's very easy for me to overlook things since I stare at it all the time",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136075267734945793/img/MJonHpLMDllStf5n.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136075267734945793/vid/avc1/1280x720/a5exVKVOycKiH4Ic.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2136075267734945793/vid/avc1/2560x1440/aRUAq138L1a64nQg.mp4?tag=29"
+      }
+    ]
+  },
+  "2135851639957586288": {
+    "text": "since I've been just posting melee combat, here's some more fun physics from the game\n\ntrebuchet shots now correctly penetrate/collapse rooftops :)",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135851542720753664/img/OpnD84QFQIYsb_za.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135851542720753664/vid/avc1/1280x720/Z_xdBO7yu1GhPpY8.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2135851542720753664/vid/avc1/2560x1440/IUoIiZQDYtMYZK4d.mp4?tag=29"
+      }
+    ]
+  },
+  "2132865401499582973": {
+    "text": "maybe time to take another detour ... voxel catapults? I mean unless everything is fully simulated, why even bother",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132864989656465408/img/2WfYD0o1m4hW9Q-f.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132864989656465408/vid/avc1/1920x1080/Qedq495JpKSGcxGi.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2132864989656465408/vid/avc1/3840x2160/19CG6lbzAzU-YnYx.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132864989656465408/vid/avc1/1280x720/VfknFcldnuFnXA3K.mp4?tag=29"
+      }
+    ]
+  },
+  "2131002517844615601": {
+    "text": "some more progress with scaling up the fight, it lags a little towards the end, but the scale is starting to feel like an actual battle\n\nnow just need more AI tweaks, more optimizations, better animations, more rewrites of the voxel physics and ... ship it?\n\noh and also the spellcasting system needs to be redone since it doesn't fit this battle style as much anymore",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131002219885453312/img/ZeceVNHz-ie3OQzc.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131002219885453312/vid/avc1/1920x1080/jVoReqslWY7B-Hi3.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2131002219885453312/vid/avc1/3840x2160/xS7pwhy07V1Myu8r.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131002219885453312/vid/avc1/1280x720/HsH73wnyJ6wYXwOl.mp4?tag=29"
+      }
+    ]
+  },
+  "2130450766724841729": {
+    "text": "okay so since ya'll liked it, here's a bit more progress\n\ntuned a lot of the systems, I think I can now comfortably run around 200 vs 200 fights\n\nit varies though, as the more perf I gain the more features I keep adding\n\nbut I am testing this on the SteamDeck as well\n\nsoon to be added:\n\n- wall/tower interiors, the engine supports it, just needs building the structures\n- squad controls, right now there's a simple global command and squad leaders, and each squad leader is followed by squad members ... don't have squad commands yet though\n- AOE/protective/control spells\n- archers! hopefully will have arrows that can pin down movement a bit (with healing, since squads have healers) ... animations are mainly procedural, so hopefully this will work together\n- a much better map, I'm still doing all of this at a crappy scene I just whipped up fast and just couldn't stop since then\n- more siege weapons, I have a prototype of siege ladders/platforms that hook onto the walls",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130450059879706624/img/IlrGQMpO7WSOV27E.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130450059879706624/vid/avc1/1920x1080/6ZM9X-3VIpQsKkEc.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2130450059879706624/vid/avc1/3840x2160/i-n4lMJIX3ZGS5W8.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2130450059879706624/vid/avc1/1280x720/RrUIUxrcXjyV-JPT.mp4?tag=29"
+      }
+    ]
+  },
+  "2130288659391729785": {
+    "text": "accidentally started building something like Battlefield + Stronghold + Ultima Online siege game",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130288382689361920/img/RyKClCpD-zWuxDQH.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130288382689361920/vid/avc1/1920x1080/vzBrIKVNPlqZvFoX.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2130288382689361920/vid/avc1/3840x2160/CTsLggJ_tv5KMG6y.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2130288382689361920/vid/avc1/1280x720/w_FCg_8vgla5CwgZ.mp4?tag=29"
+      }
+    ]
+  },
+  "2128490210895794294": {
+    "text": "this is definitely a bit too deep into a crowd simulation rabbit hole, but I just can't help myself ... I definitely need this to make a mage RPG right?",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2128490082046812161/img/lsHy1kZvlrf9a0mR.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2128490082046812161/vid/avc1/1280x720/3Ob0qmSRsVmsUj_6.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2128490082046812161/vid/avc1/2560x1440/zCPzD21feWN5TYl3.mp4?tag=29"
+      }
+    ]
+  },
+  "2128079854964985980": {
+    "text": "Porting my game from 2.5D pre-rendered to fully 3D, both on a custom engine, allows some trully fun things ... such as running both renderers in parallel and do a dynamic split screen comparison.\n\nMakes A/B testing very easy :)",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2128079646616948736/img/4tkiFPxaLfywSgmS.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2128079646616948736/vid/avc1/1920x1080/Cc69T0w30jStiKMx.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2128079646616948736/vid/avc1/3840x2160/56i9QZTF1o9dcTQV.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2128079646616948736/vid/avc1/1280x720/t85la0yFAMWzmCmU.mp4?tag=29"
+      }
+    ]
+  },
+  "2123602132595077477": {
+    "text": "so now we not only have a crowd of 500, but also the player (and NPCs too!) can smoothly walk through the crowd with blending animations\n\nif only I wasn't doing all of this in pre-rendered graphics, makes one really appreciate having things like animation blending\n\nbut can't give up now, luckily it all kinda works, just need to make sure 8 directions + all clothing layers for all variants for all animations for all these extra animations fits in the small VRAM budget 🫠",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2123601563398598656/img/oJprLOsIux8jaS4f.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2123601563398598656/vid/avc1/1920x1080/cif3iZlvkUe4weTi.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2123601563398598656/vid/avc1/3840x2160/XrlH4EIxvxTn0hpC.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2123601563398598656/vid/avc1/1280x720/wWVGJ-vlqkqgkUqF.mp4?tag=29"
+      }
+    ]
+  },
+  "2121678154351997192": {
+    "text": "New lightning VFX/spellcasting, I'm still not fully happy with this, but at least now spells interact with the environment a bit better",
+    "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2121677943193632769/img/Jk3qzznpdhMIcRXB.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2121677943193632769/vid/avc1/1920x1080/gca9HY-Zeh0T4cE4.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2121677943193632769/vid/avc1/3840x2160/TUKB5a3h6r5VyED0.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2121677943193632769/vid/avc1/1280x720/lxj0TBkNX4jebfwF.mp4?tag=29"
+      }
+    ]
+  },
   "2136439690790109504": {
     "text": "Breaking into a bunker with a saw in Cortex Command 3D. It got through the door, it got to the guy, and then the server choked.\n\n📝 Join the Cortex Command 3D waitlist: https://cortexcommand.com\n\nMake your own: https://virtualmatter.ai",
     "avatar": "https://pbs.twimg.com/profile_images/517599993247444992/zVLSlsNa_200x200.jpeg",
