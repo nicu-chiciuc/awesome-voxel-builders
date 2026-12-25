@@ -1,6 +1,6 @@
 # Awesome Voxel Builders
 
-[Watch the demos](https://voxel.tsx.md) · [Suggest a project](https://github.com/nicu-chiciuc/voxel-builders/issues/new?template=project.yml)
+[Watch the demos](https://voxel.tsx.md) · [Suggest a project](https://github.com/nicu-chiciuc/awesome-voxel-builders/issues/new?template=project.yml)
 
 Voxel experiments, destructible worlds and physics sandboxes. Select a preview to watch, then swipe or scroll through the rest of that creator’s work. The links below each row open the originals.
 

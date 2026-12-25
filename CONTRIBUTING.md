@@ -1,6 +1,6 @@
-# Contributing to Voxel Builders
+# Contributing to Awesome Voxel Builders
 
-[Send the original URL](https://github.com/nicu-chiciuc/voxel-builders/issues/new?template=project.yml). A first experiment is welcome. You can also edit the README directly.
+[Send the original URL](https://github.com/nicu-chiciuc/awesome-voxel-builders/issues/new?template=project.yml). A first experiment is welcome. You can also edit the README directly.
 
 ## Editing the list
 

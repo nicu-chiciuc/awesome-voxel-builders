@@ -7,6 +7,7 @@ import projects from "../README.md";
 import { postId, type Project } from "./readme.ts";
 import { demoId, demos, type Demo, type Clip } from "./catalog.ts";
 
+const repository = "https://github.com/nicu-chiciuc/awesome-voxel-builders";
 const params = new URLSearchParams(location.search);
 const linked = projects.find((p) => p.id === params.get("project"));
 const list = projects.map((project) => ({ project, items: demos(project) }));
@@ -348,7 +349,7 @@ function App() {
             Voxel Builders
           </a>
         </h1>
-        <a class="github" href="https://github.com/nicu-chiciuc/voxel-builders">
+        <a class="github" href={repository}>
           GitHub <ArrowUpRight size={14} />
         </a>
       </header>
@@ -358,10 +359,10 @@ function App() {
         </ul>
       </main>
       <footer>
-        <a href="https://github.com/nicu-chiciuc/voxel-builders/issues/new?template=project.yml">
+        <a href={repository + "/issues/new?template=project.yml"}>
           Suggest a project
         </a>
-        <a href="https://github.com/nicu-chiciuc/voxel-builders">GitHub</a>
+        <a href={repository}>GitHub</a>
       </footer>
     </>
   );
