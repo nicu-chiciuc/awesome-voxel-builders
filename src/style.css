@@ -250,8 +250,11 @@ iframe,
   border-left: 2px solid #d7dbe0;
   padding-left: 12px;
 }
-blockquote {
+.post-link {
+  display: block;
   max-width: 74ch;
+}
+blockquote {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   line-height: 1.5;

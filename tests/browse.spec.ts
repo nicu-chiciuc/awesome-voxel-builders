@@ -225,6 +225,11 @@ test("a single list preserves the projects and doesn't repeat creator demos", as
 test("opening a clip shows only that author's original post and expands long text", async ({
   page,
 }) => {
+  await page
+    .context()
+    .route("https://x.com/**", (route) =>
+      route.fulfill({ contentType: "text/html", body: "Original post" }),
+    );
   await page.setViewportSize({ width: 360, height: 740 });
   await page.goto("/?project=vrchat&demo=2136286308914061594");
   const quote = page.locator("blockquote");
@@ -236,12 +241,26 @@ test("opening a clip shows only that author's original post and expands long tex
   );
   await page.getByRole("button", { name: /Multiplayer barrel test/ }).click();
   await expect(quote).toHaveText(posts["2136286306468548871"].text);
+  const opened = page.waitForEvent("popup");
+  await quote.click();
+  const original = await opened;
+  await expect(original).toHaveURL(
+    "https://x.com/Michael_Moroz_/status/2136286306468548871",
+  );
+  await original.close();
   await page.getByRole("button", { name: /Meteor barrage/ }).click();
   await page.getByRole("button", { name: "Show more" }).click();
   expect(await quote.textContent()).toEqual(posts["2135452310704713982"].text);
   expect(await quote.evaluate((q) => q.scrollHeight === q.clientHeight)).toBe(
     true,
   );
+  await expect(page.locator(".post-link")).toHaveAttribute(
+    "href",
+    "https://x.com/alattanzio/status/2135452310704713982",
+  );
+  await page.getByRole("button", { name: "Show less" }).click();
+  await expect(page.getByRole("button", { name: "Show more" })).toBeVisible();
+  expect(page.context().pages()).toHaveLength(1);
   await page.getByRole("button", { name: "Close", exact: true }).click();
   await expect(quote).toHaveCount(0);
 });

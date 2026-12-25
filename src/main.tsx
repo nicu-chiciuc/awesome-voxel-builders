@@ -88,14 +88,21 @@ function PostText(props: { demo: Demo }) {
   });
   return (
     <div class="post-text">
-      <blockquote
-        ref={quote}
-        cite={props.demo.url}
-        dir="auto"
-        classList={{ short: !expanded() }}
+      <a
+        class="post-link"
+        href={props.demo.url}
+        target="_blank"
+        rel="noreferrer"
       >
-        {props.demo.text}
-      </blockquote>
+        <blockquote
+          ref={quote}
+          cite={props.demo.url}
+          dir="auto"
+          classList={{ short: !expanded() }}
+        >
+          {props.demo.text}
+        </blockquote>
+      </a>
       <Show when={long()}>
         <button
           aria-expanded={expanded()}
