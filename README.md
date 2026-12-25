@@ -6,6 +6,14 @@ From first voxel experiments to released games. Select a preview to watch, then 
 
 ## Creators
 
+### <a id="satura"></a>Satura Developer · [@saturadev](https://x.com/saturadev) · [Satura](https://satura.games/)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2136262089555722240/img/xy5WpWzNJfMF2Jj4.jpg?name=small" width="158" alt="Watch Satura Developer · Multiplayer voxel engine (1)">](https://voxel.tsx.md/?project=satura&demo=2136262397883240638) [<img src="https://pbs.twimg.com/amplify_video_thumb/2129986980381687808/img/_aHnzdRE3Kojhy7j.jpg?name=small" width="158" alt="Watch Satura Developer · Introducing Satura (2)">](https://voxel.tsx.md/?project=satura&demo=2129990257852678368) [<img src="https://pbs.twimg.com/amplify_video_thumb/2131150393275207680/img/WcoludRwCbr8FMat.jpg?name=small" width="158" alt="Watch Satura Developer · Terrain destruction (3)">](https://voxel.tsx.md/?project=satura&demo=2131158331884773506) [<img src="https://pbs.twimg.com/amplify_video_thumb/2130711244642627584/img/v0B9x-7JwHpDR1ec.jpg?name=small" width="158" alt="Watch Satura Developer · Real-time lighting (4)">](https://voxel.tsx.md/?project=satura&demo=2130711350884409540)
+
+- [Multiplayer voxel engine](https://x.com/saturadev/status/2136262397883240638 "Dec 25, 2026") · [Introducing Satura](https://x.com/saturadev/status/2129990257852678368 "Dec 7, 2026") · [Terrain destruction](https://x.com/saturadev/status/2131158331884773506 "Dec 10, 2026") · [Real-time lighting](https://x.com/saturadev/status/2130711350884409540 "Dec 9, 2026")
+- [Visual test](https://x.com/saturadev/status/2133630562154017236 "Dec 17, 2026") · [Character poses](https://x.com/saturadev/status/2131717900612542629 "Dec 12, 2026") · [Animation references](https://x.com/saturadev/status/2132097892165017705 "Dec 13, 2026") · [Keyframes](https://x.com/saturadev/status/2132460604065747057 "Dec 14, 2026")
+- [First-person animation](https://x.com/saturadev/status/2133065084037689647 "Dec 16, 2026") · [Finger animation](https://x.com/saturadev/status/2133600391891984384 "Dec 17, 2026") · [Performance notes](https://x.com/saturadev/status/2134640528381956169 "Dec 20, 2026")
+
 ### <a id="bennett"></a>Bennett Waisbren · [@BennettWaisbren](https://x.com/BennettWaisbren)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2136054601954799616/img/JfET5KKqfcJ8P2Y_.jpg?name=small" width="288" alt="Watch Bennett Waisbren · Destruction sandbox">](https://voxel.tsx.md/?project=bennett&demo=2136190184182120478)

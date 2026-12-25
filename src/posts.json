@@ -1,4 +1,118 @@
 {
+  "2136262397883240638": {
+    "text": "#9 Building Satura in public.\n\nDitching Unity, Unreal, and everything else. \n\nThey're trash compared to custom native solutions.\n\nI rebuilt everything from scratch, and the results are INSANE!\n\nA custom voxel engine in C++20. \nA destructible world. \nMultiplayer, right in your browser.\n\nAnd it's going fully cross-platform: one codebase for web and native.\n\nThe stack right now:\n→ WebAssembly (C++ in the browser) + WebGPU (rendering)\n→ SDL3 (window and input)\n→ Custom job system for multithreading (Web Workers in the browser)\n→ Box3D for physics\n→ Luau for scripting\n→ WebSocket (reliable) + WebRTC (unreliable) for networking\n→ Go + PostgreSQL on the backend\n\nNext I want to let you build your own spaceship and just walk around in it while it's flying. \n\nСan't wait for that one lol lol",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136262089555722240/img/xy5WpWzNJfMF2Jj4.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136262089555722240/vid/avc1/1146x720/pggmN3UGg0_T0AAS.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2136262089555722240/vid/avc1/1910x1200/fFlVbPni0GEVfJ3R.mp4?tag=29"
+      }
+    ]
+  },
+  "2129990257852678368": {
+    "text": "Introducing Satura.\n\nThis is my response to @spawn, @roblox, Unity Spark and the rest.\n\nI don't have a team or any fancy investors. \nI'm a solo developer with some ai subs. \n\nI've been making games for 11+ years and have worked in many startups and corps, on some games with $150M+ total revenue, so I know how to create a cool game.\n\nI'm resuming my very old project (just started and reworked the base couple days ago so it's VERY early, ignore everything except vibe). \n\nIt will be a place for all game devs and players, and rest assured – I'll implement all the details very carefully, and this project will be number one in the world.\n\nI'll share my full journey here. \n\nThe public demo will be available on 1 January (or sooner).\n\nStay tuned.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129986980381687808/img/_aHnzdRE3Kojhy7j.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2129986980381687808/vid/avc1/720x812/2XLdbZAUT7NJm0kb.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2129986980381687808/vid/avc1/2034x2294/fMDh1Xhpa1lTz4t2.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2129986980381687808/vid/avc1/480x540/xjFIXosRvDERqUBj.mp4?tag=29"
+      }
+    ]
+  },
+  "2131158331884773506": {
+    "text": "Day 2 of building Satura.\n\nImplemented basic marching-cubes world destruction.\n\nOf course, it will be supported on the web and on low-end phones, because I'm limiting what can be processed in one frame, and a lot of ops run in background jobs, so your main thread is always only doing small things.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131150393275207680/img/WcoludRwCbr8FMat.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131150393275207680/vid/avc1/720x812/ggDzpnXJmgssh4O8.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2131150393275207680/vid/avc1/1080x1220/SfnPygRVL0AufHbP.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2131150393275207680/vid/avc1/480x542/L12B20NmGeLjvYFS.mp4?tag=29"
+      }
+    ]
+  },
+  "2130711350884409540": {
+    "text": "Day 1 of building Satura.\n\nReworked the lighting and marching cubes algorithms (again):\n- light now updates in the same frame you dig\n- a freshly dug hole starts dark, then light flows in\n- chunks show up already lit, no more bright cave that darkens later\n- every voxel carries its own material: sharp borders on blocks, dithered on smooth ground\n- lamps are real objects, you can switch them on and off\n\nLight still needs work: the first load of a big cave has to get faster and cleaner. I stopped counting the attempts, just keep working until it's perfect.\n\nThe goal is to run all of this on potato devices with weak GPUs, so everything is computed on the CPU with SIMD optimizations.\n\nAll textures are placeholders.\n\nPosting progress every day from here.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2130711244642627584/img/v0B9x-7JwHpDR1ec.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2130711244642627584/vid/avc1/1550x872/JUDBXSg1tmXP4swe.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2130711244642627584/vid/avc1/1278x720/Us8hK6mblw0aGBUw.mp4?tag=29"
+      }
+    ]
+  },
+  "2133630562154017236": {
+    "text": "Testing some visuals for Satura.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133630082287910912/img/2ITdwhSFWGDC0RKD.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2133630082287910912/vid/avc1/2108x1080/TM-UWiXagBfb56aC.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2133630082287910912/vid/avc1/3082x1578/vFqUQhgaRQt9H0O3.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2133630082287910912/vid/avc1/1406x720/KYCxeBrxT6ZF-MGQ.mp4?tag=29"
+      }
+    ]
+  },
+  "2131717900612542629": {
+    "text": "Day 3 of building Satura in public\n\nFiguring out how to create the best AI-accelerated pipeline for character animations. It still sucks, but there's some progress here.\n\nI asked an agent to create all the gameplay situations and a staging prefab for each of them, and then to give me IK handles for key animation states so I could fine-tune them for each gameplay situation. (BTW, it created them wrong, with some excess situations like turned head – check the video, so you can see how much it sucks)\n\nAlso, the problem here is combinatorial explosion. 8 situations * every weapon * first- and third-person gets out of hand fast, and I still don't have a UI/UX that keeps it manageable.\n\nThis pipeline will be available to all creators completely free, ofc! (now, I'm refining the system in my free desktop app, Satura Space, as you can see in the video, but it will definitely be available in @saturagames as well)\n\nBtw, I'll point to the new GPT Astra 6.3 for creating basic animations here soon!!",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2131716614701862912/img/Omx3wc8xsK9faTRT.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2131716614701862912/vid/avc1/740x720/HrShdxL_HSc_y7O6.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2131716614701862912/vid/avc1/1256x1220/X2fY9b4jPU82-TEq.mp4?tag=29"
+      }
+    ]
+  },
+  "2132097892165017705": {
+    "text": "Day 4 of building Satura in public.\n\nTried the new Astra (bought a $100 sub for tests, $500 total on AI subs) and am using Nanobanana 3 for animation references. \n\nI'm not satisfied with the results yet, and I'm still figuring out how to produce lots of HQ content. All the animations here are temporary, and I'll improve 'em.\n\nMeanwhile, Opus/Fable agents are cooking the MP architecture for the whole platform. \nHigh load will be supported from day one.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132097660064878592/img/KrxoR150AyJM_cZd.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132097660064878592/vid/avc1/1920x1080/4qtWi1cX0QQJEmRV.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132097660064878592/vid/avc1/1280x720/q9TQuwndgQAy9xTo.mp4?tag=29"
+      }
+    ]
+  },
+  "2132460604065747057": {
+    "text": "Day 5 of building Satura in public.\n\nGPT Astra + Nano Banana 3 staged a basic animation and set the keyframes. Then I tuned the IK on every key pose, bone by bone. Much better than day 3.\n\nThe whole staging panel UI and all its states were made by the agent. I just asked: \"Please make key poses for this animation using our staging system, and add IK points for each important part so I can tune it by hand.\"\n\nWeirdly satisfying: the agent does the routine, I keep the creative part.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2132155599194583040/img/LhkztZ4PbdZNcr2Y.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2132155599194583040/vid/avc1/720x868/unIULGUmJ3dLqYg2.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2132155599194583040/vid/avc1/1080x1304/aluXDBDW37Rzw-BI.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2132155599194583040/vid/avc1/480x578/LQ9_eWo2eI2fJN7M.mp4?tag=29"
+      }
+    ]
+  },
+  "2133065084037689647": {
+    "text": "Day 6 of building Satura in public.\n\nFor the last couple of days, I've been researching the best character animation pipeline.\n\nI tuned some animations by hand, but it takes hours, which isn't an option for a platform with thousands of animations.\n\nI've tried many things, and nothing works perfectly yet. \n\nIt sucks and it's frustrating.\n\nUsing YouTube references isn't an option either – all the animations there are different.\n\nI tried @higgsfield and generated some videos via Kling, Wan, MiniMax, and Hailuo, but the results are sloppy. It seems an HQ result requires an HQ reference, so I don't think I'll use video generation for the pipeline.\n\nRight now, I'm thinking of manually creating groups of animation references and then using Codex to build game animations from them. \n\nI'll share the results soon!",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133062997002371072/img/LNYjetdYZGi53eDR.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2133062997002371072/vid/avc1/1920x1080/9ioNb7WCyZY2OptE.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2133062997002371072/vid/avc1/1280x720/Y8KK5kawFske7qZc.mp4?tag=29"
+      }
+    ]
+  },
+  "2133600391891984384": {
+    "text": "Day 7 of building Satura in public.\n\nTried many, many things and decided to build a universal solver for fingers, so creators in Satura can generate custom animations more easily without struggling with them.\n\nAstra 6.3 is very good at copying animations, so I downloaded many popular titles like CS, TF and the rest. \n\nThen – asked Astra to parse all the animations from those games and redo them from scratch, but in a more cartoon and \"hypertrophy\" style. \n\nI think it's a VERY useful approach – check the video.\nWIP ofccc, still requires polish, but it's much better than my previous attempts.\n\nYou could say it's a \"copycat\" – I say no, bro.\n\nCreators in Satura will be able to use this feature automatically, without needing to go in depth with any tech.\n\nMy task rn is to create the best and easiest approach for generating any animation on the fly (using an internal library of animations as a base, so your animations will be generated fast and in HQ)\n\nOf course, it will probably be relevant for a couple of months, I think, until we have a new model, but, okay, let's see!\n\nAlso, I really like @AskSavi, it's a VERY good feature, so I'm creating a Satura mascot too rn, trying some different variants.\n\nLots of news coming soon, stay tuned!",
+    "avatar": "https://pbs.twimg.com/profile_images/2135070331970928641/Lf2bkRpL_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2133599939716689920/img/fgSh6niwyzfO0WK8.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2133599939716689920/vid/avc1/1920x1080/-idA448b9AEg5Iou.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2133599939716689920/vid/avc1/1280x720/coPXO0ZytO5odIOL.mp4?tag=29"
+      }
+    ]
+  },
   "2136190184182120478": {
     "text": "I got bored of waiting for Teardown 2, so I used Opus 5.6 make my own in a few hours.\n\nAnd… it’s actually fun?\n\nYou can chip away at a wall with a sledgehammer, take down a skyscraper with an airstrike, open a black hole in somebody's office, etc.\n\nThe buildings have insides. Break a wall and there are wires and pipes in it. Dig up the road and you can hit a water main, which bursts.\n\nThese models are getting too good man. What should I add to it next?",
     "avatar": "https://pbs.twimg.com/profile_images/2071840800799891456/3Foq2P5X_200x200.jpg",
