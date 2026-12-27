@@ -161,6 +161,18 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Encounters](https://x.com/Tooley1998/status/2009480042594881681 "Jan 9, 2026") · [River generation](https://x.com/Tooley1998/status/2001851029034557502 "Dec 19, 2025") · [Moving voxels](https://x.com/Tooley1998/status/1942794755425087500 "Jul 9, 2025")
 - [Preview image](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg)
 
+### <a id="fattybagz"></a>fattybagz · [@fattybagz](https://x.com/fattybagz)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2137060957247737856/img/0kjoxkDoavYHNvZj.jpg?name=small" width="158" alt="Watch fattybagz · Lava particles (1)">](https://voxel.tsx.md/?project=fattybagz&demo=2137071177713795140) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136912284916350976/img/Odrp5EGbPcIOACNs.jpg?name=small" width="158" alt="Watch fattybagz · One million falling blocks (2)">](https://voxel.tsx.md/?project=fattybagz&demo=2136912556245787118)
+
+- [Lava particles](https://x.com/fattybagz/status/2137071177713795140 "Dec 27, 2026") · [One million falling blocks](https://x.com/fattybagz/status/2136912556245787118 "Dec 26, 2026")
+
+### <a id="solenya"></a>Solenya · [@ThatsSolenya](https://x.com/ThatsSolenya)
+
+[<img src="https://pbs.twimg.com/media/Hagg1pzWUAAYHIh.jpg?name=small" width="158" alt="View Solenya · Voxel plants and trees">](https://voxel.tsx.md/?project=solenya&demo=2136994592264278077)
+
+- [Voxel plants and trees](https://x.com/ThatsSolenya/status/2136994592264278077 "Dec 27, 2026")
+
 <!-- Established games and related work -->
 
 ### <a id="teardown"></a>Dennis Gustafsson and Tuxedo Labs · [@teardowngame](https://x.com/teardowngame) · [Teardown](https://teardowngame.com/)
@@ -170,6 +182,14 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Rally](https://x.com/teardowngame/status/2130291737046229496 "Dec 8, 2026") · [Deathmatch](https://x.com/teardowngame/status/1940743090631070157 "Jul 3, 2025") · [Multiplayer development](https://x.com/teardowngame/status/1934944123921863166 "Jun 17, 2025") · [Particle effects](https://x.com/teardowngame/status/1510972538310074373 "Apr 4, 2022")
 - [Official trailer](https://www.youtube.com/watch?v=4AfSSvmWkxY) · [Multiplayer](https://www.youtube.com/watch?v=XfcCyMQ13XM)
 - [Multiplayer write-up](https://blog.voxagon.se/2026/03/13/teardown-multiplayer.html)
+
+### <a id="exo"></a>Exo · [@Exo9137](https://x.com/Exo9137)
+
+[<img src="https://pbs.twimg.com/media/Haf_SdRXQAEiDhb.jpg?name=small" width="158" alt="View Exo · Tree felling and structural integrity (1)">](https://voxel.tsx.md/?project=exo&demo=2136957811003433019) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136935163414171650/img/0K8no9TkOXV5USdx.jpg?name=small" width="158" alt="Watch Exo · Mineral deposits (2)">](https://voxel.tsx.md/?project=exo&demo=2136936085242433723) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136878768937426944/img/BLJ-yuYjPUj51jxx.jpg?name=small" width="158" alt="Watch Exo · Ore distribution (3)">](https://voxel.tsx.md/?project=exo&demo=2136879070009045489) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136606220211396608/img/6XFhVFcxao6NXUyp.jpg?name=small" width="158" alt="Watch Exo · Rock surface detail (4)">](https://voxel.tsx.md/?project=exo&demo=2136606420921676136)
+
+- [Tree felling and structural integrity](https://x.com/Exo9137/status/2136957811003433019 "Dec 26, 2026") · [Mineral deposits](https://x.com/Exo9137/status/2136936085242433723 "Dec 26, 2026") · [Ore distribution](https://x.com/Exo9137/status/2136879070009045489 "Dec 26, 2026") · [Rock surface detail](https://x.com/Exo9137/status/2136606420921676136 "Dec 25, 2026")
+- [Procedural rocks](https://x.com/Exo9137/status/2136280196093448527 "Dec 25, 2026") · [Fracture scanning](https://x.com/Exo9137/status/2136151809282425054 "Dec 24, 2026") · [Mining guides](https://x.com/Exo9137/status/2135822134186275307 "Dec 23, 2026") · [Physics-based pickaxe](https://x.com/Exo9137/status/2135445687927976241 "Dec 22, 2026")
+- [Rock fractures](https://x.com/Exo9137/status/2135083764271190223 "Dec 21, 2026") · [Wood fiber simulation](https://x.com/Exo9137/status/2135051261787685137 "Dec 21, 2026")
 
 ### <a id="sandshaft"></a>Basty · [@Bastyardin](https://x.com/Bastyardin) · [SANDSHAFT](https://bastyardin.itch.io/sandshaft)
 

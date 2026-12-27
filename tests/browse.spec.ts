@@ -228,6 +228,13 @@ test("a README preview selects the requested clip or gallery and ignores unknown
   await expect(page.locator("#grimorium iframe")).toBeInViewport();
   await page.goto("/?project=jovan&demo=2135507582018003154");
   await expect(page.locator("#jovan .toolbar")).toContainText("1 / 20");
+  await page.goto("/?project=fattybagz&demo=2136912556245787118");
+  const gallery = page.locator("#fattybagz");
+  await expect(gallery.locator(".count")).toHaveText("2 videos");
+  await gallery.getByRole("button", { name: "Next video" }).click();
+  await expect(gallery.locator(".toolbar")).toContainText("2 / 2");
+  await gallery.getByRole("button", { name: "Previous video" }).click();
+  await expect(gallery.locator(".toolbar")).toContainText("1 / 2");
   await page.goto("/?project=vrchat&demo=2136286308914061594");
   await expect(page.locator("#vrchat .screen a")).toHaveAttribute(
     "href",

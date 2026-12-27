@@ -121,8 +121,16 @@ function PostText(props: { demo: Demo }) {
   );
 }
 
+function galleryType(items: Clip[]) {
+  const videos = items.filter((item) => item.video || item.youtube).length;
+  if (!videos) return { item: "image", count: "photos" };
+  if (videos === items.length) return { item: "video", count: "videos" };
+  return { item: "item", count: "items" };
+}
+
 function Player(props: { demo: Demo }) {
   const items = props.demo.items;
+  const gallery = galleryType(items);
   const [index, setIndex] = createSignal(0);
   let player!: HTMLDivElement;
   // Wait for the post to measure its text and insert the expansion button.
@@ -145,7 +153,7 @@ function Player(props: { demo: Demo }) {
         </Show>
         <Show when={items.length > 1}>
           <button
-            aria-label="Previous image"
+            aria-label={"Previous " + gallery.item}
             onClick={() =>
               setIndex((index() + items.length - 1) % items.length)
             }
@@ -156,7 +164,7 @@ function Player(props: { demo: Demo }) {
             {index() + 1} / {items.length}
           </span>
           <button
-            aria-label="Next image"
+            aria-label={"Next " + gallery.item}
             onClick={() => setIndex((index() + 1) % items.length)}
           >
             <ChevronRight size={18} />
@@ -217,7 +225,9 @@ function Thumbnail(props: { demo: Demo; name: string }) {
             </span>
           </Show>
           <Show when={demo.items.length > 1}>
-            <span class="count">{demo.items.length} photos</span>
+            <span class="count">
+              {demo.items.length} {galleryType(demo.items).count}
+            </span>
           </Show>
         </button>
       </Show>

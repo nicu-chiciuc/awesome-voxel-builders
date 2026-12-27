@@ -1588,6 +1588,40 @@
       }
     ]
   },
+  "2137071177713795140": {
+    "text": "2 million particles of lava simulated in @nvidia Warp, rendered in Blender. A physics simulation, not a video model.",
+    "avatar": "https://pbs.twimg.com/profile_images/2024986655338450944/hr0Jnpu6_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137060957247737856/img/0kjoxkDoavYHNvZj.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137060957247737856/vid/avc1/1920x1080/7h-GvfncOgiOyc1x.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2137060957247737856/vid/avc1/1280x720/ZT1MzhVWWQrSNZDA.mp4?tag=29"
+      }
+    ]
+  },
+  "2136912556245787118": {
+    "text": "Python + NVIDIA Warp.\n\n1,000,000 falling blocks. 7 milliseconds per step. One GPU.",
+    "avatar": "https://pbs.twimg.com/profile_images/2024986655338450944/hr0Jnpu6_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136912284916350976/img/Odrp5EGbPcIOACNs.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136912284916350976/vid/avc1/1280x720/8rq3l2H6bmOxe35F.mp4?tag=29"
+      },
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136912291035742208/img/TBQdZdGzNrY3jFKf.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136912291035742208/vid/avc1/1280x720/nqKyt8K3Y4pN_xut.mp4?tag=29"
+      }
+    ]
+  },
+  "2136994592264278077": {
+    "text": "The plants and trees in my vibe coded voxel game are finally beginning to look good. Still a long ways to go, much to do.",
+    "avatar": "https://pbs.twimg.com/profile_images/2135019552492642304/MeqB5QTG_200x200.png",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/Hagg1pzWUAAYHIh.jpg?name=large"
+      }
+    ]
+  },
   "2130291737046229496": {
     "text": "🏁 TEARDOWN RALLY IS OUT NOW! 💥\n\n8 tracks. 4 racing modes. Up to 12 players!\n\nRace, wreck, sabotage and jump back into the action! 🏎️💨\n\nThe new Rally game mode is FREE for all Teardown players on PC, PS5 and Xbox Series X|S!\n\nLet's race! 🔥",
     "avatar": "https://pbs.twimg.com/profile_images/1986356337463144448/z4yK-g7u_200x200.jpg",
@@ -1625,6 +1659,105 @@
       {
         "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1510972138530000914/pu/img/yooTVJq1WqGc2oI6.jpg?name=medium",
         "video": "https://video.twimg.com/ext_tw_video/1510972138530000914/pu/vid/1280x720/q2uLEAjclDlFd_hu.mp4?tag=12"
+      }
+    ]
+  },
+  "2136957811003433019": {
+    "text": "I have tree felling and structural integrity and the works implemented now, time to get this working across the whole tree and figure out if people would be bothered to cut all the damn branches \n \nleaning towards make the branches just cosmetic, and have one or two big ones",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/Haf_SdRXQAEiDhb.jpg?name=large"
+      }
+    ]
+  },
+  "2136936085242433723": {
+    "text": "New Mineral and visuals inside the test environment.\n\nCurrently working on refining the player model and tools and also the fracturing needs work on the ore. \n\nFully Procedural rock + Mineral generation with full physics.",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136935163414171650/img/0K8no9TkOXV5USdx.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136935163414171650/vid/avc1/1316x720/_6PZrRqE4CBx1uo5.mp4?tag=14"
+      }
+    ]
+  },
+  "2136879070009045489": {
+    "text": "Procedural Rock generation now working with ore settings and supports 3 extra shape families, it looks the same in game now its just getting the mechanics down",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136878768937426944/img/BLJ-yuYjPUj51jxx.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136878768937426944/vid/avc1/1234x720/Lg9vaTpoSnEQwph9.mp4?tag=14"
+      }
+    ]
+  },
+  "2136606420921676136": {
+    "text": "First order of business is introducing more complex geometry / relief into the rock system in prep for mineral integration",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136606220211396608/img/6XFhVFcxao6NXUyp.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136606220211396608/vid/avc1/944x658/Lc6TG96tBHay1Dah.mp4?tag=14"
+      }
+    ]
+  },
+  "2136280196093448527": {
+    "text": "Procedural rock generation for my game. \n\nI love this style man and the fact i can fine tune it and its all rendering and not textures is so easy.\n\nMineral/Ore integration coming tomorrow (If usage allows haha)",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136279627005829120/img/RGIxkkOBHAPzMM7s.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136279627005829120/vid/avc1/896x646/6anzRWD7597BoMnT.mp4?tag=14"
+      }
+    ]
+  },
+  "2136151809282425054": {
+    "text": "Some more work on the fracture scanning, needs more range and the cracks need fine tuning with settings but i love the visual of the holographic grid undulating down the fracture\n\nIdk how impressive these rocks are, but i aint ever seen semi real fracture mechanics in a game",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136151014185021440/img/ap-A6RvQZehxM0T6.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136151014185021440/vid/avc1/1306x720/rdb-93FkyiN6u2pJ.mp4?tag=14"
+      }
+    ]
+  },
+  "2135822134186275307": {
+    "text": "More work on the mining, adding contextual markers and assistance if needed with progression upgrades to the hud like holographic goggles which can show fracture networks \n\nMineral and ore work is next",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135821636620230656/img/aQDImmB3mslmgGHG.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135821636620230656/vid/avc1/1312x720/G7zU0lQrP6ipheGt.mp4?tag=14"
+      }
+    ]
+  },
+  "2135445687927976241": {
+    "text": "Guided Physics Pickaxe integration into my rock fracture simulation. \n\nComing along super nicely, seperation always occurs along cracks you make, all fractures are procedurally made, all rocks are procedural and will eventually have different material bands. \n\nSome visual issues-",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135445211035680768/img/avlJeIFy4jo3da5j.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135445211035680768/vid/avc1/1306x720/Fbaa-b7E9BqiFYAY.mp4?tag=14"
+      }
+    ]
+  },
+  "2135083764271190223": {
+    "text": "More work on the procedural rock fracture simulation. Persistant fracture networks are getting there, seperation is entirely based on where you strike, what cracks have formed and will soon be integrated with a physics based pickaxe and include Mineral veins and deposits.",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135082955605250048/img/GAaLMMoOLwktoRgI.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135082955605250048/vid/avc1/1306x720/eT5pjQ8Zsm56Cm2w.mp4?tag=14"
+      }
+    ]
+  },
+  "2135051261787685137": {
+    "text": "Some more work on my localised tree fiber simulation for use in my factory game, this is going to be the new destruction mechanic. \n\nStill needs alot more playtesting and fine tuning, especially visually and the way the Physics based axe will interact but the simulation is good.",
+    "avatar": "https://pbs.twimg.com/profile_images/1448317836733124613/MK0R8msi_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135050876041445376/img/wbJ5XLwyKEPMIfRo.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135050876041445376/vid/avc1/1306x720/z8Q6KX-JV0baLyfT.mp4?tag=14"
       }
     ]
   },
