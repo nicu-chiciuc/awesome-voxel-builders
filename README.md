@@ -237,6 +237,12 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Asteroid field](https://www.youtube.com/watch?v=ornB_TgKbmo)
 - [Unreal Engine demos](https://www.voxelfarm.com/demos.html)
 
+### <a id="mokoshwomb"></a>Snr. 🍅 · [@snr_pomidor](https://x.com/snr_pomidor) · Mokoshwomb
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2137217214914744320/img/4WWvw7q5qW_63Z7r.jpg?name=small" width="158" alt="Watch Snr. 🍅 · Sunwell materials and dynamic models (1)">](https://voxel.tsx.md/?project=mokoshwomb&demo=2137217248787849436) [<img src="https://pbs.twimg.com/media/HaPA4UtXUAAQVX-.jpg?name=small" width="158" alt="View Snr. 🍅 · Sparse 64-tree raycasting (2)">](https://voxel.tsx.md/?project=mokoshwomb&demo=2135762729411412248)
+
+- [Sunwell materials and dynamic models](https://x.com/snr_pomidor/status/2137217248787849436 "Dec 27, 2026") · [Sparse 64-tree raycasting](https://x.com/snr_pomidor/status/2135762729411412248 "Dec 23, 2026")
+
 ### <a id="jovan"></a>Jovan Jovanović · [@jj3maj](https://x.com/jj3maj)
 
 [<img src="https://pbs.twimg.com/media/HaLW1RYXYAAnwEg.jpg?name=small" width="158" alt="View Jovan Jovanović · Progress gallery (1)">](https://voxel.tsx.md/?project=jovan&demo=2135507582018003154) [<img src="https://pbs.twimg.com/amplify_video_thumb/2133967007003357184/img/PbJG0-OzAmPVhUNl.jpg?name=small" width="158" alt="Watch Jovan Jovanović · Colored light (2)">](https://voxel.tsx.md/?project=jovan&demo=2133967169671082412) [<img src="https://pbs.twimg.com/amplify_video_thumb/2133659431309119488/img/39BYnIOfbqIGJ53n.jpg?name=small" width="158" alt="Watch Jovan Jovanović · Distant terrain (3)">](https://voxel.tsx.md/?project=jovan&demo=2133661120699215911) [<img src="https://pbs.twimg.com/amplify_video_thumb/2132757221041655808/img/rbsW_7H731BtxOyG.jpg?name=small" width="158" alt="Watch Jovan Jovanović · World generation (4)">](https://voxel.tsx.md/?project=jovan&demo=2132757954021761144)
