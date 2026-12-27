@@ -190,7 +190,7 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Official trailer](https://www.youtube.com/watch?v=4AfSSvmWkxY) · [Multiplayer](https://www.youtube.com/watch?v=XfcCyMQ13XM)
 - [Multiplayer write-up](https://blog.voxagon.se/2026/03/13/teardown-multiplayer.html)
 
-### <a id="exo"></a>Exo · [@Exo9137](https://x.com/Exo9137)
+### <a id="exo"></a>Exo · [@Exo9137](https://x.com/Exo9137) · [Project Atlas](https://x.com/ProjectAtlas__)
 
 [<img src="https://pbs.twimg.com/media/Haf_SdRXQAEiDhb.jpg?name=small" width="158" alt="View Exo · Tree felling and structural integrity (1)">](https://voxel.tsx.md/?project=exo&demo=2136957811003433019) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136935163414171650/img/0K8no9TkOXV5USdx.jpg?name=small" width="158" alt="Watch Exo · Mineral deposits (2)">](https://voxel.tsx.md/?project=exo&demo=2136936085242433723) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136878768937426944/img/BLJ-yuYjPUj51jxx.jpg?name=small" width="158" alt="Watch Exo · Ore distribution (3)">](https://voxel.tsx.md/?project=exo&demo=2136879070009045489) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136606220211396608/img/6XFhVFcxao6NXUyp.jpg?name=small" width="158" alt="Watch Exo · Rock surface detail (4)">](https://voxel.tsx.md/?project=exo&demo=2136606420921676136)
 
