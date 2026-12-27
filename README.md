@@ -161,6 +161,13 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Encounters](https://x.com/Tooley1998/status/2009480042594881681 "Jan 9, 2026") · [River generation](https://x.com/Tooley1998/status/2001851029034557502 "Dec 19, 2025") · [Moving voxels](https://x.com/Tooley1998/status/1942794755425087500 "Jul 9, 2025")
 - [Preview image](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2776090/a5436a53a6aad476cf39600dbb5e0ce0baeeaf8c/capsule_616x353.jpg)
 
+### <a id="mints"></a>Mints · [@mints_____](https://x.com/mints_____)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2137137855822483456/img/Ub7Lqb-puITJNC4j.jpg?name=small" width="158" alt="Watch Mints · Sand and wave tests (1)">](https://voxel.tsx.md/?project=mints&demo=2137138074496966979) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136397808936611840/img/jUuJW23yWegPNPc1.jpg?name=small" width="158" alt="Watch Mints · Digging in the sand (2)">](https://voxel.tsx.md/?project=mints&demo=2136397869284302863) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136346663195189248/img/RsJAz12TpX3Wq7hS.jpg?name=small" width="158" alt="Watch Mints · Snow globe on the beach (3)">](https://voxel.tsx.md/?project=mints&demo=2136346983849766955) [<img src="https://pbs.twimg.com/amplify_video_thumb/2135898814259064832/img/8Xs0llrl_lMSYijo.jpg?name=small" width="158" alt="Watch Mints · Sea foam (4)">](https://voxel.tsx.md/?project=mints&demo=2135898860547424466)
+
+- [Sand and wave tests](https://x.com/mints_____/status/2137138074496966979 "Dec 27, 2026") · [Digging in the sand](https://x.com/mints_____/status/2136397869284302863 "Dec 25, 2026") · [Snow globe on the beach](https://x.com/mints_____/status/2136346983849766955 "Dec 25, 2026") · [Sea foam](https://x.com/mints_____/status/2135898860547424466 "Dec 24, 2026")
+- [Footprints at the shoreline](https://x.com/mints_____/status/2135874397554831369 "Dec 23, 2026") · [Path-traced beach](https://x.com/mints_____/status/2135493374283043074 "Dec 22, 2026")
+
 ### <a id="fattybagz"></a>fattybagz · [@fattybagz](https://x.com/fattybagz)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2137060957247737856/img/0kjoxkDoavYHNvZj.jpg?name=small" width="158" alt="Watch fattybagz · Lava particles (1)">](https://voxel.tsx.md/?project=fattybagz&demo=2137071177713795140) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136912284916350976/img/Odrp5EGbPcIOACNs.jpg?name=small" width="158" alt="Watch fattybagz · One million falling blocks (2)">](https://voxel.tsx.md/?project=fattybagz&demo=2136912556245787118)

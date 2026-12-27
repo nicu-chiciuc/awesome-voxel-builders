@@ -1588,6 +1588,71 @@
       }
     ]
   },
+  "2137138074496966979": {
+    "text": "cut together wip footage\n\ntrying to make the sand/water more interesting",
+    "avatar": "https://pbs.twimg.com/profile_images/2054347553391411200/oKOYvKIk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137137855822483456/img/Ub7Lqb-puITJNC4j.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137137855822483456/vid/avc1/1280x720/CzjyO-CV6irkSx7T.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2137137855822483456/vid/avc1/2560x1440/y6yJgIRIJ4JPIP7c.mp4?tag=29"
+      }
+    ]
+  },
+  "2136397869284302863": {
+    "text": "testing generated audio, digging around in the sand, looking at the (fucked up wip) new waves, and some visual errors at the end",
+    "avatar": "https://pbs.twimg.com/profile_images/2054347553391411200/oKOYvKIk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136397808936611840/img/jUuJW23yWegPNPc1.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136397808936611840/vid/avc1/1920x1080/ofhAXDlkAtfL0ySz.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2136397808936611840/vid/avc1/1280x720/xT4CW-OMFtbCgCmX.mp4?tag=29"
+      }
+    ]
+  },
+  "2136346983849766955": {
+    "text": "all this christmas stuff is temporary and made over the last 4 hours or so. i figured maybe some of it can work as a prototype for real objects later. it looks pretty mediocre but i think the little snowglobe shader is cool.",
+    "avatar": "https://pbs.twimg.com/profile_images/2054347553391411200/oKOYvKIk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136346663195189248/img/RsJAz12TpX3Wq7hS.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136346663195189248/vid/avc1/1920x1080/Kb9TnsXW6AM0ke_n.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2136346663195189248/vid/avc1/1280x720/42HtohuoJJB0DXkY.mp4?tag=29"
+      }
+    ]
+  },
+  "2135898860547424466": {
+    "text": "@kehmicle im still working on it",
+    "avatar": "https://pbs.twimg.com/profile_images/2054347553391411200/oKOYvKIk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135898814259064832/img/8Xs0llrl_lMSYijo.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135898814259064832/vid/avc1/1280x720/9BCj459jty00Qd93.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2135898814259064832/vid/avc1/2560x1440/GhUaHCQHwnndlUa4.mp4?tag=29"
+      }
+    ]
+  },
+  "2135874397554831369": {
+    "text": "higher quality clip showing off progress over the last couple days",
+    "avatar": "https://pbs.twimg.com/profile_images/2054347553391411200/oKOYvKIk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135874300011823104/img/SHvaqqMcIgBu_BDJ.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135874300011823104/vid/avc1/1280x720/F2sHmQnxi2vYv5Pd.mp4?tag=29",
+        "ultraHD": "https://video.twimg.com/amplify_video/2135874300011823104/vid/avc1/2560x1440/5hYy7_xszTrRHETK.mp4?tag=29"
+      }
+    ]
+  },
+  "2135493374283043074": {
+    "text": "path traced beach w/ water and sand physics (wip)",
+    "avatar": "https://pbs.twimg.com/profile_images/2054347553391411200/oKOYvKIk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2135493295329456128/img/mZlX3SLpF12ELDdV.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2135493295329456128/vid/avc1/1280x720/1JMhZYiZ25wwxL5S.mp4?tag=29"
+      }
+    ]
+  },
   "2137071177713795140": {
     "text": "2 million particles of lava simulated in @nvidia Warp, rendered in Blender. A physics simulation, not a video model.",
     "avatar": "https://pbs.twimg.com/profile_images/2024986655338450944/hr0Jnpu6_200x200.jpg",
