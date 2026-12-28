@@ -705,6 +705,83 @@
       }
     ]
   },
+  "2137348263519080498": {
+    "text": "Sick, destruction isn't borked for tower structures anymore.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137348219126378496/img/gH29QglQkqnpnOgM.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137348219126378496/vid/avc1/1440x560/7lXNOT7_pZ6_20yP.mp4?tag=29"
+      }
+    ]
+  },
+  "2137173056044892396": {
+    "text": "As seen on the news\nLol.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137172972880207872/img/Q0VMQ2pPr8jCEGuq.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137172972880207872/vid/avc1/1440x1080/LIxKM5abqz6akc3v.mp4?tag=29",
+        "fallback": "https://video.twimg.com/amplify_video/2137172972880207872/vid/avc1/960x720/k0PhsruqLGTeFypd.mp4?tag=29"
+      }
+    ]
+  },
+  "2137041244576755862": {
+    "text": "@AnomalousMatLab I'll say town generation is insanely difficult to get right. I'm still not happy with how mine look across like 3-4 different projects, but the results are usable at least. Definitely better than before where it just threw together one big clump in the center every time.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HahLpYwW8AAxgHX.jpg?name=large"
+      }
+    ]
+  },
+  "2137039577374183731": {
+    "text": "Not bad. My only nitpick is at 25s the wheel seems to stop like the physics sim is a short radius around the vehicle. Gonna have to fix that.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137039451054338049/img/GZJCTUsb_lGEAfrf.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137039451054338049/vid/avc1/1280x720/kutftJabHpuGIoMR.mp4?tag=29"
+      }
+    ]
+  },
+  "2137018400111022288": {
+    "text": "Ok having it built out a physics library just for the tracks and suspension was worth it.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137018316300472320/img/eNbQg5MCd9JjEMGm.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137018316300472320/vid/avc1/1280x720/Uo0lKCrJlcwR0Odz.mp4?tag=29"
+      }
+    ]
+  },
+  "2137007299302699263": {
+    "text": "This is too funny.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HagszecWwAAvUgg.jpg?name=large"
+      }
+    ]
+  },
+  "2137000550897971409": {
+    "text": "Honestly pretty happy with the various vehicles and objective type buildings it made, SAM sites look pretty sick.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HagmimTWYAAcDnT.jpg?name=large"
+      }
+    ]
+  },
+  "2137000298421838173": {
+    "text": "I won't lie I did not expect it to add surrendering as a behavior that can occur lol.",
+    "avatar": "https://pbs.twimg.com/profile_images/2092297713714958336/-onvOVX9_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HagmcPoWQAA4qj-.jpg?name=large"
+      }
+    ]
+  },
   "2136509488072900746": {
     "text": "A few more rewrites of my physics engine later, and I'm finally at a point where it's starting to play nicely together with everything else.\n\nThe whole map is fully destructible, my hope is that we can have a 20 minute siege with continuous bombardment on the city, while maintaining nice performance, targetting M1 and SteamDeck.\n\nThere's still quite a few hitches, but I'm starting to be happy with the results :)\n\nKinda crazy that this started as a 2.5D tile based game with sprites.",
     "avatar": "https://pbs.twimg.com/profile_images/2097000838631755776/pbvACFHQ_200x200.jpg",
