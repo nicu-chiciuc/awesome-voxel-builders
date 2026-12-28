@@ -168,6 +168,13 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Sand and wave tests](https://x.com/mints_____/status/2137138074496966979 "Dec 27, 2026") · [Digging in the sand](https://x.com/mints_____/status/2136397869284302863 "Dec 25, 2026") · [Snow globe on the beach](https://x.com/mints_____/status/2136346983849766955 "Dec 25, 2026") · [Sea foam](https://x.com/mints_____/status/2135898860547424466 "Dec 24, 2026")
 - [Footprints at the shoreline](https://x.com/mints_____/status/2135874397554831369 "Dec 23, 2026") · [Path-traced beach](https://x.com/mints_____/status/2135493374283043074 "Dec 22, 2026")
 
+### <a id="bwall"></a>b wall · [@bwallxyz](https://x.com/bwallxyz)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2137322780970340352/img/5NxCDHHrRlGiCMdw.jpg?name=small" width="158" alt="Watch b wall · Fluid dynamics (1)">](https://voxel.tsx.md/?project=bwall&demo=2137323419154710974) [<img src="https://pbs.twimg.com/amplify_video_thumb/2137189727170150400/img/QwaOtS2nCQZVAs5t.jpg?name=small" width="158" alt="Watch b wall · Animal herds (2)">](https://voxel.tsx.md/?project=bwall&demo=2137190375890604482) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136904302471827456/img/Jzm5z_MAgjQIGuWo.jpg?name=small" width="158" alt="Watch b wall · Seasonal snow (3)">](https://voxel.tsx.md/?project=bwall&demo=2136904518197764228) [<img src="https://pbs.twimg.com/amplify_video_thumb/2120239938708865024/img/oj66-cc4SLh3la2o.jpg?name=small" width="158" alt="Watch b wall · Excavator digging (4)">](https://voxel.tsx.md/?project=bwall&demo=2120240085912388042)
+
+- [Fluid dynamics](https://x.com/bwallxyz/status/2137323419154710974 "Dec 27, 2026") · [Animal herds](https://x.com/bwallxyz/status/2137190375890604482 "Dec 27, 2026") · [Seasonal snow](https://x.com/bwallxyz/status/2136904518197764228 "Dec 26, 2026") · [Excavator digging](https://x.com/bwallxyz/status/2120240085912388042 "Nov 10, 2026")
+- [Procedural planet and weather](https://x.com/bwallxyz/status/2066502155981275500 "Jun 15, 2026")
+
 ### <a id="fattybagz"></a>fattybagz · [@fattybagz](https://x.com/fattybagz)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2137060957247737856/img/0kjoxkDoavYHNvZj.jpg?name=small" width="158" alt="Watch fattybagz · Lava particles (1)">](https://voxel.tsx.md/?project=fattybagz&demo=2137071177713795140) [<img src="https://pbs.twimg.com/amplify_video_thumb/2136912284916350976/img/Odrp5EGbPcIOACNs.jpg?name=small" width="158" alt="Watch fattybagz · One million falling blocks (2)">](https://voxel.tsx.md/?project=fattybagz&demo=2136912556245787118)

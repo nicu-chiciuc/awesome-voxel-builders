@@ -1653,6 +1653,56 @@
       }
     ]
   },
+  "2137323419154710974": {
+    "text": "experimenting with realistic fluid dynamics on my planet",
+    "avatar": "https://pbs.twimg.com/profile_images/2103615343184756736/Cmr0BApk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137322780970340352/img/5NxCDHHrRlGiCMdw.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137322780970340352/vid/avc1/1280x720/BMXgNlb2mXhUb-Sv.mp4?tag=29"
+      }
+    ]
+  },
+  "2137190375890604482": {
+    "text": "added animal herds to the planet\n\nworking on simulated ecosystem mechanics",
+    "avatar": "https://pbs.twimg.com/profile_images/2103615343184756736/Cmr0BApk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2137189727170150400/img/QwaOtS2nCQZVAs5t.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2137189727170150400/vid/avc1/1280x720/PhgEwcknkviRGX6E.mp4?tag=14"
+      }
+    ]
+  },
+  "2136904518197764228": {
+    "text": "added snow to the seasonal system",
+    "avatar": "https://pbs.twimg.com/profile_images/2103615343184756736/Cmr0BApk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2136904302471827456/img/Jzm5z_MAgjQIGuWo.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2136904302471827456/vid/avc1/1280x720/8WERV4aoJ-9qsAkV.mp4?tag=14"
+      }
+    ]
+  },
+  "2120240085912388042": {
+    "text": "first attempt at earth moving mechanics in my custom game engine",
+    "avatar": "https://pbs.twimg.com/profile_images/2103615343184756736/Cmr0BApk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2120239938708865024/img/oj66-cc4SLh3la2o.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2120239938708865024/vid/avc1/1280x720/wSBqBGFnJvqGcL_C.mp4?tag=29"
+      }
+    ]
+  },
+  "2066502155981275500": {
+    "text": "check out this one shot with Claude Fable 5 I made before it was banned\n\na procedural planet generator simulation with ecosystems and weather",
+    "avatar": "https://pbs.twimg.com/profile_images/2103615343184756736/Cmr0BApk_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2066501290151030785/img/aiF_MHRP_-62MnXv.jpg?name=medium",
+        "video": "https://video.twimg.com/amplify_video/2066501290151030785/vid/avc1/1280x720/Fr9kN17-qir9_VVR.mp4?tag=28"
+      }
+    ]
+  },
   "2137071177713795140": {
     "text": "2 million particles of lava simulated in @nvidia Warp, rendered in Blender. A physics simulation, not a video model.",
     "avatar": "https://pbs.twimg.com/profile_images/2024986655338450944/hr0Jnpu6_200x200.jpg",
