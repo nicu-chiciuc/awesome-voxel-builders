@@ -10,6 +10,29 @@ test.beforeEach(async ({ page }) => {
   await page.route("https://**/*", (r) => r.abort());
 });
 
+test("the X list and repository fit beside the title on small screens", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 740 });
+  await page.goto("/");
+  const header = page.getByRole("banner");
+  await expect(header.getByRole("link", { name: "Follow on X" })).toHaveAttribute(
+    "href",
+    "https://x.com/i/lists/2137281697548841030",
+  );
+  await expect(header.getByRole("link", { name: "GitHub" })).toHaveAttribute(
+    "href",
+    "https://github.com/nicu-chiciuc/awesome-voxel-builders",
+  );
+  await page.evaluate(() => document.fonts.ready);
+  const bounds = await header.locator("a").evaluateAll((links) =>
+    links.map((link) => link.getBoundingClientRect().toJSON()),
+  );
+  expect(bounds[0].right).toBeLessThan(bounds[1].left);
+  expect(bounds[1].right).toBeLessThan(bounds[2].left);
+  expect(bounds[2].right).toBeLessThanOrEqual(320);
+});
+
 test("one row per creator with direct source links and playback only on request", async ({
   page,
 }) => {

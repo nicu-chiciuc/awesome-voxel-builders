@@ -39,7 +39,8 @@ button:hover {
   outline-offset: 2px;
 }
 header,
-.github,
+.header-links,
+.header-links a,
 h1 a,
 .row,
 .name,
@@ -49,7 +50,8 @@ footer {
   align-items: center;
 }
 header {
-  height: 62px;
+  min-height: 62px;
+  flex-wrap: wrap;
   justify-content: space-between;
 }
 h1 {
@@ -60,13 +62,13 @@ h1 {
 h1 a {
   gap: 7px;
 }
-.github,
+.header-links,
 footer {
   color: #686d75;
   font-weight: 500;
   gap: 20px;
 }
-.github {
+.header-links a {
   gap: 3px;
   min-height: 40px;
 }
@@ -373,7 +375,11 @@ footer {
 }
 @media (max-width: 480px) {
   header {
-    height: 54px;
+    min-height: 54px;
+  }
+  .header-links {
+    gap: 12px;
+    font-size: 13px;
   }
   h1 {
     font-size: 17px;

@@ -8,6 +8,7 @@ import { postId, type Project } from "./readme.ts";
 import { demoId, demos, visitOrder, type Demo, type Clip } from "./catalog.ts";
 
 const repository = "https://github.com/nicu-chiciuc/awesome-voxel-builders";
+const voxelSandboxes = "https://x.com/i/lists/2137281697548841030";
 const params = new URLSearchParams(location.search);
 const linked = projects.find((p) => p.id === params.get("project"));
 const list = visitOrder(projects).map((project) => ({
@@ -369,9 +370,14 @@ function App() {
             Voxel Builders
           </a>
         </h1>
-        <a class="github" href={repository}>
-          GitHub <ArrowUpRight size={14} />
-        </a>
+        <div class="header-links">
+          <a href={voxelSandboxes} title="Voxel Sandboxes list on X">
+            Follow on X <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+          <a href={repository}>
+            GitHub <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
+        </div>
       </header>
       <main>
         <ul>
