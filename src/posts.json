@@ -2258,6 +2258,27 @@
       }
     ]
   },
+  "2138260617731752085": {
+    "text": "Drawing huge voxel landscapes and incredible detail up close. I would not have been able to make this real time. Claude needed around 3 hours.\nSeparate tree data structures included so you can animate certain voxel objects in relation to the rest of the world",
+    "avatar": "https://pbs.twimg.com/profile_images/1690982072087638016/arNKwtpY_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HaygJU1WsAA-62f.jpg?name=large"
+      },
+      {
+        "poster": "https://pbs.twimg.com/media/HaygaRwXoAANOF1.jpg?name=large"
+      }
+    ]
+  },
+  "2138259630333849993": {
+    "text": "Working on some cool stuff with Claude. I used to write voxel raytracers with Octrees ~7 years ago bare hands in C++ and compute shaders. \nClaude did the same with Rust and bare Vulkan. Runs in real time with indirect lighting, reflections and animated polygon based NPC models.",
+    "avatar": "https://pbs.twimg.com/profile_images/1690982072087638016/arNKwtpY_200x200.jpg",
+    "items": [
+      {
+        "poster": "https://pbs.twimg.com/media/HayfVdTXQAA_ZJv.jpg?name=large"
+      }
+    ]
+  },
   "2135507582018003154": {
     "text": "Voxel game progress over 3 months",
     "avatar": "https://pbs.twimg.com/profile_images/2110384019493748736/JGQ-a0gF_200x200.jpg",
