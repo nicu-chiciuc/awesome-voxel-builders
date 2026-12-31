@@ -50,9 +50,15 @@ footer {
   align-items: center;
 }
 header {
-  min-height: 62px;
+  padding: 10px 0 14px;
   flex-wrap: wrap;
   justify-content: space-between;
+}
+header p {
+  flex-basis: 100%;
+  margin: 0;
+  color: #525962;
+  text-wrap: balance;
 }
 h1 {
   font-size: 20px;
@@ -375,7 +381,7 @@ footer {
 }
 @media (max-width: 480px) {
   header {
-    min-height: 54px;
+    padding: 6px 0 10px;
   }
   .header-links {
     gap: 12px;

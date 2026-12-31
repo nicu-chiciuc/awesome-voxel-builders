@@ -378,6 +378,9 @@ function App() {
             GitHub <ArrowUpRight size={14} aria-hidden="true" />
           </a>
         </div>
+        <p>
+          Demos from people building voxel&nbsp;games and physics sandboxes.
+        </p>
       </header>
       <main>
         <ul>
