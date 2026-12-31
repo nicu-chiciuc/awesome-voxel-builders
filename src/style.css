@@ -109,6 +109,26 @@ li:target .name {
 .attribution svg {
   vertical-align: -2px;
 }
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  overflow: hidden;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #60656d;
+}
+.topics span {
+  position: relative;
+}
+/* Clip the separator before the first topic on each line. */
+.topics span::before {
+  content: "·";
+  position: absolute;
+  right: 100%;
+  width: 12px;
+  text-align: center;
+}
 .name {
   gap: 8px;
   min-height: 36px;
@@ -335,6 +355,10 @@ footer {
     margin-bottom: 6px;
   }
   .project {
+    margin-top: 0;
+  }
+  .topics {
+    flex-basis: 100%;
     margin-top: 0;
   }
   .name {

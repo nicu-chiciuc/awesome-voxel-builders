@@ -14,7 +14,7 @@ Check the creator’s recent and popular posts for the same project. Keep up to 
 
 Prefer posts with video or images. Save text-only posts for updates that help explain a demo, such as an engine change. Start the link label with “Note — ” to include one in the row. Readers can open the original text in place.
 
-Choose one to three topics that describe what readers can see in the demos. Write them on one italic line above the source links, below any generated previews. Topics appear in the README and have no effect on the shuffle.
+Choose one to three topics that describe what readers can see in the demos. Write them on one italic line above the source links, below any generated previews. The site shows them under the creator’s name. They have no effect on the shuffle.
 
 - **Breaking things** — Destruction, Structural collapse, Materials
 - **Motion and simulation** — Object physics, Vehicles, Fluids, Fire
