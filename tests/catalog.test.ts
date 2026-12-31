@@ -10,13 +10,16 @@ const markdown = readFileSync(new URL("../README.md", import.meta.url), "utf8");
 const projects = parseCatalog(markdown);
 
 const entry = '### <a id="sam"></a>Sam · [@sam](https://x.com/sam)';
+const topics = "*Fluids · Structural collapse*";
 const source = '- [Demo](https://x.com/sam/status/123 "Dec 25, 2026")';
 const sample = [
   "# Title",
   "## Creators",
   entry,
+  topics,
   source,
   '### <a id="sand"></a>Studio · [Sand](https://example.org/)',
+  "*Materials*",
   "## Contributing",
   "- Other text",
 ].join("\r\n");
@@ -24,6 +27,8 @@ const sample = [
 test("one list accepts profiles and studios with named projects", () => {
   const [creator, game] = parseCatalog(sample);
   assert.equal(creator.name, "Sam");
+  assert.deepEqual(creator.topics, ["Fluids", "Structural collapse"]);
+  assert.deepEqual(game.topics, ["Materials"]);
   assert.equal(creator.handle.label, "@sam");
   assert.equal(game.name, "Studio");
   assert.equal(game.work.label, "Sand");
@@ -36,6 +41,30 @@ test("one list accepts profiles and studios with named projects", () => {
   // A missing preview must not produce a tile that goes straight to X.
   assert(!demos(creator).some((d) => postId(d.url)));
   assert.equal(demos(game)[0].url, "https://example.org/");
+});
+
+test("projects have one line of up to three distinct, known topics", () => {
+  for (const broken of [
+    "Fluids",
+    "**",
+    "*Fluid*",
+    "*Fluids, Fire*",
+    "*Fluids · Fluids*",
+    "*Fluids · Fire · Materials · Rendering*",
+  ]) {
+    assert.throws(
+      () => parseCatalog(sample.replace(topics, broken)),
+      /README\.md:4 /,
+    );
+  }
+  assert.throws(
+    () => parseCatalog(sample.replace(topics, topics + "\n*Fire*")),
+    /README\.md:5 /,
+  );
+  assert.throws(
+    () => parseCatalog(sample.replace("*Materials*", "")),
+    /README\.md:6 .*Missing project topics/,
+  );
 });
 
 test("invalid entries report the README line instead of silently dropping a credit or link", () => {
@@ -62,21 +91,18 @@ test("invalid entries report the README line instead of silently dropping a cred
   ])
     assert.throws(
       () => parseCatalog(sample.replace(source, broken)),
-      /README\.md:4 /,
+      /README\.md:5 /,
     );
   assert.throws(
-    () => parseCatalog(sample.replace(entry, entry + "\n" + entry)),
-    /README\.md:4 .*Duplicate project/,
+    () => parseCatalog(sample.replace(source, entry)),
+    /README\.md:5 .*Duplicate project/,
   );
   assert.throws(
     () =>
       parseCatalog(
-        sample.replace(
-          entry,
-          entry + "\n" + entry.replace('id="sam"', 'id="second"'),
-        ),
+        sample.replace(source, entry.replace('id="sam"', 'id="second"')),
       ),
-    /README\.md:4 .*Group this creator/,
+    /README\.md:5 .*Group this creator/,
   );
   assert.throws(
     () => parseCatalog(sample.replace("## Creators", "## Typo")),
@@ -115,7 +141,7 @@ test("a project and handle can share a heading", () => {
   assert.equal(named.work?.url, undefined);
   assert.throws(
     () => parseCatalog(sample.replace(source, "- [Demos by @sam](#sam)")),
-    /README\.md:4/,
+    /README\.md:5/,
   );
 });
 
