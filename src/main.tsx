@@ -380,6 +380,7 @@ function App() {
         </div>
         <p>
           Demos from people building voxel&nbsp;games and physics sandboxes.
+          Order is randomized on each refresh.
         </p>
       </header>
       <main>

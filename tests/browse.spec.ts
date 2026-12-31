@@ -32,14 +32,14 @@ test("the X list and repository fit beside the title on small screens", async ({
   expect(bounds[1].right).toBeLessThan(bounds[2].left);
   expect(bounds[2].right).toBeLessThanOrEqual(320);
   const intro = header.getByText(
-    "Demos from people building voxel games and physics sandboxes.",
+    "Demos from people building voxel games and physics sandboxes. Order is randomized on each refresh.",
   );
   await expect(intro).toBeVisible();
   const lines = await intro.evaluate((el) => {
     const lineHeight = parseFloat(getComputedStyle(el).lineHeight);
     return Math.round(el.getBoundingClientRect().height / lineHeight);
   });
-  expect(lines).toBeLessThanOrEqual(2);
+  expect(lines).toBeLessThanOrEqual(3);
 });
 
 test("one row per creator with direct source links and playback only on request", async ({
