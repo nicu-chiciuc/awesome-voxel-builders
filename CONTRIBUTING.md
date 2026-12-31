@@ -14,7 +14,7 @@ Check the creator’s recent and popular posts for the same project. Keep up to 
 
 Prefer posts with video or images. Save text-only posts for updates that help explain a demo, such as an engine change. Start the link label with “Note — ” to include one in the row. Readers can open the original text in place.
 
-Choose one to three topics that describe what readers can see in the demos. Write them on one italic line above the source links, below any generated previews. The site shows them under the creator’s name. They have no effect on the shuffle.
+Choose one to three topics that describe what readers can see in the demos. Wrap each topic in backticks and separate them with spaces. Keep them on one line above the source links, below any generated previews. The site shows them under the creator’s name. They have no effect on the shuffle.
 
 - **Breaking things** — Destruction, Structural collapse, Materials
 - **Motion and simulation** — Object physics, Vehicles, Fluids, Fire
@@ -26,7 +26,7 @@ Use **Structural collapse** when removing support brings down the rest of a stru
 ```md
 ### <a id="sam"></a>Sam · [@sam](https://x.com/sam) · [Sand](https://example.org/)
 
-*Fluids · Structural collapse*
+`Fluids` `Structural collapse`
 
 - [Water flow](https://x.com/sam/status/456 "Dec 20, 2026") · [Bridge collapse](https://x.com/sam/status/123 "Dec 19, 2026")
 - [Play in browser](https://example.org/play)

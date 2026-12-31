@@ -43,10 +43,10 @@ function invalid(line: number, problem: string): never {
 }
 
 function parseTopics(row: string, line: number): Topic[] {
-  const match = /^\*(.+)\*$/.exec(row);
+  const match = /^`(.+)`$/.exec(row);
   if (!match)
-    invalid(line, "Expected a topic line such as *Destruction · Fluids*");
-  const labels = match[1].split(" · ");
+    invalid(line, "Expected a topic line such as `Destruction` `Fluids`");
+  const labels = match[1].split("` `");
   if (labels.length > 3) invalid(line, "Choose at most three topics");
   if (new Set(labels).size !== labels.length) invalid(line, "Duplicate topic");
   return labels.map(

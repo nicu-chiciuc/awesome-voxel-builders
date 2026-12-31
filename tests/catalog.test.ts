@@ -10,7 +10,7 @@ const markdown = readFileSync(new URL("../README.md", import.meta.url), "utf8");
 const projects = parseCatalog(markdown);
 
 const entry = '### <a id="sam"></a>Sam · [@sam](https://x.com/sam)';
-const topics = "*Fluids · Structural collapse*";
+const topics = "`Fluids` `Structural collapse`";
 const source = '- [Demo](https://x.com/sam/status/123 "Dec 25, 2026")';
 const sample = [
   "# Title",
@@ -19,7 +19,7 @@ const sample = [
   topics,
   source,
   '### <a id="sand"></a>Studio · [Sand](https://example.org/)',
-  "*Materials*",
+  "`Materials`",
   "## Contributing",
   "- Other text",
 ].join("\r\n");
@@ -46,11 +46,11 @@ test("one list accepts profiles and studios with named projects", () => {
 test("projects have one line of up to three distinct, known topics", () => {
   for (const broken of [
     "Fluids",
-    "**",
-    "*Fluid*",
-    "*Fluids, Fire*",
-    "*Fluids · Fluids*",
-    "*Fluids · Fire · Materials · Rendering*",
+    "``",
+    "`Fluid`",
+    "`Fluids` · `Fire`",
+    "`Fluids` `Fluids`",
+    "`Fluids` `Fire` `Materials` `Rendering`",
   ]) {
     assert.throws(
       () => parseCatalog(sample.replace(topics, broken)),
@@ -58,11 +58,11 @@ test("projects have one line of up to three distinct, known topics", () => {
     );
   }
   assert.throws(
-    () => parseCatalog(sample.replace(topics, topics + "\n*Fire*")),
+    () => parseCatalog(sample.replace(topics, topics + "\n`Fire`")),
     /README\.md:5 /,
   );
   assert.throws(
-    () => parseCatalog(sample.replace("*Materials*", "")),
+    () => parseCatalog(sample.replace("`Materials`", "")),
     /README\.md:6 .*Missing project topics/,
   );
 });

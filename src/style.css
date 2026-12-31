@@ -112,22 +112,18 @@ li:target .name {
 .topics {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 12px;
-  overflow: hidden;
-  margin-top: 5px;
-  font-size: 12px;
-  color: #60656d;
+  gap: 4px;
+  margin-top: 6px;
 }
 .topics span {
-  position: relative;
-}
-/* Clip the separator before the first topic on each line. */
-.topics span::before {
-  content: "·";
-  position: absolute;
-  right: 100%;
-  width: 12px;
-  text-align: center;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #eef3f8;
+  color: #465e76;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.1px;
+  font-weight: 500;
 }
 .name {
   gap: 8px;
