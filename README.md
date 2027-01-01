@@ -117,6 +117,14 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Café demolition](https://x.com/morphexe/status/2138281011184365860 "Dec 30, 2026") · [Glass and steel impacts](https://x.com/morphexe/status/2138183309087723572 "Dec 30, 2026") · [Three city layouts](https://x.com/morphexe/status/2137926618928546033 "Dec 29, 2026") · [Wood, ceramic and glass](https://x.com/morphexe/status/2137881315621974224 "Dec 29, 2026")
 - [Laser and ten charges](https://x.com/morphexe/status/2137156542072033699 "Dec 27, 2026") · [Snow accumulation](https://x.com/morphexe/status/2135299324959670638 "Dec 22, 2026") · [Roof destruction](https://x.com/morphexe/status/2134693006838002049 "Dec 20, 2026") · [Ground floor collapse](https://x.com/morphexe/status/2134689074464399405 "Dec 20, 2026")
 
+### <a id="syo"></a>Syo · [@syopic](https://x.com/syopic)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2139079076556029952/img/UQRaAwpU1mBmrK0V.jpg?name=small" width="158" alt="Watch Syo · Dam breach and bridge collapse">](https://voxel.tsx.md/?project=syo&demo=2139079176661688687)
+
+`Destruction` `Fluids` `Terrain editing`
+
+- [Dam breach and bridge collapse](https://x.com/syopic/status/2139079176661688687 "Jan 1, 2027")
+
 ### <a id="seaweed"></a>Seaweed · [@silly_seaweed](https://x.com/silly_seaweed)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2137348219126378496/img/gH29QglQkqnpnOgM.jpg?name=small" width="158" alt="Watch Seaweed · Tower collapse (1)">](https://voxel.tsx.md/?project=seaweed&demo=2137348263519080498) [<img src="https://pbs.twimg.com/amplify_video_thumb/2137172972880207872/img/Q0VMQ2pPr8jCEGuq.jpg?name=small" width="158" alt="Watch Seaweed · Village destruction (2)">](https://voxel.tsx.md/?project=seaweed&demo=2137173056044892396) [<img src="https://pbs.twimg.com/media/HahLpYwW8AAxgHX.jpg?name=small" width="158" alt="View Seaweed · Town generation (3)">](https://voxel.tsx.md/?project=seaweed&demo=2137041244576755862) [<img src="https://pbs.twimg.com/amplify_video_thumb/2137039451054338049/img/GZJCTUsb_lGEAfrf.jpg?name=small" width="158" alt="Watch Seaweed · Vehicle damage (4)">](https://voxel.tsx.md/?project=seaweed&demo=2137039577374183731)
