@@ -1,7 +1,28 @@
+const topics = [
+  "Animation",
+  "Creatures",
+  "Destruction",
+  "Fire",
+  "Fluids",
+  "Materials",
+  "Multiplayer",
+  "Object physics",
+  "Rendering",
+  "Sculpting",
+  "Structural collapse",
+  "Terrain editing",
+  "Tools",
+  "Vegetation",
+  "Vehicles",
+  "World generation",
+] as const;
+
+export type Topic = (typeof topics)[number];
 export type Link = { label: string; url: string; date?: string };
 export type Project = {
   id: string;
   name: string;
+  topics: Topic[];
   related: boolean;
   handle?: Link;
   work?: { label: string; url?: string };
@@ -19,6 +40,20 @@ export function profile(p: Project) {
 
 function invalid(line: number, problem: string): never {
   throw new Error(`README.md:${line} — ${problem}`);
+}
+
+function parseTopics(row: string, line: number): Topic[] {
+  const match = /^`(.+)`$/.exec(row);
+  if (!match)
+    invalid(line, "Expected a topic line such as `Destruction` `Fluids`");
+  const labels = match[1].split("` `");
+  if (labels.length > 3) invalid(line, "Choose at most three topics");
+  if (new Set(labels).size !== labels.length) invalid(line, "Duplicate topic");
+  return labels.map(
+    (label) =>
+      topics.find((topic) => topic === label) ??
+      invalid(line, "Unknown topic " + label),
+  );
 }
 
 function parseLink(text: string, line: number): Link {
@@ -148,7 +183,16 @@ export function parseCatalog(markdown: string): Project[] {
     const key = links[0].url.toLowerCase();
     if (creators.has(key)) fail("Group this creator’s posts under one heading");
     creators.add(key);
-    const project: Project = { id, name, related, handle, work, links };
+    const headingLine = i + 1;
+    const project: Project = {
+      id,
+      name,
+      topics: [],
+      related,
+      handle,
+      work,
+      links,
+    };
     const seen = new Set(links.map((l) => l.url));
     if (seen.size !== links.length) fail("Duplicate link");
     const author = profile(project);
@@ -159,6 +203,10 @@ export function parseCatalog(markdown: string): Project[] {
     ) {
       const row = lines[++i];
       if (!row.trim() || row.startsWith("[<img ")) continue;
+      if (!project.topics.length) {
+        project.topics = parseTopics(row, i + 1);
+        continue;
+      }
       if (!row.startsWith("- ")) fail("Expected a bullet with source links");
       for (const value of row.slice(2).split(" · ")) {
         const link = parseLink(value, i + 1);
@@ -186,6 +234,7 @@ export function parseCatalog(markdown: string): Project[] {
         project.links.push(link);
       }
     }
+    if (!project.topics.length) invalid(headingLine, "Missing project topics");
     projects.push(project);
   }
   if (!projects.length) invalid(start + 1, "Empty ## Creators");

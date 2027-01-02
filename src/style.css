@@ -109,6 +109,22 @@ li:target .name {
 .attribution svg {
   vertical-align: -2px;
 }
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+.topics span {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #eef3f8;
+  color: #465e76;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.1px;
+  font-weight: 500;
+}
 .name {
   gap: 8px;
   min-height: 36px;
@@ -335,6 +351,10 @@ footer {
     margin-bottom: 6px;
   }
   .project {
+    margin-top: 0;
+  }
+  .topics {
+    flex-basis: 100%;
     margin-top: 0;
   }
   .name {

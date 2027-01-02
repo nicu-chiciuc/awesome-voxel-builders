@@ -314,6 +314,9 @@ function Entry(props: { project: Project; items: Demo[] }) {
               </Show>
             )}
           </Show>
+          <div class="topics">
+            <For each={p.topics}>{(topic) => <span>{topic}</span>}</For>
+          </div>
         </div>
         <div class="strip">
           <Show when={previous() || next()}>

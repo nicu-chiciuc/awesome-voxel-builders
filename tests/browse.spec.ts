@@ -60,7 +60,7 @@ test("one row per creator with direct source links and playback only on request"
   expect(tops.every((top, i) => i === 0 || top > tops[i - 1])).toBe(true);
   await expect(
     page.locator(
-      'iframe,script[src*="twitter"],video,aside,dialog,main p,.tags,nav,blockquote',
+      'iframe,script[src*="twitter"],video,aside,dialog,main p,nav,blockquote',
     ),
   ).toHaveCount(0);
   expect(requests).toEqual([]);
@@ -90,6 +90,32 @@ test("one row per creator with direct source links and playback only on request"
   ]);
   await expect(page.locator(".screen")).toHaveCount(1);
   expect(await order()).toEqual(initial);
+});
+
+test("each creator shows their README topics beside or above the demos", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
+  for (const project of projects) {
+    const labels = page.locator(`#${project.id} .credit .topics span`);
+    await expect(labels).toHaveText(project.topics);
+  }
+
+  for (const width of [320, 390, 801, 1280]) {
+    await page.setViewportSize({ width, height: 780 });
+    const clipped = await page.locator(".topics").evaluateAll((groups) =>
+      groups.flatMap((labels) => {
+        const row = labels.closest("li")!;
+        const box = labels.getBoundingClientRect();
+        const strip = row.querySelector(".strip")!.getBoundingClientRect();
+        const overlaps = box.bottom > strip.top && box.right > strip.left;
+        const fits = box.height > 0 && labels.scrollWidth <= labels.clientWidth;
+        return fits && !overlaps ? [] : [row.id];
+      }),
+    );
+    expect(clipped, `topics at ${width}px`).toEqual([]);
+  }
 });
 
 test("game links land on the right entry in the same list", async ({
