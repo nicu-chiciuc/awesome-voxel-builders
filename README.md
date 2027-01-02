@@ -250,6 +250,12 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 - [Feature trailer](https://www.youtube.com/watch?v=NJjifFq1NGY)
 - [Chiseling](https://wiki.vintagestory.at/Special:MyLanguage/Chisel)
 
+### <a id="drip"></a>Drip · [@drippy314](https://x.com/drippy314)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2139251787932508160/img/Zw_T3A54M3jW849T.jpg?name=small" width="158" alt="Watch Drip · UE5 .vox import and mesh generation">](https://voxel.tsx.md/?project=drip&demo=2139251866445701451)
+
+- [UE5 .vox import and mesh generation](https://x.com/drippy314/status/2139251866445701451 "Jan 2, 2027")
+
 ### <a id="ue5"></a>Konstantin · [@bw2012](https://github.com/bw2012) · [UE5 Voxel Terrain Demo](https://github.com/bw2012/UE5VoxelTerrainDemo)
 
 [<img src="https://raw.githubusercontent.com/bw2012/UE5VoxelTerrainDemo/master/cave_demo.gif" width="158" alt="View Konstantin · UE5 Voxel Terrain Demo">](https://voxel.tsx.md/?project=ue5&demo=image)
