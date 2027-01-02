@@ -99,6 +99,13 @@ Voxel experiments, destructible worlds and physics sandboxes. Select a preview t
 
 - [Dam breach and bridge collapse](https://x.com/syopic/status/2139079176661688687 "Jan 1, 2027")
 
+### <a id="glitchtonic"></a>Glitchtonic · [@Glitchtonic](https://x.com/Glitchtonic)
+
+[<img src="https://pbs.twimg.com/amplify_video_thumb/2139202903801819136/img/ow8ihdh5VP_J0aoq.jpg?name=small" width="158" alt="Watch Glitchtonic · Cubes vs. strokes (1)">](https://voxel.tsx.md/?project=glitchtonic&demo=2139202974073139535) [<img src="https://pbs.twimg.com/amplify_video_thumb/2139128552322727939/img/pLNyrcE3tEWDQ4Vf.jpg?name=small" width="158" alt="Watch Glitchtonic · Rapids (2)">](https://voxel.tsx.md/?project=glitchtonic&demo=2139128621495402918) [<img src="https://pbs.twimg.com/amplify_video_thumb/2139127113277935616/img/uswFZmDY-D8Trbyn.jpg?name=small" width="158" alt="Watch Glitchtonic · Dam break (3)">](https://voxel.tsx.md/?project=glitchtonic&demo=2139127453264281898) [<img src="https://pbs.twimg.com/amplify_video_thumb/2138807331844468736/img/PtOxs2HYudUIxaZk.jpg?name=small" width="158" alt="Watch Glitchtonic · Nine ship crashes (4)">](https://voxel.tsx.md/?project=glitchtonic&demo=2138807411032883358)
+
+- [Cubes vs. strokes](https://x.com/Glitchtonic/status/2139202974073139535 "Jan 2, 2027") · [Rapids](https://x.com/Glitchtonic/status/2139128621495402918 "Jan 1, 2027") · [Dam break](https://x.com/Glitchtonic/status/2139127453264281898 "Jan 1, 2027") · [Nine ship crashes](https://x.com/Glitchtonic/status/2138807411032883358 "Jan 1, 2027")
+- [Million-voxel pour](https://x.com/Glitchtonic/status/2138807144744956197 "Jan 1, 2027") · [Block physics tests](https://x.com/Glitchtonic/status/2138806957058224639 "Jan 1, 2027")
+
 ### <a id="seaweed"></a>Seaweed · [@silly_seaweed](https://x.com/silly_seaweed)
 
 [<img src="https://pbs.twimg.com/amplify_video_thumb/2137348219126378496/img/gH29QglQkqnpnOgM.jpg?name=small" width="158" alt="Watch Seaweed · Tower collapse (1)">](https://voxel.tsx.md/?project=seaweed&demo=2137348263519080498) [<img src="https://pbs.twimg.com/amplify_video_thumb/2137172972880207872/img/Q0VMQ2pPr8jCEGuq.jpg?name=small" width="158" alt="Watch Seaweed · Village destruction (2)">](https://voxel.tsx.md/?project=seaweed&demo=2137173056044892396) [<img src="https://pbs.twimg.com/media/HahLpYwW8AAxgHX.jpg?name=small" width="158" alt="View Seaweed · Town generation (3)">](https://voxel.tsx.md/?project=seaweed&demo=2137041244576755862) [<img src="https://pbs.twimg.com/amplify_video_thumb/2137039451054338049/img/GZJCTUsb_lGEAfrf.jpg?name=small" width="158" alt="Watch Seaweed · Vehicle damage (4)">](https://voxel.tsx.md/?project=seaweed&demo=2137039577374183731)
